@@ -1,0 +1,59 @@
+{
+  "query": "technician van tools",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "This_is_Engineering",
+      "link": "https://pixabay.com/photos/woman-engineer-tech-electronics-8499928/",
+      "licenca": "Pixabay Content License",
+      "desc": "woman, engineer, tech, electronics, wires, technology, lab, science, tech, technology, technology, technology, technology, technology, science",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g355dde753542f08d5a4dee222679a338b33cb95b587b7970f2cd528bcf447d3d46f54eef2f04fec27d2531c442a6e545ee402d66b54b7de551453f0ef174dcdd_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "This_is_Engineering",
+      "link": "https://pixabay.com/photos/woman-engineer-tech-electronics-8499959/",
+      "licenca": "Pixabay Content License",
+      "desc": "woman, engineer, tech, electronics, wires, technology, lab, science, working, tech, tech, tech, tech, tech, technology, technology, science",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g9c4b8eccc3eb6f38e91fe82b4f05b7b92af5396b9f626dd3ae50eb518bbb46f9811d7a2a2fb6822811b7f20ea1ed50307ec902c736f9f4cd06368a045b33cfbe_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "This_is_Engineering",
+      "link": "https://pixabay.com/photos/working-lab-tech-8499918/",
+      "licenca": "Pixabay Content License",
+      "desc": "working, lab, tech, tech, tech, tech, tech, tech",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g8c64dbcba4b2a2e861980dd8ca17c164eb759eda115c75dfafd25ed046feea34a1f21f2d6065759ac42ea9facacaf627278274097183e85cd93bb82ebb4bccd9_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Tama66",
+      "link": "https://pixabay.com/photos/renault-juvaquatre-car-rusty-1661009/",
+      "licenca": "Pixabay Content License",
+      "desc": "renault juvaquatre, car, rusty, abandoned, rusted, broken, auto, automobile, old, car wallpapers, oldtimer, classic, vintage, retro, nostalgic, france",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/gf07874d4c7f939ce969febea565abf015ad242b3e5177dce598dca2270575ece7fe55f8db7e10553d800195d3218286165012a814dd69bb9664e53b5a526f9ae_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/vw-bulli-vw-bus-camper-classic-1868890/",
+      "licenca": "Pixabay Content License",
+      "desc": "vw bulli, vw bus, camper, classic, vehicle, antique, auto, automobile, automotive, bumper, drive, headlight, nostalgia, transportation, vintage, windshield, oldtimer, nostalgic, vw bus, vw bus, camper, camper, vehicle, auto, auto, auto, auto, auto, nostalgia, transportation, vintage, vintage, vintage, vintage, windshield, nostalgic",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g35e17e52726fbeaa6de226b789845a17a26e0d728f8e7109e40d06f76f284b0610252e50d35839f533fa833a6dc0deedec908c03d3c78a79ff0f5525bcfa898d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Astrobobo",
+      "link": "https://pixabay.com/photos/camping-travel-stars-astronomy-8792765/",
+      "licenca": "Pixabay Content License",
+      "desc": "camping, travel, stars, astronomy, universe, space, constellations, vacation, nature, landscape, scenery, skyscape, outdoors, adventure, trip, car, camper, van, milky way, croatia, summer, car wallpapers, eurosummercontest",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/gc22221e7933877a8e8ddc01eb2321c316a1cc25325f92291bd1afd52249252d06e3cc0733343267d17327fde5bfe95c3c3742376c4c8bec40d699e7d2cdd0c99_1280.jpg"
+    }
+  ]
+}

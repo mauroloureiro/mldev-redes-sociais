@@ -1,0 +1,59 @@
+{
+  "query": "office desk paperwork binders",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/laptop-computer-browser-research-2559958/",
+      "licenca": "Pixabay Content License",
+      "desc": "laptop, computer, browser, research, business, work, desk, table, lamp, books, files, office, research, research, research, research, research, desk, files, office",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/gd0a296b268bc7e155886f3401f89a14ac509148364a00f840cf6e7cc90ccfda2ef272997b971031f3b26ee80889fa16f5b8332778689822d9475e57e322d1740_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "helpsg",
+      "link": "https://pixabay.com/photos/working-business-women-female-work-1219889/",
+      "licenca": "Pixabay Content License",
+      "desc": "working, business women, female, work, business woman, corporate, business women, business women, business woman, business woman, business woman, business woman, business woman",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g34cef17238b219dbe06afc83574ad556a325a6edd6019abf21cf5cb141e7c9373add4e686bd4376605ab6465fec3c8a770cbae1b57832adab486bdd04324bc34_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/file-folders-business-office-desk-923523/",
+      "licenca": "Pixabay Content License",
+      "desc": "file folders, business, office, desk, paperwork, paperwork, paperwork, paperwork, paperwork, paperwork",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/gae3ff028792c91caecd0b9f204339a01726d879a8052a032ee11d000bcb8e455aab98ab0369d5f2887259abcb5087dea10b9483942b15c2c9002d0f1e5a1b072_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "RosZie",
+      "link": "https://pixabay.com/photos/folders-files-office-binders-desk-7382940/",
+      "licenca": "Pixabay Content License",
+      "desc": "folders, files, office, binders, desk, paper, stack of paper, office work, paperwork, documents, folders, paperwork, paperwork, paperwork, paperwork, paperwork",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g768dcc8efbce04a395a0c5c27948b5edabf21512a4fcd3017f943c78b0f6270bf3dd36e5b22a6f28dc363bb5fcf7b26401b7640ee3e9fbeb6366717652ad6d31_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "JerzyGórecki",
+      "link": "https://pixabay.com/photos/papers-projects-documents-3819540/",
+      "licenca": "Pixabay Content License",
+      "desc": "papers, projects, documents, documentation, job, work, office, to do, limit, the norm, to perform, remodel, stack, to lie, work desk, business, invoice, payments, a lot, invoice, invoice, invoice, invoice, invoice",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g941fc8c7505d031c38352900d0a27774b8ad20a60ee4c1b59e818db580c45f6882eff7c55259516132fbbd196425a88eef477994018218b773ea86c748ea33f1_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Geisteskerker",
+      "link": "https://pixabay.com/photos/bureaucracy-file-folder-paperwork-2106924/",
+      "licenca": "Pixabay Content License",
+      "desc": "bureaucracy, file folder, paperwork, office, work, bureaucracy, paperwork, paperwork, paperwork, paperwork, paperwork",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/gae0a019a289260d775ea21eb8204360c16cdfbcb7ad0389d44d45f3cfe95b8411bdad627bfb30926c037d808547968f3fff776e1ea71b53add0f09ed35ed8dc4_1280.jpg"
+    }
+  ]
+}

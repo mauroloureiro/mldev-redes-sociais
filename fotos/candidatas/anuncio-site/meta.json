@@ -1,0 +1,59 @@
+{
+  "query": "empty shop counter",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "Tama66",
+      "link": "https://pixabay.com/photos/load-business-showroom-trade-sale-4461067/",
+      "licenca": "Pixabay Content License",
+      "desc": "load, business, showroom, trade, sale, retail trade, selling, nostalgia, shop, antique, retro, storage, counter, anno, shelves, setup, formerly, wood, wardrobe, showroom, showroom, trade, trade, selling, selling, storage, storage, storage, storage, storage, counter, shelves, shelves, wardrobe, wardrobe",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g146d7ba8827bd46b05fb7d445ac776d1f55ad43c908383debcf2f0be7b768a3b4d6399283676a8596bba0d7f916325696941904e80b08247011fcba3a78de0e3_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Tama66",
+      "link": "https://pixabay.com/photos/shelf-case-old-dusty-empty-4461069/",
+      "licenca": "Pixabay Content License",
+      "desc": "shelf, case, old, dusty, empty, collection, selection, abandoned, window, backlighting, black-and-white, antique, retro, nostalgia, load, business, showroom, shelf, dusty, dusty, dusty, dusty, dusty, showroom, showroom, showroom",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g4e866bb2efff1ae19092f9ba64464b741de4218272b83b8bb8d76e0ead9aa215de3e32d260f3fa1804d88415808289abe90c403a5272d0d507191e0b1dbdd3ec_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "fabdizInteriors",
+      "link": "https://pixabay.com/photos/interior-designs-in-india-4920917/",
+      "licenca": "Pixabay Content License",
+      "desc": "interior designs in india, interior designs in bangalore, luxury interior designs, interior design trends",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/gf708f49d28d2b5d9877f29a634d57e554fd9dca439fdae4ff96ec0eb029d3ee5acce9482add77a224fbd8a5513bf45b086f56ac80ff78746f3a119ad471ae34a_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "mariya_m",
+      "link": "https://pixabay.com/photos/cafe-table-chairs-coffeehouse-5538380/",
+      "licenca": "Pixabay Content License",
+      "desc": "cafe, table, chairs, coffeehouse, coffee shop, tea shop, cafeteria, restaurant, tea shop, cafeteria, cafeteria, cafeteria, cafeteria, cafeteria",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/ge68d7114016f52aa2bd95f25caf11e8235917164fb34a0f0cc651ceb77d42f43996c53087361fe3aa006388a927b71ee86a66192366868e9f0d1f540a86dfd00_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/doughnuts-desserts-pastries-treats-1868573/",
+      "licenca": "Pixabay Content License",
+      "desc": "doughnuts, desserts, pastries, treats, sweets, pastry shop, dessert shop, assorted, assortment, display, shop, store, baked goods, bake shop, baked, bakery, buffet, chocolate, confectionery, delicious, donuts, food, products, sale, desserts, shop, bakery, bakery, bakery, bakery, bakery, buffet, buffet, buffet, chocolate, chocolate, donuts",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g0c00a6f8a6cb1ff319c81c9cfb839afdc7390eb73ba5dbacb0743deedab2a79e2b10f8fb11de3337f9ce4a90b4c1ad18a3aace810087096f484e058a202d012e_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Antonio_Cansino",
+      "link": "https://pixabay.com/photos/woman-face-mask-market-hijab-5632026/",
+      "licenca": "Pixabay Content License",
+      "desc": "woman, face mask, market, hijab, people, store, grocery, shopping, farmers market, buying, customers, market, market, market, market, hijab, hijab, hijab, hijab, store, store, grocery, grocery, grocery, grocery, shopping, shopping, shopping, shopping, shopping, farmers market, buying, customers",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g3d7ceae391aae0aa2e857f2b63ea071302463bc95eff4a64e558a188ef456814a4173ea00dfde1ded4cab79780aae1a370b0251fadd5baf10eb81085a81afdca_1280.jpg"
+    }
+  ]
+}

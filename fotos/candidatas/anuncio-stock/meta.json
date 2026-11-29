@@ -1,0 +1,59 @@
+{
+  "query": "small shop storeroom boxes",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "thangshooter",
+      "link": "https://pixabay.com/photos/woman-shopping-market-lifestyle-7862413/",
+      "licenca": "Pixabay Content License",
+      "desc": "woman, shopping market, lifestyle, marketplace, people, people, people, people, people, people",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g3726c5691f66d1c19557dbe89e3a48ced89c3f05060036b802fcf98ceb7ba14d421f109d888cf9464c73f2531e01fcef73caa81fce75ecaf0b8f9d542ecce3ea_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "wenwenf_foto",
+      "link": "https://pixabay.com/photos/robot-light-shadow-thinking-7387740/",
+      "licenca": "Pixabay Content License",
+      "desc": "robot, light, shadow, thinking, robot, robot, robot, robot, robot, thinking, thinking",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/gcfd3297a6f924a4e9213f9520a8cc1bd5dd7b4b92e1be0185cce7c4226d6ad39e73aff80a8e068613371ca23149a460219e8a6200c85ffb4fc95f35c7f1d64aa_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "boutiquegirlish21",
+      "link": "https://pixabay.com/photos/boutique-clothing-store-fashion-6796399/",
+      "licenca": "Pixabay Content License",
+      "desc": "boutique, clothing store, fashion, clothing, boutique, boutique, boutique, clothing store, clothing store, clothing store, clothing store, clothing, clothing, clothing, clothing, clothing",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g7b4904ca3dda0978c30bef5bbce42acb8d901fcee37fb203c83c7b19a2d0437946a0ffbb7fb208fa16a188d49449b4f457294ed9d9b66c5f9de5e7b080a39064_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Sara32_jabar",
+      "link": "https://pixabay.com/photos/cat-box-transporter-cat-home-7852492/",
+      "licenca": "Pixabay Content License",
+      "desc": "cat box, animal, transporter, cat, pet, home, pet shop",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g27df7c9cffbbca66a90e9634e57624ac235236ce647c22882b918071e94c159e15dccbf6a07abca00de53cad82d71b3083547a9c2cb9aeac67348e4337cadbf9_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "cherry19921025",
+      "link": "https://pixabay.com/photos/market-twilight-street-vegetables-5430564/",
+      "licenca": "Pixabay Content License",
+      "desc": "market, twilight, street, vegetables, people, market, market, market, market, market",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/gf6a929567a38af049497a6f67dc4f90fe60006eb7a1ad0c73b6ab979f305c0a35c8ecd2e53232c3165d857014642d9bf9eb3c0a347625e0e3716c958693b4999_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "12019",
+      "link": "https://pixabay.com/photos/chanaz-france-village-buildings-334498/",
+      "licenca": "Pixabay Content License",
+      "desc": "chanaz, france, village, buildings, stores, shops, trees, nature, tourists, outside, summer, hdr",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g66159efece387bc7964a1052b2cb28a800c2b5dc65b615f06a18542f800630a489d6d66f510aee11cae4308374da79d0ffabc529426770ca3a051e92ab90c2d0_1280.jpg"
+    }
+  ]
+}

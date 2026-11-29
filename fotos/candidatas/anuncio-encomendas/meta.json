@@ -1,0 +1,59 @@
+{
+  "query": "parcels packing table",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "siala",
+      "link": "https://pixabay.com/photos/package-packaging-delivery-1511683/",
+      "licenca": "Pixabay Content License",
+      "desc": "package, packaging, delivery, cardboard, delivery service, package, packaging, delivery, delivery, delivery, delivery, delivery",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g52bdef19438acc705f5cf6e73bf6d737f0f47c246dacafca4b0c5e8e81afc0f2f168cf71e75d2f17114637beb7243e7363f17a3397ee545d17bdc3ca87a58bb0_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "bluebudgie",
+      "link": "https://pixabay.com/photos/boxes-parcels-deliver-cardboard-3883980/",
+      "licenca": "Pixabay Content License",
+      "desc": "boxes, parcels, deliver, cardboard, package, courier, carton, packaging, address, label, adhesive tape, container, mail, post, packing, present, gift, distribution, merchandise, send, freight, cargo, pile, deliver, courier, courier, packing, packing, packing, packing, packing",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g79d8b99ebaf3d96afcf5576906558b176778d8015c5f8d67b1a3023952ae4529f66d58d1a952d1a0ffcfecc29498ec96d8eeff1e6590b680582115d1687764fa_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Msaeedsalem",
+      "link": "https://pixabay.com/photos/trolley-boxes-moving-delivery-box-2582490/",
+      "licenca": "Pixabay Content License",
+      "desc": "trolley, boxes, moving, delivery, box, package, cardboard, freight, parcel, cargo, warehouse, move, delivering, storage, packing, wheeler, transparent, isolated background, high resolution, courier, iphone wallpaper, trolley, trolley, moving, moving, delivery, delivery, delivery, freight, parcel, warehouse, warehouse, warehouse, warehouse, warehouse, storage, courier, courier",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g05ad0713fce5b3fe3c5625b234d17ba3d4c9b5f09eb1ed8ada8cab977d45b93d9a260219433c86fe9bdbe1aaba1ee8a9f248fad7869c1f6f50e75df6e184e0bf_1280.png"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Msaeedsalem",
+      "link": "https://pixabay.com/photos/trolley-boxes-moving-delivery-box-2582492/",
+      "licenca": "Pixabay Content License",
+      "desc": "trolley, boxes, moving, delivery, box, package, cardboard, freight, parcel, cargo, warehouse, move, delivering, storage, packing, wheeler, transparent, isolated background, high resolution, courier, iphone wallpaper, delivery, delivery, delivery, freight, parcel, warehouse, warehouse, warehouse, warehouse, warehouse, courier, courier",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/gef63f8baab8e5067dde3c9120c83eca95423257688de7d8212da34c65db46840c2b92fac823966cd41967d1e22b2fb6eb1edcf9483518f04a50a92e8e0596c63_1280.png"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "nigelat",
+      "link": "https://pixabay.com/photos/packing-foam-packing-packaging-4914388/",
+      "licenca": "Pixabay Content License",
+      "desc": "packing foam, packing, packaging, parcelling, packing foam, packing foam, packing foam, packing foam, packing foam, packing",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g56009932a7ba3b3fe1b63a7b55cf577884fea96a6d09b7d1287d19a05e6111268f89385ad9a021e9fd21f5bc1050fdca59573eda78027a8089c39156b750042b_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "u_c48rf6ybx8",
+      "link": "https://pixabay.com/photos/workshop-work-tools-craft-worker-10186542/",
+      "licenca": "Pixabay Content License",
+      "desc": "workshop, work, tools, craft, worker, woman, package, packaging, delivery, gifts, presents, decor, ai generated",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g200daa2f66db0b93ec0f74f01990f8991c61f99eea29365e6b868ffc607753efded8b27a23df77dfd378fe4ec75a3a42eb9ca11bd03da1a44465c642287e938d_1280.jpg"
+    }
+  ]
+}
