@@ -1,1 +1,9 @@
-[]
+[
+ {"slug": "anuncio-excel", "query": "office desk paperwork binders", "n": 6},
+ {"slug": "anuncio-dados", "query": "invoices calculator desk", "n": 6},
+ {"slug": "anuncio-stock", "query": "small shop storeroom boxes", "n": 6},
+ {"slug": "anuncio-encomendas", "query": "parcels packing table", "n": 6},
+ {"slug": "anuncio-terreno", "query": "technician van tools", "n": 6},
+ {"slug": "anuncio-ponto", "query": "factory workers shift entrance", "n": 6},
+ {"slug": "anuncio-site", "query": "empty shop counter", "n": 6}
+]
