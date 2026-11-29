@@ -1,0 +1,59 @@
+{
+  "query": "electrician hands cables",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "image4you",
+      "link": "https://pixabay.com/photos/electric-wiring-electrics-electro-4198293/",
+      "licenca": "Pixabay Content License",
+      "desc": "electric, wiring, electrics, electro, wire, cable, workers, electricity, wires, electronics technician, voltage, perfomance, technology, electrician, low voltage, electrical engineering, rcd, mcb, automatic, distribution box, cabling, building, installation, electrician, electrician, electrician, electrician, electrician, electrical engineering",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g03baa75a77d8c37ccb0491f37c8b045b16adf74b764bf6c8f031fa467d2773b247571861f3cbbd162377ada6e670b579b03343850907a164b784fbce6fa47013_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "jarmoluk",
+      "link": "https://pixabay.com/photos/electrician-electric-electricity-1080573/",
+      "licenca": "Pixabay Content License",
+      "desc": "electrician, electric, electricity, worker, building, professional, employee, builder, screwdriver, repair, operator, architect, security, business, body, man, factory, helmet, surveyor, helm, corporation, people, foreman, mechanics, male, tools, work, the production of, the industry, industrial, development, hand, electrician, electrician, electrician, electrician, electrician",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g40aada11bfba647d20360f28b8939c60f7fd7ade1b5628d9ffeb46a5184deed1da5d8b8c5c634b8fb1d5b652a68e3585cb680d65b57a67c0fab58c47d60bb237_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Bru-nO",
+      "link": "https://pixabay.com/photos/pliers-tool-electronics-technician-1031981/",
+      "licenca": "Pixabay Content License",
+      "desc": "pliers, tool, electronics technician, side cutter craft, cable, management, strand, stripped, speaker cable, pliers, cable, cable, cable, cable, cable",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/geef295bc65d8268476693c62e6b45f854fe98a47aa3279ca36e800bcdb802cfdf6a2a77a23719d5d9f36be4ba167ad3f65ec32a51744274b843c7d83ec71bd35_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Sid74",
+      "link": "https://pixabay.com/photos/electrician-wiring-mounting-tool-3273337/",
+      "licenca": "Pixabay Content License",
+      "desc": "electrician, wiring, mounting, tool, tools, manual, repair, work, building, wire, screwdriver, electrician, electrician, electrician, electrician, electrician",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/gc351e33ca075c461a772b4dc84e7ec4f7191cbde0b03310f644fb331ffa6f571986776b7acb60525db4734fe5a4dd82b6a9b3937e192d921dc7f6475f0a6c389_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "fjLindsbe",
+      "link": "https://pixabay.com/photos/tool-pliers-screwdriver-762243/",
+      "licenca": "Pixabay Content License",
+      "desc": "tool, pliers, screwdriver, voltage tester, wire stripper, pipe wrench, water pump pliers, power tool, pliers, screwdriver, voltage tester, voltage tester, voltage tester, wire stripper, wire stripper, wire stripper, wire stripper, wire stripper, pipe wrench",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g975462b62df72ada2dbff9f6f9ae444ef20af0a6f811f028976d6693a2613f40f7f247ab697aada7094f25692b3ddaf4d3cebb57a3db9178c79064113a86b664_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "jarmoluk",
+      "link": "https://pixabay.com/photos/electrician-repair-electricity-1080554/",
+      "licenca": "Pixabay Content License",
+      "desc": "electrician, repair, electricity, socket, professional, electric, worker, builder, man, male, helmet, work, electrician, electrician, electrician, electrician, electrician, repair, electricity, electricity, worker, work",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/gee5c1b1c35f929bf464066c876afbc991cc4425099f51959202005ba44829db97334762f8c88fe2fefc6f299a7ef48b7b8f771be382ad1b31197aaa5c569aeac_1280.jpg"
+    }
+  ]
+}

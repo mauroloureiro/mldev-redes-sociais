@@ -1,0 +1,59 @@
+{
+  "query": "warehouse shelves cardboard boxes",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "AJS1",
+      "link": "https://pixabay.com/photos/hangar-stock-suite-building-5183399/",
+      "licenca": "Pixabay Content License",
+      "desc": "hangar, stock, suite, building, clothes",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/ga99e48bc60b39abc4e56892b1bf9a0cefa9c6a6dbb957294274bee92db16ad28dea4b2cd1170b53c59d99eb891c8054fc5fb3fd297d52216662fb8238dc61419_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "RobbieWi",
+      "link": "https://pixabay.com/photos/warehouse-hall-parcel-center-5770315/",
+      "licenca": "Pixabay Content License",
+      "desc": "warehouse, hall, parcel center, shipping center, industry, building, factory, production, shipment, packages, shipping service, mail order business, pavement, floor, shelves, warehouse, warehouse, warehouse, warehouse, warehouse, shipment, shelves",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g98821b05289bc0a33c0601ccb66e319872fdd300f25e2ccc05484e8ace88ec7593f36fe9c078a33e60e97614689de23012c546b38a2a5fd6f01c8adac939a7c0_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "FIONASUN",
+      "link": "https://pixabay.com/photos/factory-storehouse-box-700591/",
+      "licenca": "Pixabay Content License",
+      "desc": "factory, storehouse, box, storehouse, storehouse, storehouse, storehouse, storehouse",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g6002529669f338046cf4f1a547eee721e450efdf91afd6dc2b6570f18c8679abed546a85b2408036b370cc9704d8e62a150f6482e98530454155f6aa7c29f619_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "harshahars",
+      "link": "https://pixabay.com/photos/parcels-packages-delivery-box-2484036/",
+      "licenca": "Pixabay Content License",
+      "desc": "parcels, packages, delivery, box, service, shipping, cardboard, post, cargo, shipment, mail, transportation, business, packaging, courier, postal, order, goods, pack, distribution, retail, transport, purchase, group of boxes, delivery, box, box, box, box, box, packaging",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g1df1cfcaef6bf481aa3bbd0af6bfdb0bc00724a68fce8bc2ccf9576903cc7d35db725275e041265c2d854ba65dc9d6a5587331012b2c9b3e9b16f0fc7b1883eb_1280.png"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "FrancisRomeo",
+      "link": "https://pixabay.com/photos/pallet-goods-cargo-transport-wood-1665471/",
+      "licenca": "Pixabay Content License",
+      "desc": "pallet, goods, cargo, transport, wood, cans, cardboard, fragile, shipment, render, pallet, pallet, pallet, cargo, cargo, cargo, cargo, cargo, cardboard, cardboard, shipment",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g26f73b0c2c166b7b3ac5f0c7c08dc1a653489f5ec2804adbf194de0df4fe3414cdddaa7784337d2073f7223628b543bfcb4db170229801732363702a79217538_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Msaeedsalem",
+      "link": "https://pixabay.com/photos/box-transparent-container-carton-2484376/",
+      "licenca": "Pixabay Content License",
+      "desc": "box, transparent, container, carton, delivery, package, packaging, cargo, paper, moving, boxes, box, box, box, box, box, delivery, package, package, moving, boxes, boxes",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g334692d7efbb784fa84117380a412ffea84eef4e34203c75ad26406ad2f226b66c70f0ab22203574d20c099722dd18caa51212e1775f71281d883cf982df33f8_1280.png"
+    }
+  ]
+}
