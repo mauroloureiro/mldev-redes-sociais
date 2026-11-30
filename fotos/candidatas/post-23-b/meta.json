@@ -1,0 +1,59 @@
+{
+  "query": "web design laptop",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "StartupStockPhotos",
+      "link": "https://pixabay.com/photos/student-typing-keyboard-text-849826/",
+      "licenca": "Pixabay Content License",
+      "desc": "student, typing, keyboard, text, startup, business, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, screen, digital, electronic, pc, modern, student, student, student, typing, business, business, business, students, students, office, office, marketing, marketing, marketing, marketing, computer, computer, computer, computer, computer, professional, internet, laptop, laptop, laptop, presentation, web",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g77fd327386e2c4dfe6c8190bb7a264201858b5ce13319f3ab0d0a65ba49e0ca61b89a043c27a2541b218d2eb2adb270353976c030ebfb1eb94be5a0c1c105e75_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StartupStockPhotos",
+      "link": "https://pixabay.com/photos/startup-business-people-students-849804/",
+      "licenca": "Pixabay Content License",
+      "desc": "startup, business, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, business, business, business, office, office, office, office, office, work, work, work, technology, technology, marketing, marketing, marketing, computer, computer, computer, computer, laptop",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g6f7a500c9df03d64ddcc946a60619a133812c66eda1fdef44a0808e4af375dfec3e32b6196658ef3c89b568c6c0767f57f9e9f46e55b9be8505d1a975f81c09a_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/plans-design-web-design-designer-1867745/",
+      "licenca": "Pixabay Content License",
+      "desc": "plans, design, web design, designer, desk, document, drawing, iphone, notebook, paper, pen, sketching, design, design, web design, web design, web design, web design, web design, designer",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/gfcb51e61f7e9001f27b5a785a639ec5047d15dcaeae4c1f2664d86debe8d3d23f9af7333ed95a5f64f3aaa5aa1c6ab16a0d4e2193a9c852d095a753642dc9f3b_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "vanmarciano",
+      "link": "https://pixabay.com/photos/web-design-laptop-html-design-2038872/",
+      "licenca": "Pixabay Content License",
+      "desc": "web design, laptop, html, design, computer, internet, web, technology, website, development, office, business, web design, web design, web design, web design, web design, html, html, website, website, website, England, United Kingdom, Appledore",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g0bd1c36f2fe12247c9518938fe2c8cd08bc86bf413d6db1bac889f83e306768c25b643b202abad7bf5a80901b471fd09134acfb9dbd89bd8759841efc32a3886_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "ApexDigitalAgency",
+      "link": "https://pixabay.com/photos/website-web-design-development-code-8305451/",
+      "licenca": "Pixabay Content License",
+      "desc": "website, web design, development, code, programming, marketing, office, business, agency, website, website, web design, web design, web design, web design, web design, agency",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/gbca35b6c383b50859f3a7c53d18d3efc483df267bf062e9de6482643fefa32a4a917af0f2678de6b141dbe733213a8672bc7f9dc04e38a3cc802f12cabcf390e_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "noseberrydigitals",
+      "link": "https://pixabay.com/photos/design-website-web-computer-9824072/",
+      "licenca": "Pixabay Content License",
+      "desc": "design, website, web, computer, homepage, responsive, screen, monitor, programming, software, process, seo, web design, ui, ux",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/gcfcd56ff4c4f1ccdfbb2a7fb12d5ea2392d86d734da6f3eaaef4ee89065d6d9a69ece04d475277e0ccc16763e8abd8329485d6619304c826bd61152508284630_1280.jpg"
+    }
+  ]
+}

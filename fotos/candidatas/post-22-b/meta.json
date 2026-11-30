@@ -1,0 +1,59 @@
+{
+  "query": "business meeting table",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "StartupStockPhotos",
+      "link": "https://pixabay.com/photos/meeting-brainstorming-business-594091/",
+      "licenca": "Pixabay Content License",
+      "desc": "meeting, brainstorming, business, teamwork, team, people, office, group, corporate, conference, colleagues, company, partnership, project, table, partners, plan, sketch, notepad, coworkers, writing, drinks, laptop, computer, notes, working, meeting, meeting, meeting, meeting, business, business, business, business, business, teamwork, team, team, team, people, office, office, office, company",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/ge2651d5dfcae7cfb221a1458e56362c2621c8e0be226d727fd0d8b0f203b1705e0ad614c2388c45e96fcdd48386b87be2d70339ed8ae21de8da10c4ea2a5e564_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StartupStockPhotos",
+      "link": "https://pixabay.com/photos/laptops-meeting-businessmen-593296/",
+      "licenca": "Pixabay Content License",
+      "desc": "laptops, meeting, businessmen, coworkers, colleagues, business meeting, conference room, meeting room, startup, start-up, notebooks, creative, company, silicon valley, modern, office, conference, table, discussion, business, team, computers, desk, technology, vaio, people, working, meeting, meeting, meeting, meeting, meeting, business meeting, office, office, discussion, discussion, business, business, business, team, team",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g09bb32f479e97a1f373962d0234ecb616063db5b67c63109a63527a515a64800c6b57ef5ccb19dc2ee14e8607deab720e22a9a0bef58080aac1aa855ea405af6_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/chairs-empty-office-room-table-2181916/",
+      "licenca": "Pixabay Content License",
+      "desc": "chairs, empty, office, room, table, windows, furniture, meeting room, conference room, interior design, minimalist, minimalistic, interior decoration, office, office, office, office, office",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/ge7b83911103b94ab5de0b31d16e5863ba4000828ae0857b3f157cda219a48b9851843449b4276388b859f3308ac1fb3e09f71773427288d8da0135c23325eaeb_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "mwitt1337",
+      "link": "https://pixabay.com/photos/meeting-business-architect-office-2284501/",
+      "licenca": "Pixabay Content License",
+      "desc": "meeting, business, architect, office, team, plan, blueprints, teamwork, group, people, project, workplace, table, desk, meeting, meeting, meeting, business, business, business, business, business, architect, office, office, office, office, team, team, teamwork, project, workplace",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g94b78cf19d0c87b2890606a52e0ecaf4790a42aba5acb0235f9f8f374f718416dddd581a70c76ac028400cd2a30f4cfd7077a08bd113479979cd67511fa6b6bb_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/chairs-conference-room-furniture-2181951/",
+      "licenca": "Pixabay Content License",
+      "desc": "chairs, conference room, furniture, indoors, interior design, office, room, table, boardroom, interior decoration, office, office, office, office, office, table",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g180267ca788ed2ad015c9c6db34b004e3ae3b33ef807a5f5933b76bf3c552e3f93ccfb2e2e50a7bd9d63f95eaa7bc32e886a510bbb9e3b2ad4b19644d6543124_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StartupStockPhotos",
+      "link": "https://pixabay.com/photos/startup-meeting-brainstorming-594090/",
+      "licenca": "Pixabay Content License",
+      "desc": "startup, meeting, brainstorming, business, teamwork, team, people, office, group, corporate, conference, colleagues, company, partnership, seminar, project, table, professionals, casual, partners, plan, sketch, notepad, coworkers, writing, coffee, laptop, computer, notes, working, meeting, meeting, meeting, business, business, business, business, business, teamwork, team, team, team, people, office, office, office, writing, computer, working",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/gede92deccfbef0fb0f5273a388497713885226d4735a79049efb65bfb10aa4270b72a4db2155bd6d39e792d6b1003179bec0d65db2a697c195bad04a43f206b4_1280.jpg"
+    }
+  ]
+}
