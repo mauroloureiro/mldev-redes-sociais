@@ -1,1 +1,6 @@
-[]
+[
+  {"slug": "post-22", "query": "frustrated office laptop", "n": 6},
+  {"slug": "post-22-b", "query": "business meeting table", "n": 6},
+  {"slug": "post-23", "query": "hands smartphone browsing", "n": 6},
+  {"slug": "post-23-b", "query": "web design laptop", "n": 6}
+]
