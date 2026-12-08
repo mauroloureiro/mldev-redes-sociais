@@ -1,0 +1,26 @@
+{
+ "post-01-contas-csv": {
+  "titulo": "A festa acabou. Onde ficam as contas?",
+  "tema": "Contas da festa no fim do evento; exportação dos relatórios em CSV; pergunta A/B/C/D para comentar",
+  "formato": "FS4 Pergunta / sondagem",
+  "date": "2026-12-09T10:30:00+00:00",
+  "images": [
+   "post-01-contas-csv.png"
+  ],
+  "alt": "Fundo claro com o nome Festr e o botão \"Demonstração gratuita\". Etiqueta \"Pergunta à comissão\" e o título \"A festa acabou. Onde ficam as contas?\". Quatro cartões com ícones: A, Num caderno; B, Na cabeça do tesoureiro; C, Numa folha de cálculo feita à mão; D, Num ficheiro exportado da aplicação (destacado a roxo). Em baixo: \"No Festr, os relatórios exportam-se em CSV, prontos a abrir numa folha de cálculo. Respondam nos comentários: A, B, C ou D?\" e o site festr.mldev.pt.",
+  "instagram": "Última noite da festa. O recinto esvazia, as luzes apagam-se e começa a outra parte do trabalho: juntar as contas.\n\nNa vossa comissão, onde ficam?\nA. Num caderno\nB. Na cabeça do tesoureiro\nC. Numa folha de cálculo feita à mão\nD. Num ficheiro exportado da aplicação\n\nNo Festr, restauração, bar, bilheteira e finanças ficam na mesma aplicação, e os relatórios exportam-se em CSV, prontos a abrir numa folha de cálculo.\n\nRespondam nos comentários com a vossa letra.\n\nPeça uma demonstração gratuita pelo link na bio.\n\n#festr #comissaodefestas #tesouraria",
+  "facebook": "Última noite da festa. O recinto esvazia, as luzes apagam-se e começa a outra parte do trabalho: juntar as contas.\n\nNa vossa comissão, onde ficam? A. Num caderno. B. Na cabeça do tesoureiro. C. Numa folha de cálculo feita à mão. D. Num ficheiro exportado da aplicação.\n\nNo Festr, restauração, bar, bilheteira e finanças ficam na mesma aplicação, e os relatórios exportam-se em CSV, prontos a abrir numa folha de cálculo.\n\nRespondam nos comentários com a vossa letra.\n\nPeça uma demonstração gratuita: https://festr.mldev.pt/#form-section\n\n#festr #comissaodefestas #tesouraria"
+ },
+ "post-02-figueira-da-foz": {
+  "titulo": "Feito na Figueira da Foz, para as festas de Portugal.",
+  "tema": "Publicação institucional: o Festr é desenvolvido pela MLDEV na Figueira da Foz; restauração, bar, bilheteira e financeiro numa só aplicação; ecrã real do menu do Presidente; CTA completo",
+  "formato": "FS3 Foto de ambiente",
+  "date": "2026-12-12T10:30:00+00:00",
+  "images": [
+   "post-02-figueira-da-foz.png"
+  ],
+  "alt": "Fotografia escurecida de fogo de artifício sobre a água, à noite, com o público em silhueta. No canto superior esquerdo, o nome Festr. À direita, inclinado, um ecrã real da aplicação com o menu do Presidente: Eventos, Dia Atual, Ao Vivo e Bilheteira. Etiqueta \"Quem faz o Festr\" e o título \"Feito na Figueira da Foz, para as festas de Portugal.\" Por baixo: \"Desenvolvido pela MLDEV. Restauração, bar, bilheteira e financeiro da comissão numa só aplicação.\" Em rodapé: \"Peça a sua demonstração gratuita em festr.mldev.pt\" e \"Feito em Portugal\".",
+  "instagram": "O Festr nasceu na Figueira da Foz. É desenvolvido pela MLDEV, a pensar nas comissões que organizam as festas populares.\n\nNuma só aplicação, em tablets e telemóveis Android:\n• Restauração: mesas, contas e pedidos para a cozinha\n• Bar: vendas e stock\n• Bilheteira: venda de bilhetes e validação à entrada\n• Financeiro: caixa, tesouraria e patrocínios\n\nFunciona offline e sincroniza automaticamente quando há ligação.\n\nMarquem a demonstração da vossa comissão: é gratuita e pedem-na pelo link na bio.\n\n#festr #festaspopulares #comissaodefestas",
+  "facebook": "O Festr nasceu na Figueira da Foz. É desenvolvido pela MLDEV, a pensar nas comissões que organizam as festas populares.\n\nNuma só aplicação, em tablets e telemóveis Android: restauração (mesas, contas e pedidos para a cozinha), bar (vendas e stock), bilheteira (venda de bilhetes e validação à entrada) e financeiro (caixa, tesouraria e patrocínios). Funciona offline e sincroniza automaticamente quando há ligação.\n\nPeça a demonstração gratuita para a vossa comissão: https://festr.mldev.pt/#form-section\n\n#festr #festaspopulares #comissaodefestas"
+ }
+}

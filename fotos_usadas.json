@@ -168,5 +168,14 @@
   "link": "https://pixabay.com/photos/restaurant-kitchen-chefs-cooks-2623071/",
   "licenca": "Pixabay Content License",
   "marca": "restr"
+ },
+ {
+  "slug": "festr-post-02",
+  "semana": "festr/semana-01",
+  "fonte": "pixabay",
+  "autor": "Erad",
+  "link": "https://pixabay.com/photos/fireworks-show-pyrotechnics-535198/",
+  "licenca": "Pixabay Content License",
+  "marca": "festr"
  }
 ]
