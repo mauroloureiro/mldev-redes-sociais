@@ -1,0 +1,59 @@
+{
+  "query": "handwritten notes order phone",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "Ri_Ya",
+      "link": "https://pixabay.com/photos/thank-you-thank-you-card-greeting-6727181/",
+      "licenca": "Pixabay Content License",
+      "desc": "thank you, thank you card, greeting, love, romance, appreciation, postcard, letter, bow, ruffled, pink bow, white background, white and pink, in the knot, artsy, feeling, valuing, respect, cherish, sympathy, without words, pink ribbon, iphone background, its a time, pink magic, thank you, thank you, thank you, thank you, appreciation, appreciation, appreciation, appreciation, appreciation, respect, respect, respect",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/gcdacfc0ee89e689209ed182f1d194c587c704966d4101fb829b3a68b6ef8c8988951f3ae1ac2d3bb7b41d73ed2c2b18127a5c25fed46f931c7f4fbfa9b70a20d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/blur-cellphone-close-up-dark-2178780/",
+      "licenca": "Pixabay Content License",
+      "desc": "blur, cellphone, close-up, dark, document, encyclopedia, focus, mobile phone, note, page, paper, text, work, gray work, gray phone, gray paper, gray mobile, gray dark, gray smartphone, gray telephone, gray document, gray note, gray focus, gray closed",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/gae38f83bfa243791d77a0bffb1cc2b2b0de30be9d9bde15cf4fa7697e69d6b330e480c925c06091514bb8114e208e0130f754221c3fb5e9ecb96854db4a41bf3_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "422737",
+      "link": "https://pixabay.com/photos/hand-mobile-note-message-news-859504/",
+      "licenca": "Pixabay Content License",
+      "desc": "hand, mobile, note, message, news, call to",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g3f95d532d5a499e63db5007f794f88bdbae4fa2d741c2896f1c9d4266f104f6a25b948daf36b3149000d6aec5490660dc026cf6bafd6a75c3af360fab3674026_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/sticky-notes-note-notice-board-1284667/",
+      "licenca": "Pixabay Content License",
+      "desc": "sticky notes, note, notice board, bulletin board, communication, attach, colorful",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/ge3e645fbc1e584f3a431a5f1bcd62890e6eeb26e98e7886226b0e29d66bd638b877a29103792a7a59d927b8982f2878aca87d819a204104216356f40ba090492_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Kranich17",
+      "link": "https://pixabay.com/photos/smile-note-tear-off-happy-pleasure-4028053/",
+      "licenca": "Pixabay Content License",
+      "desc": "smile, note, tear off, happy, pleasure, smiles, smiley, smiling, laugh, emotion, to wink, joke, mouth, face, good mood, cheer up, stickies, heart, glue, to paint, write",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g6e5d5992c6050d2dd6a71e1c556cebab4ccb9e431fea391eafee469c498c0f354997641e5a21deaf410b95114ee51bedc1731e3c42c4f9280b1fc7c71b9f610d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "kaboompics",
+      "link": "https://pixabay.com/photos/woman-write-notepad-girl-female-792162/",
+      "licenca": "Pixabay Content License",
+      "desc": "woman, write, notepad, girl, female, hand, note, business, notebook, desk, work, working, table, pen, student, young, write, note, business, business, business, business, work, work, work, working, pen, pen, student, student, student, student, student",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g022a42f49138a60a3dabb10b40e6ad2f128d1c2c1bdd3cbf2692fc95cf24b151fde7766090c4ba78c9e1efda737ee0c1d05385612113e2479b40a42254f98c50_1280.jpg"
+    }
+  ]
+}
