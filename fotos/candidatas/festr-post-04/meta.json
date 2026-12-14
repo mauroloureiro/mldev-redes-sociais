@@ -1,0 +1,59 @@
+{
+  "query": "outdoor festival night stalls",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "Michelle-Maria",
+      "link": "https://pixabay.com/photos/phuket-thailand-asia-people-market-3255511/",
+      "licenca": "Pixabay Content License",
+      "desc": "phuket, thailand, asia, people, market, food vendor, restaurant, street, business, phuket, phuket, phuket, phuket, phuket, thailand",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g17dccf2e4a4ab47014e7722a85e3a3e27e6d41e18c75d98579e7d3ed902eedccc7e4bc1cbd8b51c9c0337a9d9eca93b2ab941fb300f02b4cb460ce2c46eceeea_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "danielbahrmann",
+      "link": "https://pixabay.com/photos/ferris-wheel-fair-ride-1665541/",
+      "licenca": "Pixabay Content License",
+      "desc": "ferris wheel, fair, ride, folk festival, prater, night, fairground, happy, multicoloured, entertainment, hype, pleasure, colorful, people, fair, prater, prater, fairground, fairground, fairground, fairground, fairground",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/ge4b58128d01f0bba2e67cccbb5bab6f144ae43d50411053353cc6d97b2f5b66e159d45252c51a570857e7ad58df0bae09885f76c006b71adcff3e604eb3bdda1_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "garten-gg",
+      "link": "https://pixabay.com/photos/snowflakes-snow-winter-christmas-538223/",
+      "licenca": "Pixabay Content License",
+      "desc": "snowflakes, nature, snow, winter, christmas, christmas market, nuremberg, christmas booth, people, crowd",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/gcdb65773e497566bcc75feba1ec4d7581beae678a2207723da3327abffb0ab4965f08c6b94aa8525046fb756460de8a2f1a9543fd763c60db6152d7087bfa603_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "CDPHOTOGRAPHY",
+      "link": "https://pixabay.com/photos/woman-work-celebration-festival-6736928/",
+      "licenca": "Pixabay Content License",
+      "desc": "woman, work, celebration, festival, business, people",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g8e10702140fa5a1a206d4a5244ec4ef8d1acf5576bbaa1c714dd204dd6104e080875f5b7fe761ad6d087c14beb95fbc95e09eaf0bf0ccb6f3b7b2ad3f5dab2a6_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "bluext",
+      "link": "https://pixabay.com/photos/night-view-thailand-chiang-mai-5288937/",
+      "licenca": "Pixabay Content License",
+      "desc": "night view, thailand, chiang mai, dream, nature, tree, light",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g9af7c6c4661bd1ff8a4fe0f034961d581c288533ea42d15428736a95a25fc57c0f0cc77c29626a3725b2faa0099252aef657e8158b25b12dc2a0259aa1c27feb_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "photim",
+      "link": "https://pixabay.com/photos/mother-daughter-children-people-7655996/",
+      "licenca": "Pixabay Content License",
+      "desc": "mother, daughter, children, people, advent, christmas market, night, eve, cold, blue, lights, fence, cap, santa hat",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/ge1e338a2edafaed60ec1750464419c27d7237310e1efcceaf8ecb9539ca2fea0f614c181ed3802fdfdb5cf6a1eb41d9e4f7a575719f8961cd8a2e58037f39550_1280.jpg"
+    }
+  ]
+}
