@@ -1,0 +1,26 @@
+{
+ "post-03-preconta-sem-fechar": {
+  "titulo": "Mostra o valor sem fechar a mesa.",
+  "tema": "A mesa quer saber quanto vai a conta, mas ainda vem a sobremesa; Pré-conta no menu da mesa (imprimir sem fechar)",
+  "formato": "R2 Faixa dividida",
+  "date": "2026-12-15T10:30:00+00:00",
+  "images": [
+   "post-03-preconta-sem-fechar.png"
+  ],
+  "alt": "Imagem dividida: à esquerda, uma faixa bordô com a palavra CONTA na vertical, o símbolo do Restr e o telefone; à direita, fundo creme com o logótipo do Restr, a pergunta \"Querem saber quanto vai a conta, mas ainda vem a sobremesa?\" e o título \"Mostra o valor sem fechar a mesa.\". Um tablet inclinado atravessa a divisão com o menu da Mesa 1 na app: Ver Conta, Pré-conta (Imprimir sem fechar) e Mover conta. No canto, um bolo com frutos vermelhos. Em baixo, o botão \"Agendar reunião gratuita\" e o site restr.mldev.pt.",
+  "instagram": "\"Quanto é que já vai?\" 🧾\nA mesa quer saber o valor, mas ainda falta a sobremesa e os cafés. Fechar a conta agora só para mostrar o total? Não faz sentido.\n\nNo Restr, tocas na mesa e escolhes Pré-conta: imprime sem fechar. O cliente fica a saber quanto vai, a mesa continua aberta e o que vier a seguir entra na mesma conta.\n\nE se o grupo mudar de lugar, há o Mover conta, para transferir tudo para outra mesa.\n\nQueres ver isto no teu restaurante? Marca uma reunião gratuita e sem compromisso pelo link na bio. ☕\n📞 +351 231 109 068 (chamada para a rede fixa nacional)\n\n#Restr #Restaurantes #Restauração #GestãoDeRestaurantes #Cafés #Sobremesa #Portugal",
+  "facebook": "\"Quanto é que já vai?\" A mesa quer saber o valor, mas ainda falta a sobremesa e os cafés.\n\nNo Restr não precisas de fechar a conta só para mostrar o total: tocas na mesa e escolhes Pré-conta, que imprime sem fechar. A mesa continua aberta e o que vier a seguir entra na mesma conta. Se o grupo mudar de lugar, o Mover conta transfere tudo para outra mesa.\n\nMarca uma reunião gratuita e sem compromisso: https://restr.mldev.pt/#form\n📞 +351 231 109 068 (chamada para a rede fixa nacional)\n\n#Restr #Restaurantes"
+ },
+ "post-04-bebidas-bar": {
+  "titulo": "O bar já sabe.",
+  "tema": "Bebidas que se perdem entre a sala e o bar; ecrã das Bebidas por mesa, com o tempo à vista e o botão Entregar; pergunta para comentar",
+  "formato": "R5 Conversa sala/cozinha",
+  "date": "2026-12-17T10:30:00+00:00",
+  "images": [
+   "post-04-bebidas-bar.png"
+  ],
+  "alt": "Fotografia escurecida e desfocada de um balcão de bar com garrafas e um copo com gelo. Por cima, o logótipo do Restr, o site restr.mldev.pt e duas bolhas de conversa: a Sala pergunta \"A imperial da Mesa 1 já saiu?\" e o Bar responde \"Qual imperial? Não vi talão nenhum.\". Segue-se o título \"O bar já sabe.\" e a frase \"Cada pedido chega ao ecrã das Bebidas, por mesa e com o tempo à vista.\". Em baixo, um tablet com o ecrã Bebidas da app: Mesa 1, 1× Cerveja (Imperial), 0m e o botão Entregar.",
+  "instagram": "Sexta à noite, balcão cheio.\n\"A imperial da Mesa 1 já saiu?\"\n\"Qual imperial?\" 🍺\n\nCom o Restr, o pedido não fica no bolso de ninguém. Assim que é feito, na sala ou pelo QR da mesa, aparece no ecrã das Bebidas, por mesa e com o tempo à vista. Saiu? Um toque em Entregar e fica arrumado.\n\nNo teu bar, quem é que costuma perder a imperial: a sala ou o balcão? Diz-nos nos comentários. 👇\n\nVamos conversar sobre o teu espaço: a reunião é gratuita e está no link da bio.\n📞 +351 231 109 068 (chamada para a rede fixa nacional)\n\n#Restr #Bares #Restauração #GestãoDeRestaurantes #Cafés #Restaurantes #Portugal",
+  "facebook": "Sexta à noite, balcão cheio.\n\"A imperial da Mesa 1 já saiu?\"\n\"Qual imperial?\"\n\nCom o Restr, cada pedido, feito na sala ou pelo QR da mesa, aparece no ecrã das Bebidas, por mesa e com o tempo à vista. Saiu? Um toque em Entregar.\n\nNo teu bar, quem costuma perder a imperial: a sala ou o balcão? Conta-nos nos comentários.\n\nFala connosco: https://restr.mldev.pt/#form\n📞 +351 231 109 068 (chamada para a rede fixa nacional)\n\n#Restr #Bares"
+ }
+}
