@@ -4,7 +4,8 @@ Corre todas as segundas-feiras às 07:45 (Lisboa) como tarefa agendada do Claude
 Gera as 3 publicações **dessa semana** (seg, qua e sex às 10:00, hora de Lisboa) e entrega-as ao **ERP da MLDEV** (página Marketing).
 
 Desde 01/11/2026 já não se usa o Buffer. O ERP lê `erp/fila.json` deste repositório de hora a hora, descarrega as imagens e agenda
-as publicações no calendário: publica sozinho no Facebook e no Instagram e envia à equipa o texto do LinkedIn à hora marcada.
+as publicações no calendário: publica sozinho no Facebook, no Instagram e no **perfil pessoal do Mauro no LinkedIn** (desde 21/12/2026, se estiver ligado no ERP)
+e envia à equipa o texto da **página da MLDEV no LinkedIn** à hora marcada, para publicar à mão.
 Cada publicação só é importada uma vez (chave `semana-NN/post-XX-…`), por isso nunca se reescreve uma semana já entregue.
 
 ## Passos
@@ -35,10 +36,11 @@ Cada publicação só é importada uma vez (chave `semana-NN/post-XX-…`), por 
    - **Abre cada PNG e verifica**: sem sobreposições nem quebras estranhas, nada cortado, logótipo visível, legível no telemóvel, **texto claramente mais destacado do que a foto** (nenhuma palavra se perde no fundo). Verifica também que as 3 publicações parecem claramente diferentes entre si e das últimas 6. Corrige e volta a gerar até estar limpo.
 
 4. **Descrições** em `imagens/semana-NN/descricoes.json` (mesma estrutura JSON da semana 6, mas texto variado — ver regra 9 de `marca/formatos.md`).
-   O ERP lê este ficheiro tal como está, por isso cada publicação tem de ter: `titulo`, `tema`, `formato`, `date` (ISO com o offset de Lisboa: +00:00 no inverno, +01:00 no verão, sempre às 10:00 de Lisboa), `images` (nomes dos PNG da pasta, pela ordem do carrossel), `alt`/`alts`, `instagram`, `facebook`, `linkedin`.
+   O ERP lê este ficheiro tal como está, por isso cada publicação tem de ter: `titulo`, `tema`, `formato`, `date` (ISO com o offset de Lisboa: +00:00 no inverno, +01:00 no verão, sempre às 10:00 de Lisboa), `images` (nomes dos PNG da pasta, pela ordem do carrossel), `alt`/`alts`, `instagram`, `facebook`, `linkedin`, `linkedin_perfil`.
    - Instagram: CTA com "link na bio" (redação variável) + telefone + ~7 hashtags.
    - Facebook: link direto https://mldev.pt/contactos + telefone + 2 hashtags.
-   - LinkedIn: tom institucional, contexto para empresas, link + telefone, exatamente 5 hashtags.
+   - LinkedIn (`linkedin`, página da MLDEV, publicada à mão pelo Mauro): tom institucional, contexto para empresas, link + telefone, exatamente 5 hashtags.
+   - LinkedIn pessoal (`linkedin_perfil`, desde 21/12/2026, publicado sozinho no perfil do Mauro Loureiro): **escrito como se fosse o Mauro a falar**, na 1.ª pessoa do singular. Mesma imagem, texto próprio (não é o texto da página reescrito). Regras em `marca/base.md` → "LinkedIn pessoal do Mauro".
    - Telefone sempre: "+351 231 109 068 (chamada para a rede fixa nacional)".
    - altText descritivo em cada imagem (inclui o que a foto mostra).
    - **Sem travessões** (`—` ou `–`) em nenhum texto, nem nas imagens nem nas descrições (pedido do Mauro, 16/11/2026). Ver `marca/base.md`. Confirma com `python3 -c "import re,sys;t=open(sys.argv[1]).read();print(re.findall('[—–]',t))" imagens/semana-NN/descricoes.json` (tem de dar `[]`) e o mesmo para `scripts/semanaNN.py`.

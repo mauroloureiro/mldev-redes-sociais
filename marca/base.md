@@ -5,8 +5,8 @@
 - Logótipo: símbolo "ml" — `logobranco.svg` em fundos escuros/azuis, `logopreto.svg` em fundos claros (nesta pasta).
 - Fontes: Montserrat (títulos, 900) e JetBrains Mono (acentos técnicos).
 - Slogan: "Além do código. Construído com propósito."
-- Tom: trata por "tu", em PT-PT. No LinkedIn, tom mais institucional.
-- Redes: Instagram, Facebook, LinkedIn. 1080×1080, 3 publicações por semana (seg, qua, sex às 10h).
+- Tom: trata por "tu", em PT-PT. No LinkedIn da página, tom mais institucional. No LinkedIn pessoal do Mauro, 1.ª pessoa (ver abaixo).
+- Redes: Instagram, Facebook, LinkedIn (página da MLDEV, manual) e LinkedIn pessoal do Mauro (automático, desde 21/12/2026). 1080×1080, 3 publicações por semana (seg, qua, sex às 10h).
 - CTA: formulário mldev.pt/contactos ou +351 231 109 068 (chamada para a rede fixa nacional).
 - Público: PME em Portugal.
 
@@ -16,6 +16,15 @@
 - **Desde 16/11/2026 usam-se fotografias de fundo** (ver `formatos.md` → "Foco no cliente e fotografias"). Fotos de banco de imagens (Pixabay; Pexels como alternativa), sempre ligadas ao contexto da publicação e escurecidas para o texto mandar. Nunca fotos de projetos/clientes reais, nem logótipos ou marcas de terceiros visíveis.
 - Elementos ilustrativos (nomes de encomendas, datas, horários) são fictícios e genéricos.
 - O testemunho do CAJC já foi publicado. Não repetir.
+
+## LinkedIn pessoal do Mauro (campo `linkedin_perfil`, pedido do Mauro a 16/12/2026)
+A mesma imagem da publicação sai sozinha no perfil pessoal do Mauro Loureiro (fundador da MLDEV). A página da MLDEV no LinkedIn continua a usar o texto institucional (`linkedin`), que o Mauro publica à mão.
+- **Voz do Mauro, 1.ª pessoa do singular**: "Falo todas as semanas com empresários que…", "Uma coisa que vejo muitas vezes…", "Na MLDEV, o que fazemos é…". Tom próximo, direto e profissional; o leitor é o dono ou gestor de uma PME.
+- **Começa por uma observação ou reflexão do Mauro** sobre a dor do cliente (não pelo título da imagem). Depois o porquê, e só no fim a forma como a MLDEV resolve, sem tom de anúncio.
+- **Sem histórias inventadas**: nada de "ontem um cliente disse-me…" com pormenores concretos, nomes, datas ou números. Usar observações gerais ("é uma conversa que tenho muitas vezes", "acontece em muitas empresas com quem falo"). Factos só os desta página.
+- Fecha com uma pergunta aberta ou um convite a falar ("Na tua empresa, como é?", "Se te revês nisto, fala comigo."), depois `https://mldev.pt/contactos` (o ERP acrescenta o seguimento) e 3 a 5 hashtags. Sem telefone.
+- 600 a 1300 caracteres, parágrafos curtos (1 a 3 frases), no máximo 1 ou 2 emojis (ou nenhum). Sem travessões.
+- Varia a abertura de semana para semana e entre as 3 publicações; não repetir o texto da página por outras palavras.
 
 ## Estilo visual (v4) — identidade comum, composições sempre diferentes
 - v4 (16/11/2026): fotografia contextual em fundo + texto em destaque; ver `formatos.md`.
