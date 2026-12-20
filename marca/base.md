@@ -6,8 +6,8 @@
 - Fontes: Montserrat (títulos, 900) e JetBrains Mono (acentos técnicos).
 - Slogan: "Além do código. Construído com propósito."
 - Tom: trata por "tu", em PT-PT. No LinkedIn da página, tom mais institucional. No LinkedIn pessoal do Mauro, 1.ª pessoa (ver abaixo).
-- Redes: Instagram, Facebook, LinkedIn (página da MLDEV, manual) e LinkedIn pessoal do Mauro (automático, desde 21/12/2026). 1080×1080, 3 publicações por semana (seg, qua, sex às 10h).
-- CTA: formulário mldev.pt/contactos ou +351 231 109 068 (chamada para a rede fixa nacional).
+- Redes: Instagram, Facebook, LinkedIn (página da MLDEV, manual) e LinkedIn pessoal do Mauro (automático, desde 21/12/2026). 1080×1080, 3 publicações por semana (seg, qua, sex às 10h); de 4/1 a 29/1/2027, 4 por semana segundo `marca/plano-2027-01.md`.
+- CTA: formulário mldev.pt/contactos ou WhatsApp +351 925 940 539.
 - Público: PME em Portugal.
 
 ## Regras

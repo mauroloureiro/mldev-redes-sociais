@@ -8,6 +8,14 @@ as publicações no calendário: publica sozinho no Facebook, no Instagram e no 
 e envia à equipa o texto da **página da MLDEV no LinkedIn** à hora marcada, para publicar à mão.
 Cada publicação só é importada uma vez (chave `semana-NN/post-XX-…`), por isso nunca se reescreve uma semana já entregue.
 
+## Plano de janeiro de 2027 (aprovado pelo Mauro)
+
+De **4/1 a 29/1/2027** (4 semanas) **não escolhas temas nem formatos**: segue `marca/plano-2027-01.md` à letra (temas, formatos, títulos, textos, briefs das fotos).
+- Nessas semanas há **4 publicações** por semana, nas datas e horas do plano (não às 10:00): seg 08:00 imagem; qua 12:30 carrossel; qui 08:30 publicação no LinkedIn pessoal; sex 12:00 reel.
+- Se o ERP não aceitar uma publicação sem imagem (quinta) ou um reel (sexta), gera uma imagem simples no estilo da semana para essa publicação e avisa o Mauro no resumo.
+- As regras de variedade de `marca/formatos.md` e a escolha de temas pelo `historico.md` ficam suspensas nessas 4 semanas; tudo o resto (fotos, verificações, sem travessões, entrega ao ERP, histórico) mantém-se.
+- Depois de 29/1/2027 volta ao processo normal abaixo.
+
 ## Passos
 
 1. **Verificações iniciais**
@@ -37,11 +45,11 @@ Cada publicação só é importada uma vez (chave `semana-NN/post-XX-…`), por 
 
 4. **Descrições** em `imagens/semana-NN/descricoes.json` (mesma estrutura JSON da semana 6, mas texto variado — ver regra 9 de `marca/formatos.md`).
    O ERP lê este ficheiro tal como está, por isso cada publicação tem de ter: `titulo`, `tema`, `formato`, `date` (ISO com o offset de Lisboa: +00:00 no inverno, +01:00 no verão, sempre às 10:00 de Lisboa), `images` (nomes dos PNG da pasta, pela ordem do carrossel), `alt`/`alts`, `instagram`, `facebook`, `linkedin`, `linkedin_perfil`.
-   - Instagram: CTA com "link na bio" (redação variável) + telefone + ~7 hashtags.
+   - Instagram: CTA com "link na bio" (redação variável) + WhatsApp + no máximo 5 hashtags.
    - Facebook: link direto https://mldev.pt/contactos + telefone + 2 hashtags.
    - LinkedIn (`linkedin`, página da MLDEV, publicada à mão pelo Mauro): tom institucional, contexto para empresas, link + telefone, exatamente 5 hashtags.
    - LinkedIn pessoal (`linkedin_perfil`, desde 21/12/2026, publicado sozinho no perfil do Mauro Loureiro): **escrito como se fosse o Mauro a falar**, na 1.ª pessoa do singular. Mesma imagem, texto próprio (não é o texto da página reescrito). Regras em `marca/base.md` → "LinkedIn pessoal do Mauro".
-   - Telefone sempre: "+351 231 109 068 (chamada para a rede fixa nacional)".
+   - Contacto sempre: "WhatsApp +351 925 940 539" (decisão do Mauro, 20/12/2026; deixa de se usar o fixo 231 109 068).
    - altText descritivo em cada imagem (inclui o que a foto mostra).
    - **Sem travessões** (`—` ou `–`) em nenhum texto, nem nas imagens nem nas descrições (pedido do Mauro, 16/11/2026). Ver `marca/base.md`. Confirma com `python3 -c "import re,sys;t=open(sys.argv[1]).read();print(re.findall('[—–]',t))" imagens/semana-NN/descricoes.json` (tem de dar `[]`) e o mesmo para `scripts/semanaNN.py`.
    - Abre as descrições pela dor do cliente (pergunta ou situação do dia a dia), depois a solução — sem repetir o título palavra por palavra.
