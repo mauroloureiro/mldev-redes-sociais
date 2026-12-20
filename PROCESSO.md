@@ -47,7 +47,7 @@ De **4/1 a 29/1/2027** (4 semanas) **não escolhas temas nem formatos**: segue `
    O ERP lê este ficheiro tal como está, por isso cada publicação tem de ter: `titulo`, `tema`, `formato`, `date` (ISO com o offset de Lisboa: +00:00 no inverno, +01:00 no verão, sempre às 10:00 de Lisboa), `images` (nomes dos PNG da pasta, pela ordem do carrossel), `alt`/`alts`, `instagram`, `facebook`, `linkedin`, `linkedin_perfil`.
    - Instagram: CTA com "link na bio" (redação variável) + WhatsApp + no máximo 5 hashtags.
    - Facebook: link direto https://mldev.pt/contactos + telefone + 2 hashtags.
-   - LinkedIn (`linkedin`, página da MLDEV, publicada à mão pelo Mauro): tom institucional, contexto para empresas, link + telefone, exatamente 5 hashtags.
+   - LinkedIn (`linkedin`, página da MLDEV): por agora fica vazio ("") por decisão do Mauro (20/12/2026); o ERP ignora redes sem texto. O LinkedIn é só o perfil pessoal (`linkedin_perfil`).
    - LinkedIn pessoal (`linkedin_perfil`, desde 21/12/2026, publicado sozinho no perfil do Mauro Loureiro): **escrito como se fosse o Mauro a falar**, na 1.ª pessoa do singular. Mesma imagem, texto próprio (não é o texto da página reescrito). Regras em `marca/base.md` → "LinkedIn pessoal do Mauro".
    - Contacto sempre: "WhatsApp +351 925 940 539" (decisão do Mauro, 20/12/2026; deixa de se usar o fixo 231 109 068).
    - altText descritivo em cada imagem (inclui o que a foto mostra).
