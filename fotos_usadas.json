@@ -220,5 +220,29 @@
   "link": "https://pixabay.com/photos/ferris-wheel-fair-ride-1665541/",
   "licenca": "Pixabay Content License",
   "marca": "festr"
+ },
+ {
+  "slug": "post-31",
+  "semana": "semana-12",
+  "fonte": "pixabay",
+  "autor": "HeungSoon",
+  "link": "https://pixabay.com/photos/table-tennis-ping-pong-ball-game-4046306/",
+  "licenca": "Pixabay Content License"
+ },
+ {
+  "slug": "post-31-b",
+  "semana": "semana-12",
+  "fonte": "pixabay",
+  "autor": "StartupStockPhotos",
+  "link": "https://pixabay.com/photos/startup-business-businessman-594126/",
+  "licenca": "Pixabay Content License"
+ },
+ {
+  "slug": "post-32",
+  "semana": "semana-12",
+  "fonte": "pixabay",
+  "autor": "MarieXMartin",
+  "link": "https://pixabay.com/photos/girl-smartphone-social-media-5717067/",
+  "licenca": "Pixabay Content License"
  }
 ]
