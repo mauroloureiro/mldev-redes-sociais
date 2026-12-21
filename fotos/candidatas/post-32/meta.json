@@ -1,0 +1,77 @@
+{
+  "query": "smartphone table christmas",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "TheInvestorPost",
+      "link": "https://pixabay.com/photos/man-broker-finance-stock-trading-5771545/",
+      "licenca": "Pixabay Content License",
+      "desc": "man, broker, finance, stock trading, day trading, computer, wall street, investor, money, wealth, rich, trader, day trader, investing, investment, banking, stock market, forex, sales, buying, data, research, broker, broker, broker, broker, investor, investor, investor, investor, trader, trader, forex, forex, forex, forex, forex",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g91a116cf1f7ba92a615a99d9f14dce204eb1e137de36e5b708041fd72cb07edeab66d3c4acd0787663af31249560d39575de3cc83164f44f6fe3d96d12419436_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "freestocks-photos",
+      "link": "https://pixabay.com/photos/fashion-food-drinks-people-2939999/",
+      "licenca": "Pixabay Content License",
+      "desc": "latte, coffee, hot-drink, whipped-cream, dessert, cake, cafe, table, smartphone, woman, sweater, christmas, holiday, festive, cozy, indoor, wooden, winter, snack, beverage",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g104f6c000bd445eee210772eff4e2889b52b5f9d0075302b534051536809e2ee9180cfe2a6825596f59e532e3da0f561ee4ca77ed11e4de4725f3c1d1fdfe54d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Surprising_Media",
+      "link": "https://pixabay.com/photos/woman-outdoors-fashion-clothing-8517536/",
+      "licenca": "Pixabay Content License",
+      "desc": "woman, outdoors, fashion, clothing, terrace, winter, sitting, flesh, backgammon, holidays, decoration, ornaments",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/gc140cff40be08d2db1199dd1fb4d2bd92ea37291e1a98d9d248a3a48c5b36209cf9fd9e2d1cb628e872d7affae6f5bc0066ee129f5d359741f9431732c4a1b9e_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "olkbp",
+      "link": "https://pixabay.com/photos/iphone-iphone-6-iphone-6-plus-apple-791450/",
+      "licenca": "Pixabay Content License",
+      "desc": "smartphone, mobile, phone, table, white, flower, yellow, blossom, branch, vase, glass, interior, minimal, workspace, spring, still-life, clean, modern, home, decor",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g4c937bd9a601eba928701266d0af5ddbd1a7f94cc819eae38c3468e3bd444c4a2d9a22063e0bfc53b2f520defc5dfe158171da226891ab9bcb39c44710732df9_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "MarieXMartin",
+      "link": "https://pixabay.com/photos/girl-smartphone-social-media-5717067/",
+      "licenca": "Pixabay Content License",
+      "desc": "girl, smartphone, social media, communication, cellphone, coffee, coffee cup, mobile phone, internet, digital, online, technology, social media, social media, social media, social media, social media, online",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/gaed6b8d07bfe286928e924883b889b5b9cfdac58eef447ca39df006b34084776a1dc1127b4bd1b44a300d24428eca6874011fa24905b3500afc8ac59779428df_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Ylanite",
+      "link": "https://pixabay.com/photos/desk-smartphone-iphone-notebook-3076954/",
+      "licenca": "Pixabay Content License",
+      "desc": "desk, smartphone, notebook, pen, office, white, workspace, minimal, succulent, plant, table, journal, stationery, clean, modern, blank, organized, interior, writing, copyspace",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/gca326135ed2e844eafe0564ee072d6f7c57ebd2188edfcd3cf40231fb938d0c73c13bcc2b2996d8dc5555a0423434135a79b5e5e59b13523c0cb3f9f60349a0d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "377053",
+      "link": "https://pixabay.com/photos/macbook-laptop-google-display-459196/",
+      "licenca": "Pixabay Content License",
+      "desc": "laptop, computer, notebook, workspace, desk, table, smartphone, screen, keyboard, browser, search, internet, technology, freelance, office, outdoor, wooden, portable, device, web",
+      "ficheiro": "07.jpg",
+      "url_original": "https://pixabay.com/get/g934e223b8c31683510c25c84857c2e2148ae85410c3d2bb18800cf8367a84ab8f18b911d34b2ed41e788d8505d57f01e7aca1d56f70c1ff1e4269e61a8952342_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "olkbp",
+      "link": "https://pixabay.com/photos/woman-write-notepad-girl-female-792162/",
+      "licenca": "Pixabay Content License",
+      "desc": "woman, writing, notebook, notepad, pen, hand, desk, table, coffee, cup, smartphone, mobile, workspace, study, student, business, planning, note, indoors, closeup",
+      "ficheiro": "08.jpg",
+      "url_original": "https://pixabay.com/get/g52c11480594da68e5554d3f39943bb12cfb852b935ec204fa72c99319a938720edd7ec28536dfe866fff70e64770c27b4b979e407218231890891334e43881b4_1280.jpg"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "query": "table tennis racket ball",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "Markus_Vockrodt",
+      "link": "https://pixabay.com/photos/sports-ball-leisure-time-game-3097621/",
+      "licenca": "Pixabay Content License",
+      "desc": "table-tennis, ping-pong, paddle, racket, ball, orange, blue, sport, game, equipment, indoor, closeup, recreation, leisure, training, competition, net, table, serve, focus",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/gba7a77f7bce1c89a8e4070e33c8a770f9dd83ec9b3f0241032dba0a398aa35f74056799097912aa5e2f5b090b402e6cd93cacc370245d4952eeb082692d010d9_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "djimenezhdez",
+      "link": "https://pixabay.com/photos/table-tennis-passion-sport-1208377/",
+      "licenca": "Pixabay Content License",
+      "desc": "table-tennis, ping-pong, player, paddle, racket, ball, serve, sport, competition, match, indoor, court, net, athlete, training, focus, action, blue, game, tournament",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/geb66fad23a5527e23d281b2d71ec5c6ac882e08df2620e70dee8c43f6219bb61bfdc37f63c74c3141f641d046e57cfb0247382c09fe81c2dde6a213511f911f0_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "HeungSoon",
+      "link": "https://pixabay.com/photos/table-tennis-sports-game-ball-play-4040584/",
+      "licenca": "Pixabay Content License",
+      "desc": "table tennis, sports, game, ball, play, table, racket, activities, hobby, ping-pong ball, exercise, leisure, ping-pong paddles, white room, olympic, break, ping pong, health, table tennis, table tennis, table tennis, table tennis, table tennis, ping pong, ping pong",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g83234235cabd07b8eaca1b427938308f0cee2b8adef17180e25bb9ffd6e8e90375f466d56a895746fd0c18ddd9f465c794a08ed77a098a9d9afe047f94ebfbd9_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Brett_Hondow",
+      "link": "https://pixabay.com/photos/ping-pong-table-tennis-paddles-1205609/",
+      "licenca": "Pixabay Content License",
+      "desc": "table-tennis, ping-pong, paddle, racket, bat, ball, net, table, sport, game, equipment, indoor, training, competition, recreation, leisure, serve, black, red, closeup, United States, Texas, Houston",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g45d10fc04941d94fd4e2e091edf526d4ba1b966413a93fdb23f96b4a109d2075d33ef25d7dab7e4505188a35fd3334ae3afd32dc57e95f04224473cc0d4816e3_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "anncapictures",
+      "link": "https://pixabay.com/photos/table-tennis-ping-pong-bat-1428052/",
+      "licenca": "Pixabay Content License",
+      "desc": "table-tennis, ping-pong, paddle, racket, ball, net, medal, award, sport, game, equipment, red, green, grass, outdoor, wooden, competition, training",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/gd0f29dc43c03a0b0175fdcc173528ac96956c470287ff38df718f1658d1c3dc79343334e034fc3de0a950a68865ec5a39c54037e8e8abc55d5d445f0f53dbc22_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "ignartonosbg",
+      "link": "https://pixabay.com/photos/sport-table-tennis-ball-game-6923973/",
+      "licenca": "Pixabay Content License",
+      "desc": "sport, table tennis, ball, game, paddle, table tennis, table tennis, table tennis, table tennis, table tennis",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g1bcd1e46372b8398d2baa6c99d8130122a5cef00ad54cb33b6d9eb672947cd40c534531b8da5310aab51ebd037fb18444e2cad0593a73ea3ee8637e02bbd2687_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "LeFox",
+      "link": "https://pixabay.com/photos/table-tennis-ping-pong-to-play-1039299/",
+      "licenca": "Pixabay Content License",
+      "desc": "table-tennis, ping-pong, paddle, racket, bat, ball, equipment, sport, indoor, closeup, wooden-table, red, game, recreation, training, club, net, serve, competition, leisure",
+      "ficheiro": "07.jpg",
+      "url_original": "https://pixabay.com/get/g4907ea7f24d40fdda953ca886ec5dc2a209b14fe736ad42d57e9e321c472d70ba7601871ff416ee9d59042865a2dd282f3e16b5e0d405ccb5a85bc8f1aadc088_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "HeungSoon",
+      "link": "https://pixabay.com/photos/table-tennis-ping-pong-ball-game-4046306/",
+      "licenca": "Pixabay Content License",
+      "desc": "table-tennis, ping-pong, paddle, racket, ball, white-ball, rubber, red, blue, sport, game, equipment, bat, handle, indoor, closeup, competition, recreation, table, training",
+      "ficheiro": "08.jpg",
+      "url_original": "https://pixabay.com/get/g4654b38a17bbd6a613c75ce879180d8d017ee47744ed1515f8fbec83610a209ebf90e1cdcca23ca1284765797b7a0ffdc340719bd3c1603f469540ccb6565078_1280.jpg"
+    }
+  ]
+}
