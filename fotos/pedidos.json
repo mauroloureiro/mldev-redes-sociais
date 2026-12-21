@@ -1,1 +1,6 @@
-[]
+[
+ {"slug": "festr-post-05", "query": "street food grill night", "n": 6},
+ {"slug": "festr-post-05-b", "query": "sausages grill barbecue", "n": 6},
+ {"slug": "festr-post-06", "query": "paper tickets roll", "n": 6},
+ {"slug": "festr-post-06-b", "query": "festival crowd lights evening", "n": 8}
+]
