@@ -1,0 +1,59 @@
+{
+  "query": "street food grill night",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "pjmoshi",
+      "link": "https://pixabay.com/photos/night-market-barbecue-figure-671072/",
+      "licenca": "Pixabay Content License",
+      "desc": "night-market, street-food, barbecue, grill, skewer, food-stall, vendor, night, smoke, urban, city, outdoor, evening, street, china, chinese, neon, market, cooking, stall",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g0a68d784bfb6fd2a8fb2e5b4610a40cbe5d52f1eb45b5969ecafa8597c4e9bd3563f27030bc632d8d3a88d99e810ea57fe229f977ffde19e28057564554b5492_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "WilliamCho",
+      "link": "https://pixabay.com/photos/cooking-fire-southeast-asia-vietnam-4568742/",
+      "licenca": "Pixabay Content License",
+      "desc": "cooking, fire, southeast asia, vietnam, da nang, night market, grill, food, chef, street food, night market, night market, street food, street food, street food, street food, street food, Vietnam, Da Nang",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/gacffe033cdc0c2537b6bb458e57b519462fee7cf137419fcd331b9e76bdec739d01d4520bb71860982d29bf0ef620be8d35336aa2a54e1063ec8b30a40b66374_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/japanese-restaurant-people-men-2596879/",
+      "licenca": "Pixabay Content License",
+      "desc": "japanese, restaurant, izakaya, yakitori, grill, skewer, dining, dinner, food, kitchen, chef, smoke, interior, curtain, lantern, counter, street-food, traditional, cozy, night",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g22731db4908ef1a4c30deafec5e7e613f1c8de05da7611eff89b4a27b1ad272c78ab28aec3b846e1bc42b4cd2ce064bda2f437acb1194e73f9b9e8489f2c0d8a_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "darkness_s",
+      "link": "https://pixabay.com/photos/chiangmai-market-night-thailand-5308180/",
+      "licenca": "Pixabay Content License",
+      "desc": "chiangmai, market, night, thailand, bazaar, yakitori, food, chicken, grill, bbq, barbecue, restaurant, local, fun, pleasure, leisure, lighting, travel, evening, tourism, saturday, vacation, asia, asian, weekend, chiangmai, yakitori, yakitori, yakitori, yakitori, yakitori, saturday",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g581d72433ad65e642ea325c95d52e7eeba2139e877b83d8e821f91d2b034936057a837dffa1ea4ce12cd14a2bf7b420a2744f364ea4afaa6daf1f184e24a4bf6_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "focusonpc",
+      "link": "https://pixabay.com/photos/barbecue-meat-string-skewers-food-3406333/",
+      "licenca": "Pixabay Content License",
+      "desc": "skewer, barbecue, grill, street-food, snack, meat, vegetable, tofu, mushroom, pepper, seaweed, sausage, vendor, market, asian-food, savory, night-market, wooden-stick, assortment, stall",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g70d0806f2528b81d851f7fd4ec1044605bf9872274854f76b867983b84dba9582aacddfd31bfb69ee464909fe5fb1eeb4537f5ff1995e199554295786974e0ea_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "cegoh",
+      "link": "https://pixabay.com/photos/taiwanese-%E5%A4%A7%E8%82%A0%E5%8C%85%E5%B0%8F%E8%82%A0-sausage-pork-1057832/",
+      "licenca": "Pixabay Content License",
+      "desc": "taiwanese, street-food, sausage, sticky-rice, glutinous-rice, pork, grill, grilled, garlic, snack, bun, rice-sausage, traditional, savory, closeup, barbecue, night-market, cooked, meat, food",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g1ebf59be04884cb096014ed8a8acd5529ac5a3d41636e452cd904c33394338ed2cc590715fce53341617fa3263283546af1ebb055ff92ad60eaaaa009a2dfa3b_1280.jpg"
+    }
+  ]
+}

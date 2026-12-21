@@ -1,0 +1,59 @@
+{
+  "query": "sausages grill barbecue",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "jwvein",
+      "link": "https://pixabay.com/photos/grilling-sausage-meat-fork-chicken-10308297/",
+      "licenca": "Pixabay Content License",
+      "desc": "grilling, sausage, meat, fork, nature, chicken, charcoal, grill grate, fire, outdoor, picnic, smoke, summer, cooking, relaxation, glowing, chill, grill tools, barbecue, lifestyle",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/gef83f0e7545ddf44fbcf991f6ed0e118b10cb780723a89a2de90d6dffc2b406c1c58cb0920e916c0ebe076b4c99e604ca15fde6670870982618996277f7d6f33_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "webandi",
+      "link": "https://pixabay.com/photos/sausages-barbecue-grill-3524649/",
+      "licenca": "Pixabay Content License",
+      "desc": "sausages, barbecue, grill, nature, barbecue party, grill party, meat, food, delicious, grilling, bbq, tasty, summer, closeup",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g3cee31362835e5fd90800c62416a006086ef90321a985dd93911d149771a4290c9e4f49da1aaf2bab93c49a9fa174d2fa2f5bad8c23de5fa83513d282bca09ae_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Domihattenberger",
+      "link": "https://pixabay.com/photos/grill-steak-meal-flesh-grilling-8434113/",
+      "licenca": "Pixabay Content License",
+      "desc": "grill, steak, meal, flesh, grilling, money, fire, smoke, cook, grill, grill, grill, grill, grill, grilling, money",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g30fa32a5a89780bd611ba8db17ed6cb0bb7857915d20931656a8092d36f39c9365bf15fe96f57bfdad889b2f912be82b0a547e5d54ecd5e4a9424287d7622f24_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Couleur",
+      "link": "https://pixabay.com/photos/sausage-grilling-meat-grill-10289027/",
+      "licenca": "Pixabay Content License",
+      "desc": "sausage, grilling, meat, grill, nature, grill grate, heat, tasty, picnic, summer, outdoor, barbecue, fast food, simple meal, roasted, fried, spiced, moonlight, snack, delicious",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g68727d1f11ea57b364959383d7296200bf5501cc01970a6eff846c50a177c063aeb46d31a12c3037a17016ef5bd6f4ee8ed7b2fe6a493e27c1a551f5569d8ab4_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "webandi",
+      "link": "https://pixabay.com/photos/grilling-grill-grilled-meats-party-5235281/",
+      "licenca": "Pixabay Content License",
+      "desc": "grill, charcoal-grill, grill-grate, bratwurst, sausage, chicken, chicken-meat, grilled-meat, barbecue, barbecue-party, summer, food, meat, grilled-dish, grilling, embers, garden, close-up, outdoor-kitchen, grill-sausage",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g9e095dde8a8052cc8f30830eb0cb2bda46fcf7cf2d9f905247b784a15fe649a1b781c9b80d2541a0efbf988668eb95641ee73667b403361ee8cfc73627c3df43_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "webandi",
+      "link": "https://pixabay.com/photos/sausages-steaks-grilling-barbecue-6275844/",
+      "licenca": "Pixabay Content License",
+      "desc": "sausages, steaks, grilling, barbecue, cooking, grill, meats, grilled, bbq, cook, eat, delicious, barbeque, pork sausages, heat, hot, grill, grill, grill, barbeque, barbeque, barbeque, barbeque, barbeque",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/ga482a5dabd78a7cc97a26c55612c58a09895b49f2c72e2f5b43b034bf0906829abb2303ee0437db0f88ab1709ecc1f57411ebb2903212fde9a594dd6e8a733ca_1280.jpg"
+    }
+  ]
+}
