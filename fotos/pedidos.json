@@ -1,1 +1,6 @@
-[]
+[
+ {"slug": "restr-post-05", "query": "christmas dinner restaurant table", "n": 6},
+ {"slug": "restr-post-05-b", "query": "restaurant long table group", "n": 6},
+ {"slug": "restr-post-05-c", "query": "roast dinner plate", "n": 6},
+ {"slug": "restr-post-06", "query": "coffee cup top view", "n": 6}
+]
