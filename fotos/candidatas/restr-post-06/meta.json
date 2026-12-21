@@ -1,0 +1,59 @@
+{
+  "query": "coffee cup top view",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "PublicDomainPictures",
+      "link": "https://pixabay.com/photos/coffee-beans-cup-cup-of-coffee-15994/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, bean, cup, coffee-cup, black-coffee, caffeine, beverage, drink, hot-drink, espresso, roasted, aroma, cafe, breakfast, brown, background, top-view, closeup, ceramic, saucer",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g79befb20538a9ace0a85d1095c7717ab68fcb7eae23f5af504ea6454862f4cb8bb972a8212d1ede5b1badaa1c62f29cf_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Christoph",
+      "link": "https://pixabay.com/photos/coffee-coffee-beans-cup-coffee-cup-171653/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, coffee-bean, coffee-cup, mug, ceramic, espresso, caffeine, beverage, roasted, brown, orange, spill, scattered, aroma, breakfast, cafe, still-life, top-view, copy-space, dark",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g5bc17822e42b504a4991c2a89858f724473998f3417608ec20be0f49476f8202283a4557f899f67614e857264e317b5bedb18668bf28f97f80960e4ffaa1da08_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "PublicDomainPictures",
+      "link": "https://pixabay.com/photos/coffee-beans-cup-cup-of-coffee-20486/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, coffee-bean, black-coffee, coffee-cup, cup, beverage, drink, caffeine, aroma, roasted, brown, white, hot-drink, cafe, flat-lay, top-view, background, texture, breakfast, espresso",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/ged19bfa6e42be4e0ae32876180e91b8dd42ea65fe78d5dba326e0b4752dc61c34fa0d01ba8b86846aa6248a50620b2c0_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/caffeine-coffee-cup-coffee-cup-1866758/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, latte, latte-art, cup, coffee-cup, beverage, drink, caffeine, espresso, foam, milk, barista, cafe, breakfast, morning, hot, creamy, brown, wooden, top-view",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/gd137ac8cc2d4a7d93718a6b5c1df9cf27b85e57d899d330b2c411d1451f9d388050eb045a4718eb38b59b8e04b4252c16900a9a0819ca1afb707eff178db7db4_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Negative-Space",
+      "link": "https://pixabay.com/photos/coffee-coffee-beans-cup-mug-beans-1324126/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, coffee-bean, roasted-coffee, caffeine, cup, mug, brown, aroma, beverage, espresso, background, texture, top-view, closeup, food, cafe, full-frame, seed, freshness, ingredient",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g404c54419c7880ec67e0345655db82cb8264ad50ff002f23378d42d1d259ee2338041264e338cf1b0f2339bc64f9d6ab35ebca64890c7e48355b427193e9febf_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "freephotocc",
+      "link": "https://pixabay.com/photos/workspace-coffee-laptop-macbook-1280538/",
+      "licenca": "Pixabay Content License",
+      "desc": "workspace, coffee, laptop, eyeglasses, flat-lay, desk, wooden-table, computer, technology, office, coffee-cup, notebook, screen, plant, minimal, mockup, top-view, dark, brown, copy-space",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g905985f575a3805ed26859ceca3b1cefeb11fcce5a0f69ec8db0180574feeec5ec551bc3a790bbb8d6fbe3e8e02f2d0450ad37b0d2a3203d5d8fe065fe5a4af1_1280.jpg"
+    }
+  ]
+}

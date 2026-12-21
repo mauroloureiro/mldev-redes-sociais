@@ -1,0 +1,59 @@
+{
+  "query": "christmas dinner restaurant table",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "mariya_m",
+      "link": "https://pixabay.com/photos/decoration-christmas-sylvester-6900215/",
+      "licenca": "Pixabay Content License",
+      "desc": "decoration, christmas, sylvester, to celebrate, table, covered, my festival season, myfestiveseason, christmas, christmas, christmas, christmas, christmas, table, table",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g9b55b9a97e845d53ea8af26294ac1666248353aa2c7fbbd58685959b5c9abf6a9929c1ce5b85995b6b07ad2c449d4f20ad683d58ed4e775522ad27209bb8c360_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "planet_fox",
+      "link": "https://pixabay.com/photos/table-wine-wine-glass-celebration-4718533/",
+      "licenca": "Pixabay Content License",
+      "desc": "table, wine, wine glass, celebration, christmas ball, holiday, wine, wine, wine, wine, wine",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g4eab13d2394928d7c8601639d6b3013859f6e9c7cf970a97b8d5dfd7abce677870ebb7cdcdc33d647beff535d4fb55ab6019491e5fa1b8a027558c8e784ffc70_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "cskkkk",
+      "link": "https://pixabay.com/photos/meat-dining-restaurant-pickle-food-7679191/",
+      "licenca": "Pixabay Content License",
+      "desc": "meat, dining, restaurant, pickle, food",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g90c704c7b2538b3bf003e3d177b69b4a6efb13eaefe0b80f5c9bf848698e0a7abe2f75db488844b65708a472d37b7b82906b71ba309fdde0f7a9ee5194f57ad2_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "cskkkk",
+      "link": "https://pixabay.com/photos/pasta-meat-dining-restaurant-food-7679188/",
+      "licenca": "Pixabay Content License",
+      "desc": "pasta, meat, dining, restaurant, food, cooking",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g46e72a1261f9625e70a3c0568786bd43dd8289e7fe4441e1f331d853c71fe719f34006ae85c06be80f8b1899f09be7766c468da16b27825823cd24fe1230cacb_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "kamiel79",
+      "link": "https://pixabay.com/photos/christmas-dinner-table-festive-583369/",
+      "licenca": "Pixabay Content License",
+      "desc": "christmas, dinner, table-setting, holiday, festive, candle, centerpiece, glassware, plate, bowl, napkin, cutlery, restaurant, celebration, seasonal, elegant, decoration, dining, banquet, winter",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/gbce679889ad0a58509db29937bcf1ebe59a0d5810a058415ef21e5e1700c228a24bf89110fef9bd78f186d43519fe8fd43aa4234038f1de7e6d089d7bc470eb6_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "karriezhu",
+      "link": "https://pixabay.com/photos/food-dishes-restaurant-meal-menu-1050813/",
+      "licenca": "Pixabay Content License",
+      "desc": "food, restaurant, meal, dinner, table, asian, chopstick, rice, fried-rice, stir-fry, soup, plate, bowl, flat-lay, overhead, dining, lunch, wooden-table, garnish, hand",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g4d1223bf1472390df7ad9de60edff032cae12913b78a35c7682e8eb6da83dc6b0cf2aad2c3642236b35c583bef5026f59197d9a9e641af5c96ba917065124a9d_1280.jpg"
+    }
+  ]
+}

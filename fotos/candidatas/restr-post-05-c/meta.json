@@ -1,0 +1,59 @@
+{
+  "query": "roast dinner plate",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "RitaE",
+      "link": "https://pixabay.com/photos/pork-roast-meat-roasted-pork-6175779/",
+      "licenca": "Pixabay Content License",
+      "desc": "pork, roast, pork-roast, crackling, crispy, sliced, meat, roasted, dinner, meal, dumpling, bread-dumpling, gravy, savory, homemade, traditional, plate, parsley, tomato, closeup",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/gf7e534f1076b56fa2501ae2ab1f8b0a31f065fac479a93e2c43eeaf9d49f1b6b40193d68458f588bdd79fdd5e471134fcd0a8b9fbdfeb262502549d7216e16ad_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "RitaE",
+      "link": "https://pixabay.com/photos/roast-pork-roast-crust-dumplings-4483833/",
+      "licenca": "Pixabay Content License",
+      "desc": "roast pork, roast crust, dumplings, pig, bread dumplings, knödl, rind, grill, flesh, crust, food, pork roast, piece of meat, crispy, meal, cook, having lunch, bavarian, bavaria, hearty, content",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g707aa4dfd1cb632e5e36c9e5c5218ba98192db09b0fd9e90112294496c2e7c3d6fdff4b629263949031c7aa73db2e84ce9c0c1fb3bb643284b3508390d780f51_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "vivienviv0",
+      "link": "https://pixabay.com/photos/friends-celebration-dinner-table-581753/",
+      "licenca": "Pixabay Content License",
+      "desc": "friend, gathering, celebration, dinner, table, meal, food, party, plate, beer, glass, napkin, tablecloth, table-setting, roast, yorkshire-pudding, dining, social, festive, indoor",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/gf9752c993515f5f3ccfcb37a69f0fff204ec4165b8241b6487fec8aaac96e6a9dbe07f9ba2c62325a54e6109d781383f800e6c1cd361aadb842788f0fb8234e8_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "hansbenn",
+      "link": "https://pixabay.com/photos/chicken-roast-chicken-1807883/",
+      "licenca": "Pixabay Content License",
+      "desc": "chicken, roast-chicken, roasted, poultry, food, meal, dinner, cooked, baked, golden, crispy, whole, homemade, plate, kitchen, savory, protein, meat, seasoned, closeup",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g1f1572a71a689c6d7676a41b431eb75a111bc479f04147c8e89d193b95d43565fc4aba0e086ccd465f938102e2e56caa2ffa4eed83cf186ad8d907f8b432cbad_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "RitaE",
+      "link": "https://pixabay.com/photos/duck-roast-duck-roasted-duck-2957809/",
+      "licenca": "Pixabay Content License",
+      "desc": "roast-duck, duck, poultry, meal, dinner, plate, potato-dumpling, red-cabbage, baked-apple, rosemary, parsley, crispy-skin, roasted, traditional, festive, christmas, german-cuisine, food, main-course, still-life",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g6a3aa484c72343f18e40ea930a7a7c121dc9b704fb158f4f929b6411bfe1f265e53cb31f8307524cdb17c4f41f6a42ccfddca5c87dfea00bf637b4630fe6e9bb_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Hans",
+      "link": "https://pixabay.com/photos/sauerbraten-flesh-meat-dish-2512441/",
+      "licenca": "Pixabay Content License",
+      "desc": "sauerbraten, beef-roast, pot-roast, beef, gravy, spaetzle, dumpling, side-dish, dish, meal, lunch, dinner, hearty, savory, traditional, german, rosemary, parsley, plate, closeup",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g0b2af2ceff0b3ad88d3d9e169b25c06bb9bedd13bf6d164fd273d7865dde897ef2046d40de1817dda2c5451ea0bd6b985d235b1fbc8fe0aa43b0b25e67cce0ea_1280.jpg"
+    }
+  ]
+}
