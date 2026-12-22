@@ -73,7 +73,7 @@ Nunca desenhar ecrãs inventados. Pode recortar uma zona de uma captura.
 - E-mail: geral@mldev.pt (pode aparecer). **Telefone: não usar** (decisão do Mauro).
 
 ## Identidade visual
-**Logótipo**: símbolo da app (`festr/marca/logos/simbolo.png`, PNG com fundo transparente; `simbolo_branco.png` para fundos escuros e roxos) + a palavra "Festr" em Plus Jakarta Sans 800. Enquanto o símbolo não estiver na pasta, `logo()` mostra só a palavra "Festr".
+**Logótipo**: símbolo da app (hexágono com pinhata, confettis e nota musical; enviado pelo Mauro a 22/12/2026) em `festr/marca/logos/simbolo.png` (PNG transparente, fundo claro) e `simbolo_branco.png` (o mesmo com contorno branco, para fundos escuros, roxos e fotografias) + a palavra "Festr" em Plus Jakarta Sans 800, com `logo()`/`topo()`. Não usar a palavra "FESTR" de letras arredondadas da versão com texto: nas publicações a palavra é sempre em Plus Jakarta Sans.
 
 **Paleta** (cores da app)
 | Cor | Hex | Uso |

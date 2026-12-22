@@ -74,16 +74,17 @@ def fundo(tema="claro"):
             f'background:radial-gradient(circle,{mancha} 0%,rgba(0,0,0,0) 68%)"></div>')
 
 
-def logo(tema="claro", altura=52):
+def logo(tema="claro", altura=56):
     """Logótipo: símbolo (festr/marca/logos/simbolo.png ou simbolo_branco.png em fundos escuros/roxo) + "Festr".
+    O símbolo sai 1,22 vezes mais alto do que `altura` (tem confettis à volta) sem empurrar o resto da linha.
     Enquanto o símbolo não estiver na pasta, aparece só a palavra "Festr"."""
     t = TEMAS[tema]
     nome = "simbolo.png" if tema == "claro" else "simbolo_branco.png"
     f = LOGOS / nome
     if not f.exists():
         f = LOGOS / "simbolo.png"
-    sim = (f'<img src="data:image/png;base64,{_b64(f)}" style="height:{altura}px;display:block">' if f.exists() else "")
-    return (f'<div style="display:flex;align-items:center;gap:{int(altura*.26)}px">{sim}'
+    sim = (f'<img src="data:image/png;base64,{_b64(f)}" style="height:{int(altura*1.22)}px;display:block;margin:-{int(altura*.11)}px 0">' if f.exists() else "")
+    return (f'<div style="display:flex;align-items:center;gap:{int(altura*.24)}px">{sim}'
             f'<span style="font-weight:800;font-size:{int(altura*.78)}px;letter-spacing:-1.2px;color:{t["txt"]}">Festr</span></div>')
 
 
