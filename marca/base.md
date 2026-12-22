@@ -10,6 +10,13 @@
 - CTA: formulário mldev.pt/contactos ou WhatsApp +351 925 940 539.
 - Público: PME em Portugal.
 
+## Mensagem em vigor (22/12/2026, decisões 38 e 39 do Mauro). Vale para todos os temas de software de gestão.
+- Vendemos programas de gestão **novos**, feitos de raiz pela MLDEV para a empresa do cliente. Frase: «A tua empresa ainda trabalha em folhas de Excel e programas que não falam entre si? Fazemos um programa de gestão só para ela: vendas, stocks, produção e CRM num só sítio, entregue por fases.»
+- Como trabalhamos: 1. vemos como a equipa trabalha hoje e o que faz à mão ou no Excel; 2. proposta gratuita, com as fases; 3. desenvolvemos o programa de raiz, por fases; 4. suporte e manutenção depois da entrega.
+- Nunca prometer completar, manter, ligar ou integrar o programa que o cliente já tem. Nunca dizer que o cliente pode não precisar de nós. Não dizer mal de outros programas nem escrever nomes de marcas.
+- O programa da MLDEV **não emite faturas** e não substitui o programa de faturação. Se o texto falar de faturas: «As faturas continuam a sair do teu programa de faturação.»
+- Dados: «Passamos os dados que já tens para o programa novo.» Sem prometer prazos, preço nem que passa tudo.
+
 ## Regras
 - **Sem travessões** (pedido do Mauro, 16/11/2026): nunca usar `—` nem `–` em imagens, títulos, descrições ou alt text. Usar ponto, vírgula, dois pontos ou parênteses; falas/diálogos entre aspas “…”; intervalos com “a” ou “ou” (ex.: “1 ou 2”, “16 a 20/11”). Antes do push, procurar `—` e `–` em `descricoes.json` e no script da semana e corrigir.
 - Não mostrar projetos nem clientes pelo nome. Falar de serviços, processo, perguntas frequentes e números gerais.
@@ -40,10 +47,11 @@ A mesma imagem da publicação sai sozinha no perfil pessoal do Mauro Loureiro (
 - 50+ projetos concluídos · 5+ anos de experiência · 30+ clientes ativos · 98% de satisfação
 - Sede na Figueira da Foz, a trabalhar a nível nacional. Proposta gratuita.
 - Serviços: Software de Gestão (ERP/CRM), Websites, Aplicações Móveis, Consultoria IT, Suporte & Manutenção
-- Apps: Flutter. Publicação nas lojas incluída. Backend e painel de gestão incluídos. Integração com ERP, CRM e pagamentos. App simples 2–3 meses, complexa 4–6 meses. Precisa de manutenção (iOS/Android mudam todos os anos). Modo offline, notificações push.
-- Software de gestão: simples 2–3 meses, ERP/CRM completo 4–8 meses. Módulos: comercial/vendas, stocks/armazém, produção, CRM, RH, portal de cliente/fornecedor. Dashboard em tempo real, permissões, relatórios PDF/Excel. Integra com ERP, contabilidade e outras ferramentas. Web e mobile, sem instalações. Entregas faseadas.
+- Apps: Flutter. Publicação nas lojas incluída. Backend e painel de gestão incluídos. Integração com pagamentos. Primeira versão em 6 a 8 semanas. Precisa de manutenção (iOS/Android mudam todos os anos). Modo offline, notificações push.
+- Software de gestão: programa novo, feito de raiz para a empresa. Simples 2–3 meses, ERP/CRM completo 4–8 meses. Módulos: comercial/vendas, stocks/armazém, produção, CRM, RH, portal de cliente/fornecedor. Dashboard em tempo real, permissões, relatórios PDF/Excel. Não emite faturas e não se promete ligação a outros programas. Web e mobile, sem instalações. Entregas faseadas.
 - Websites ("Websites que convertem"): de landing pages a portais corporativos. Design personalizado, SEO, performance, responsive/mobile-first, CMS integrado, segurança e manutenção.
 - Suporte & Manutenção: monitorização 24/7 com alertas automáticos, backups automáticos diários, atualizações de segurança, SLA em contrato, correção de bugs, relatório mensal.
 - Consultoria IT: auditoria tecnológica, roadmap digital, seleção de ferramentas e fornecedores, gestão de projetos IT, formação de equipas. Processo: diagnóstico → relatório e recomendações → plano de ação → acompanhamento contínuo.
+- Propriedade: os dados são do cliente e, após pagamento integral, o código também (exceto componentes open-source ou de terceiros). Sem licença por utilizador.
 - Custo: depende da complexidade, funcionalidades e plataformas. Orçamento personalizado, proposta gratuita.
 - Processo em 6 passos: Descoberta → Proposta & Planeamento → Design & Prototipagem → Desenvolvimento → Testes & Revisão → Lançamento & Crescimento

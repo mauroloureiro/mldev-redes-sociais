@@ -8,12 +8,21 @@ as publicações no calendário: publica sozinho no Facebook, no Instagram e no 
 e envia à equipa o texto da **página da MLDEV no LinkedIn** à hora marcada, para publicar à mão.
 Cada publicação só é importada uma vez (chave `semana-NN/post-XX-…`), por isso nunca se reescreve uma semana já entregue.
 
-## Plano de janeiro de 2027 (aprovado pelo Mauro)
+## Plano de janeiro de 2027 (textos com a mensagem nova, v3, aprovados pelo Mauro a 22/12/2026)
 
 De **4/1 a 29/1/2027** (4 semanas) **não escolhas temas nem formatos**: segue `marca/plano-2027-01.md` à letra (temas, formatos, títulos, textos, briefs das fotos).
 - Nessas semanas há **4 publicações** por semana, nas datas e horas do plano (não às 10:00): seg 08:00 imagem; qua 12:30 carrossel; qui 08:30 publicação no LinkedIn pessoal; sex 12:00 reel.
 - Se o ERP não aceitar uma publicação sem imagem (quinta) ou um reel (sexta), gera uma imagem simples no estilo da semana para essa publicação e avisa o Mauro no resumo.
 - As regras de variedade de `marca/formatos.md` e a escolha de temas pelo `historico.md` ficam suspensas nessas 4 semanas; tudo o resto (fotos, verificações, sem travessões, entrega ao ERP, histórico) mantém-se.
+- **Reels:** só publiques um MP4 que termine com «Um programa de gestão só para a tua empresa.» Se terminar com outra frase, é a versão antiga: não o publiques e avisa o Mauro.
+- **Quinta:** o ERP aceita publicações sem imagem no LinkedIn. Deixa `images` vazio, preenche só `linkedin_perfil` e deixa `instagram`, `facebook` e `linkedin` vazios (""). As stories e a sondagem de 28/1 são feitas à mão pelo Mauro: não as cries e lembra-o no resumo.
+- **Sexta (reel): este ponto manda sobre os anteriores.** Os 4 reels já estão feitos e aprovados em `marca/reels-janeiro/`. Não geres imagem nem vídeo para sexta.
+  1. Em `marca/reels-janeiro/entradas-reels.json`, escolhe a entrada com a data da sexta desta semana (8/1 R1, 15/1 R2, 22/1 R3, 29/1 R4).
+  2. Copia o MP4 indicado em `images` para `imagens/semana-NN/`, com o mesmo nome.
+  3. Copia a entrada para `imagens/semana-NN/descricoes.json`, junto das outras publicações da semana, sem mudar textos, data nem chave. `images` leva só o MP4: nenhuma capa nem imagem ao lado, senão o ERP recusa. Mantém `{link}` tal como está.
+  4. Confirma que o endereço raw do MP4 devolve 200 antes de acrescentares a semana a `erp/fila.json`.
+  5. No `historico.md`, regista «Reel R1» (ou R2, R3, R4) com o título, sem gastar um número de publicação.
+  6. Se a pasta ou o MP4 não existir: gera uma imagem simples no estilo da semana, deixa `linkedin_perfil` vazio (o texto fala de um vídeo) e avisa o Mauro.
 - Depois de 29/1/2027 volta ao processo normal abaixo.
 
 ## Passos
@@ -29,6 +38,7 @@ De **4/1 a 29/1/2027** (4 semanas) **não escolhas temas nem formatos**: segue `
    - Escolhe 3 formatos **diferentes entre si e diferentes dos da semana anterior**, cumprindo as regras de `marca/formatos.md` (F1 objeto herói no máximo 1 vez a cada 2 semanas, carrossel pelo menos 1 vez a cada 2 semanas, 1 publicação de interação por semana, CTA completo no rodapé em no máximo 1 imagem).
    - Varia também fundo, composição e cor de uma publicação para a outra. O objetivo é que o feed não pareça repetitivo.
    - **Foco no cliente** (obrigatório desde 16/11/2026): cada publicação parte de uma dor/situação real de uma PME e mostra o serviço como solução. Ver `marca/formatos.md` → "Foco no cliente e fotografias".
+   - **Mensagem** (obrigatória desde 22/12/2026): a solução é um programa novo feito pela MLDEV para a empresa. Segue `marca/base.md` → "Mensagem em vigor", mesmo que publicações antigas digam outra coisa.
    - Regras: nunca nomear projetos nem clientes; usar só os factos confirmados em `marca/base.md`; tratar por "tu" (LinkedIn institucional).
 
 3. **Gerar imagens**
