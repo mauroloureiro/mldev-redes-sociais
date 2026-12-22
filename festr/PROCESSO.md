@@ -52,5 +52,6 @@ O ERP (app.mldev.pt, página Marketing, marca Festr) lê `festr/erp/fila.json` d
    - Commit e push para `main` das imagens, do script e do `descricoes.json`. Confirma que os links raw (`https://raw.githubusercontent.com/mauroloureiro/mldev-redes-sociais/main/festr/imagens/semana-NN/...`) devolvem 200.
    - Acrescenta `"semana-NN"` a `festr/erp/fila.json`, atualiza `festr/historico.md` (número, datas, formato, fundo, foto, captura, tema, título) e faz push.
    - O ERP importa dentro de 1 hora. Se as contas do Festr ainda não estiverem ligadas no ERP, as publicações ficam agendadas e não saem: lembra o Mauro.
+   - **Refazer uma semana já importada** (só com pedido do Mauro): dar nomes novos às imagens e às chaves (ex.: `post-05-tema-logo`) e acrescentar `"substitui": "festr/semana-NN/post-05-tema"` (a chave antiga). O ERP (desde 22/12/2026) atualiza a publicação que já tinha (imagens, textos e data) em vez de criar outra. Só funciona na mesma semana e se ainda não tiver saído.
 
 8. **Resumo ao Mauro**: envia as imagens e um resumo curto (títulos, formatos, datas). Se algo falhar, avisa com o motivo.
