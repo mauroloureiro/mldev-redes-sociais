@@ -11,7 +11,7 @@ Cada publicação só é importada uma vez (chave `semana-NN/post-XX-…`), por 
 ## Plano de janeiro de 2027 (textos com a mensagem nova, v3, aprovados pelo Mauro a 22/12/2026)
 
 De **4/1 a 29/1/2027** (4 semanas) **não escolhas temas nem formatos**: segue `marca/plano-2027-01.md` à letra (temas, formatos, títulos, textos, briefs das fotos).
-- Nessas semanas há **4 publicações** por semana, nas datas e horas do plano (não às 10:00): seg 08:00 imagem; qua 12:30 carrossel; qui 08:30 publicação no LinkedIn pessoal; sex 12:00 reel.
+- Nessas semanas há **4 publicações** por semana, nas datas e horas do plano: seg 10:00 imagem ou carrossel; qua 12:30 carrossel; qui 08:30 publicação no LinkedIn pessoal; sex 12:00 reel.
 - Se o ERP não aceitar uma publicação sem imagem (quinta) ou um reel (sexta), gera uma imagem simples no estilo da semana para essa publicação e avisa o Mauro no resumo.
 - As regras de variedade de `marca/formatos.md` e a escolha de temas pelo `historico.md` ficam suspensas nessas 4 semanas; tudo o resto (fotos, verificações, sem travessões, entrega ao ERP, histórico) mantém-se.
 - **Reels:** só publiques um MP4 que termine com «Um programa de gestão só para a tua empresa.» Se terminar com outra frase, é a versão antiga: não o publiques e avisa o Mauro.
