@@ -1,4 +1,4 @@
-"""Festr, semana-03 (qua 23/12/2026 e sáb 26/12/2026, 10:30 Lisboa).
+"""Festr, semana-03 (refeita a 22/12/2026 com o logótipo; nomes com -logo para o ERP voltar a importar) (qua 23/12/2026 e sáb 26/12/2026, 10:30 Lisboa).
 post-05: FS7 Carrossel "uma noite de festa" (6 slides), fundo roxo, notas do pedido da mesa à cozinha
          (capturas reais: sala-mesas e cozinha; fotografia de grelha na capa). CTA no último slide.
 post-06: FS5 Antes / Depois, fundo claro com faixa de fotografia (bandeirinhas), histórico de vendas de bilhetes.
@@ -134,6 +134,6 @@ post06 = f"""
 """
 
 if __name__ == "__main__":
-    posts = {f"post-05-notas-pedido-{i}": s for i, s in enumerate((s1, s2, s3, s4, s5, s6), 1)}
-    posts["post-06-historico-bilhetes"] = post06
+    posts = {f"post-05-notas-pedido-logo-{i}": s for i, s in enumerate((s1, s2, s3, s4, s5, s6), 1)}
+    posts["post-06-historico-bilhetes-logo"] = post06
     render(posts, OUT)
