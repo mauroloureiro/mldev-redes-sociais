@@ -29,7 +29,7 @@ A mesma imagem da publicação sai sozinha no perfil pessoal do Mauro Loureiro (
 - **Voz do Mauro, 1.ª pessoa do singular**: "Falo todas as semanas com empresários que…", "Uma coisa que vejo muitas vezes…", "Na MLDEV, o que fazemos é…". Tom próximo, direto e profissional; o leitor é o dono ou gestor de uma PME.
 - **Começa por uma observação ou reflexão do Mauro** sobre a dor do cliente (não pelo título da imagem). Depois o porquê, e só no fim a forma como a MLDEV resolve, sem tom de anúncio.
 - **Sem histórias inventadas**: nada de "ontem um cliente disse-me…" com pormenores concretos, nomes, datas ou números. Usar observações gerais ("é uma conversa que tenho muitas vezes", "acontece em muitas empresas com quem falo"). Factos só os desta página.
-- Fecha com uma pergunta aberta ou um convite a falar ("Na tua empresa, como é?", "Se te revês nisto, fala comigo."), sem link no texto (o link fica no perfil e nos Destaques) e 2 hashtags. Sem telefone.
+- Fecha com uma pergunta aberta ou um convite a falar ("Na tua empresa, como é?", "Se te revês nisto, fala comigo."), com o link https://mldev.pt/contactos no fim do texto, antes das hashtags (o ERP troca-o pelo link de acompanhamento com UTM, para medir as visitas de cada publicação; decisão do Mauro a 23/12/2026, substitui a regra de 20/12 de não pôr link), e 2 hashtags. Sem telefone.
 - 600 a 1300 caracteres, parágrafos curtos (1 a 3 frases), no máximo 1 ou 2 emojis (ou nenhum). Sem travessões.
 - Varia a abertura de semana para semana e entre as 3 publicações; não repetir o texto da página por outras palavras.
 
