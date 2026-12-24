@@ -1,0 +1,37 @@
+{
+ "post-11-hora-de-almoco": {
+  "titulo": "Têm uma hora para almoçar.",
+  "tema": "Almoço de dia de semana com o tempo contado: sentar com quantas pessoas, Novo Pedido com pesquisa e categorias, total da conta pronto",
+  "formato": "R4 Carrossel \"um turno\"",
+  "date": "2027-01-12T10:30:00+00:00",
+  "images": [
+   "post-11-hora-de-almoco-1.png",
+   "post-11-hora-de-almoco-2.png",
+   "post-11-hora-de-almoco-3.png",
+   "post-11-hora-de-almoco-4.png",
+   "post-11-hora-de-almoco-5.png"
+  ],
+  "alt": "Carrossel do Restr sobre um almoço de dia de semana com uma hora contada, das 12h30 às 13h30, com um relógio que se vai preenchendo.",
+  "alts": [
+   "Mesa de almoço vista de cima com hambúrgueres, batatas fritas e mãos a servir-se. Um relógio marca 12h30. Por baixo: \"Almoço de dia de semana. Têm uma hora para almoçar.\" e o botão \"Desliza\".",
+   "12h30: \"Chegam sem reserva.\" Relógio no início e tablet com o ecrã Mesa 4 da app Restr: \"Quantas pessoas?\", com botões de 1 a 6.",
+   "12h40: \"O pedido segue já.\" Relógio com dez minutos preenchidos e tablet com o ecrã Novo Pedido: pesquisa de produto, categorias e a fotografia de um café.",
+   "13h20: \"Faltam dez minutos.\" Relógio quase cheio e tablet com a conta da Mesa 1 e o total em destaque.",
+   "\"Saíram a horas. E voltam.\" Prato de peixe com batata, ovo e espargos. Botão \"Agendar reunião gratuita\", restr.mldev.pt e +351 231 109 068, chamada para a rede fixa nacional."
+  ],
+  "instagram": "12h30. Entram quatro pessoas a olhar para o relógio: às 13h30 têm de estar de volta. ⏱️\n\nUma hora parece muito. Até tirares o tempo de esperar por mesa, esperar para pedir e esperar pela conta.\n\n12h30: tocas numa mesa livre, dizes quantas pessoas são e estão sentados.\n12h40: abres Novo Pedido, escolhes a categoria, pesquisas o prato.\n13h20: pedem a conta e o total já lá está.\n\nA cozinha faz a parte dela. O resto não pode ser tempo de espera. Desliza e acompanha o relógio. 👉\n\nVamos conversar sobre os almoços no teu restaurante? A reunião é gratuita e está no link da bio.\n📞 +351 231 109 068 (chamada para a rede fixa nacional)\n\n#Restr #Restaurantes #Almoço #Restauração #GestãoDeRestaurantes #Cafés #Portugal",
+  "facebook": "12h30. Entram quatro pessoas a olhar para o relógio: às 13h30 têm de estar de volta ao trabalho.\n\nCom o Restr, sentas a mesa em poucos toques, registas o pedido à frente do cliente e, quando pedem a conta, o total já lá está. O tempo fica para o que interessa: almoçar.\n\nVamos conversar sobre os almoços no teu restaurante: https://restr.mldev.pt/#form\n📞 +351 231 109 068 (chamada para a rede fixa nacional)\n\n#Restr #Almoço"
+ },
+ "post-12-sem-cebola": {
+  "titulo": "A nota vai com o pedido.",
+  "tema": "Pedidos especiais que não chegam à cozinha (\"sem cebola\"); nota do pedido visível no ecrã da Cozinha; pergunta para comentar",
+  "formato": "R5 Conversa sala/cozinha",
+  "date": "2027-01-14T10:30:00+00:00",
+  "images": [
+   "post-12-sem-cebola.png"
+  ],
+  "alt": "Hambúrguer com queijo e cebola roxa bem à vista, sobre uma tábua de madeira em fundo escuro. Por cima, duas bolhas de conversa: a Sala diz \"Eu disse sem cebola.\" e a Cozinha responde \"A mim, ninguém disse nada.\". À direita, o título \"A nota vai com o pedido.\" e a frase \"E aparece no ecrã da Cozinha.\". No topo, o logótipo do Restr e o site restr.mldev.pt.",
+  "instagram": "\"Era sem cebola.\" 🧅\n\nO prato volta para trás, a mesa fica à espera e começa a conversa do costume. A sala jura que disse. A cozinha jura que não ouviu. No meio do barulho das nove da noite, se calhar têm os dois razão.\n\nNo Restr, escreves a nota no pedido e ela aparece no ecrã da Cozinha, junto com os pratos dessa mesa. Fica escrito, não depende de quem ouviu.\n\nQual foi o pedido mais estranho que já levaste à cozinha? Queremos mesmo saber. 👇\n\nSe isto te soa familiar, fala connosco: reunião gratuita, link na bio.\n📞 +351 231 109 068 (chamada para a rede fixa nacional)\n\n#Restr #Cozinha #Restaurantes #Restauração #Hambúrguer #GestãoDeRestaurantes #Portugal",
+  "facebook": "\"Era sem cebola.\" O prato volta para trás. A sala jura que disse, a cozinha jura que não ouviu.\n\nNo Restr, escreves a nota no pedido e ela aparece no ecrã da Cozinha, junto com os pratos dessa mesa.\n\nQual foi o pedido mais estranho que já levaste à cozinha? Conta-nos nos comentários.\n\nFala connosco: https://restr.mldev.pt/#form\n📞 +351 231 109 068 (chamada para a rede fixa nacional)\n\n#Restr #Cozinha"
+ }
+}
