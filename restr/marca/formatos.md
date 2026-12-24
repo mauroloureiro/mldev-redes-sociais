@@ -53,3 +53,25 @@ Kit técnico: `restr/scripts/kit_restr.py` (cores `C`, `logo()`, `simbolo()`, `t
 
 ## TikTok
 - Só vídeo (9:16, MP4). As publicações de imagem não vão para o TikTok (não pôr o campo `tiktok`).
+
+## Qualidade (desde 24/12/2026, obrigatório)
+O objetivo é que cada publicação pareça feita por um bom estúdio, não por um modelo. Antes de entregar, cada imagem e cada descrição passam por estes pontos.
+
+### Imagem
+- **Um só ponto de foco** por imagem: o título, o ecrã ou a foto manda; o resto apoia. Se tudo tem o mesmo peso, corta elementos.
+- **Ecrãs legíveis no telemóvel**: recorta e amplia a zona da captura que interessa (`tablet(..., recorte=...)`) para o texto da app ficar com pelo menos 14 px na imagem final. Nunca um ecrã inteiro minúsculo.
+- **Comida e ambiente com força**: quando há foto, ocupa pelo menos um terço da imagem, com boa luz e recorte cuidado (prato a sair pela margem, círculo grande, faixa inteira). Nada de fotos pequenas a fazer de enfeite.
+- **Margens e alinhamentos**: margem de segurança de 64 a 72 px; títulos, texto e botões alinhados pela mesma linha; espaço vazio de propósito.
+- **Hierarquia tipográfica**: título ≥ 72 px, texto de apoio 28 a 36 px, nada abaixo de 20 px (exceto a nota "chamada para a rede fixa nacional"). No máximo 2 frases de texto além do título.
+- **Variar a composição** dentro do mesmo formato: posição do título, ângulo do tablet, lado da foto, cor de fundo. Duas publicações seguidas nunca com o mesmo esqueleto.
+- **Teste do telemóvel**: vê cada PNG reduzido a 360 × 360; se o título não se lê de relance ou a imagem parece cheia, refaz.
+- **Segunda opinião**: no fim, pede a um subagente que não viu o trabalho para avaliar cada imagem (foco, legibilidade, cortes, sobreposições, se parece amador) e corrige o que ele apontar.
+
+### Descrição
+- **Primeira linha é o gancho** (até cerca de 125 carateres, é o que aparece antes do "mais"): uma cena concreta de serviço, uma pergunta ou uma frase curta e forte. Nunca começar por "O Restr…".
+- **Uma cena, uma dor, uma funcionalidade**: conta a situação como quem a viveu (hora, mesa, o que correu mal), depois mostra como o Restr resolve. Não listar todas as funcionalidades.
+- **Frases curtas e parágrafos de 1 a 3 linhas**, linguagem de quem trabalha em restauração, sem jargão de marketing ("solução inovadora", "revolucionar", "otimizar").
+- **Emojis com conta**: 2 a 4 no Instagram, a marcar o ritmo; 0 a 1 no Facebook.
+- **Facebook mais curto** do que o Instagram (3 a 5 frases antes do CTA), não uma cópia.
+- **Alt text**: descreve o que se vê, por ordem de importância, sem repetir a descrição.
+- Lê a descrição em voz alta: se soa a anúncio genérico, reescreve.

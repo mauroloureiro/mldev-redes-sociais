@@ -44,6 +44,7 @@ O ERP (app.mldev.pt, página Marketing, marca Restr) lê `restr/erp/fila.json` d
    - Ecrãs da app: só `tablet('<captura>')` com as capturas de `restr/marca/app/` (sala, menu-mesa, novo-pedido, conta, bebidas, quantas-pessoas, cozinha, qr-codes, gestao, produtos, categorias, utilizadores, zonas, relatorios, modo-edicao, adicionar-elemento, nova-mesa). Não inventar ecrãs.
    - Um script por semana (`semanaNN.py`), ou um script do lote que grave cada semana na sua pasta.
    - `python3 restr/scripts/semanaNN.py` → `restr/imagens/semana-NN/` (PNG 1080×1080; carrosséis com um PNG por slide).
+   - Segue a secção **Qualidade** de `restr/marca/formatos.md` (ecrãs legíveis, foto com força, teste a 360 px, segunda opinião de um subagente).
    - **Abre cada PNG e verifica**: sem sobreposições nem cortes, logótipo do Restr visível, texto legível no telemóvel e mais forte do que a foto, nenhum QR legível, nenhum "470h". As 2 publicações claramente diferentes entre si e das últimas 6. Corrige e volta a gerar até estar limpo.
 
 5. **Descrições** em `restr/imagens/semana-NN/descricoes.json`:
@@ -55,6 +56,7 @@ O ERP (app.mldev.pt, página Marketing, marca Restr) lê `restr/erp/fila.json` d
    - Instagram: CTA "reunião gratuita" com "link na bio" (redação variável) + "+351 231 109 068 (chamada para a rede fixa nacional)" + cerca de 7 hashtags do Restr.
    - Facebook: link `https://restr.mldev.pt/#form` (o ERP troca-o por um link com UTM) + telefone + 2 hashtags.
    - **Sem `linkedin`.** `tiktok` só em publicações com vídeo (1 MP4 em `images`).
+   - Segue a secção **Qualidade** de `formatos.md` para o texto (gancho na primeira linha, uma cena, frases curtas, Facebook mais curto).
    - Variar as aberturas e o CTA. Trata por "tu". Sem números inventados nem preços.
 
 6. **Sem travessões**: procura `—` e `–` em `descricoes.json` e no script da semana e corrige antes do push.
