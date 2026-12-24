@@ -146,11 +146,12 @@
     q.junta = function (y, o) { var k = {}; P.forEach(function (p) { k[p] = o[p] === undefined ? PADRAO[p] : o[p]; }); k.ry = dentroRy(k.ry); k.lin = !!o.lin; k.y = y; q.push(k); return k; };
     return q;
   }
-  /* Ao lado de um título: no maior espaço livre; em ecrãs estreitos, meio fora do ecrã do lado oposto */
+  /* Ao lado de um título, no maior espaço livre; se não couber (telemóvel), por cima dele. dv = desvio na altura */
   function aoLado(t, larg, prefere) {
     var esq = t.l, dir = W - t.r, lado = prefere || (dir >= esq ? 1 : -1), livre = lado > 0 ? dir : esq;
-    if (livre > W * .2) { var w = Math.min(larg, livre / W * .74); return { x: lado > 0 ? fx(t.r + livre / 2) : fx(livre / 2), w: w, lado: lado }; }
-    return { x: lado * (movel ? .44 : .46), w: movel ? .5 : larg, lado: lado };
+    if (livre > W * .24 && !movel) { var w = Math.min(larg, livre / W * .74); return { x: lado > 0 ? fx(t.r + livre / 2) : fx(livre / 2), w: w, dv: 0, lado: lado }; }
+    var w2 = movel ? .4 : Math.min(larg, .2);
+    return { x: lado * (movel ? .2 : .3), w: w2, dv: -(t.h / 2 + .33 * w2 * W + 16) / H, lado: lado };
   }
 
   function quadrosInicio() {
@@ -160,25 +161,26 @@
     var topo = { x: fx(h.cx), v: (h.cy - H / 2) / H, w: h.w * .74 / W, rx: .18, ry: -.52, rz: .04 };
     q.junta(0, topo);
     var arco = (movel ? .74 : .31) / .188, y0 = pas.t;
-    q.junta(y0 - .1 * H, { x: movel ? topo.x : topo.x * .8, v: movel ? topo.v * .55 : -.01, w: topo.w * 1.14, rx: .12, ry: -.22, prof: 1.5 }); /* espera que o texto do topo saia */
+    q.junta(y0 - .1 * H, { x: movel ? .02 : topo.x * .8, v: movel ? .22 : -.01, w: movel ? .86 : topo.w * 1.14, rx: .12, ry: -.22, prof: 1.5 }); /* espera que o texto do topo saia */
     q.junta(y0 + .32 * H, { x: 0, v: 0, w: arco, rx: 0, ry: 0, anc: 1, prof: 2.6 });
     q.junta(y0 + .74 * H, { x: 0, v: 0, w: arco * 1.14, rx: 0, ry: 0, anc: 1, prof: 2.6 });
     q.junta(y0 + 1.18 * H, { x: 0, v: 0, w: arco * 6.5, rx: 0, ry: 0, anc: 1, prof: 1 });
     q.junta(y0 + 1.25 * H, { x: 0, v: 0, w: arco * 7.5, rx: 0, ry: 0, anc: 1, o: 0 });
     /* Serviços: volta em peças, monta-se entre o título e o texto e some-se por trás dos cartões */
     S = r('.v-cartoes'); T = rTexto($('#servicos-titulo')); var tx = r('.v-servicos-sec .v-cabeca__texto');
-    var meio = !movel && tx.l - T.r > W * .16 ? { x: fx((T.r + tx.l) / 2), w: Math.min(.22, (tx.l - T.r) / W * .8) } : { x: .4, w: movel ? .5 : .2 };
+    var meio = !movel && tx.l - T.r > W * .16 ? { x: fx((T.r + tx.l) / 2), w: Math.min(.22, (tx.l - T.r) / W * .8) } : aoLado(T, .2, 1);
+    meio.dv = meio.dv || 0;
     q.junta(T.cy - 1.12 * H, { x: meio.x + .12, v: .75, w: meio.w * .8, ry: -TAU * .8, rx: .5, sep: 1, o: 0 });
     q.junta(T.cy - .98 * H, { x: meio.x + .1, v: .62, w: meio.w * .85, ry: -TAU * .7, rx: .45, sep: .9 });
-    q.junta(T.cy - .52 * H, { x: meio.x, v: 0, w: meio.w, ry: -.45 });
-    q.junta(T.cy - .28 * H, { x: meio.x, v: .0, w: meio.w, ry: -.2 });
+    q.junta(T.cy - .52 * H, { x: meio.x, v: meio.dv, w: meio.w, ry: -.45 });
+    q.junta(T.cy - .28 * H, { x: meio.x, v: meio.dv, w: meio.w, ry: -.2 });
     q.junta(S.t + .1 * H, { x: -.05, v: .02, w: .3, ry: 1.6, leque: .5 });
     q.junta(S.b - .95 * H, { x: .3, v: .1, w: movel ? .5 : .2, ry: TAU * .6, leque: .3 });
     /* Clientes e apps: aparece à direita dos títulos e cresce por trás da parede de ecrãs */
-    if ($('#clientes-titulo')) { T = rTexto($('#clientes-titulo')); a = aoLado(T, .17, 1); q.junta(T.cy - .5 * H, { x: a.x + (movel ? 0 : .06), v: .0, w: a.w, ry: TAU - .5 }); }
+    if ($('#clientes-titulo')) { T = rTexto($('#clientes-titulo')); a = aoLado(T, .17, 1); q.junta(T.cy - .5 * H, { x: a.x + (movel ? 0 : .06), v: a.dv, w: a.w, ry: TAU - .5 }); }
     if ($('#apps-titulo')) {
       T = rTexto($('#apps-titulo')); a = aoLado(T, .3, 1);
-      q.junta(T.cy - .55 * H, { x: a.x, v: 0, w: a.w, ry: TAU - .35, rx: .16 });
+      q.junta(T.cy - .55 * H, { x: a.x, v: a.dv, w: a.w, ry: TAU - .35, rx: .16 });
       S = r('.v-apps__palco');
       q.junta(S.t + .05 * H, { x: 0, v: 0, w: movel ? 1.1 : .66, ry: TAU * 1.5, leque: .7 });
       q.junta(S.b - 1 * H, { x: 0, v: 0, w: movel ? 1.3 : .8, ry: TAU * 2, leque: 0 });
@@ -195,6 +197,10 @@
       for (i = 0; i < 4; i++) {
         var e = $('.v-cena--' + i + ' .v-portatil, .v-cena--' + i + ' > .v-iphone', hist); if (!e) continue;
         var eb = e.getBoundingClientRect(), cx = fx(eb.left + eb.width / 2), cv = (eb.top - fb.top + eb.height / 2 - H / 2) / H; if (!movel) cx += [0, .025, 0, -.02][i];
+        if (i === 3 && movel) { /* completo, no espaço entre o texto e o ecrã */
+          var tp = $('[data-v-passo="3"] > p', hist).getBoundingClientRect(), y1 = tp.bottom - fb.top, y2 = eb.top - fb.top;
+          if (y2 - y1 > 70) { cx = 0; cv = ((y1 + y2) / 2 - H / 2) / H; larg[3] = Math.min(.62, (y2 - y1) * .82 / .66 / W); }
+        }
         q.junta(ini + dur * Math.max(0, i + .05) / 4, { x: cx, v: cv, w: larg[i], sep: sep[i], ry: giro[i], rx: .14 });
         q.junta(ini + dur * (i + (i === 3 ? .97 : .5)) / 4, { x: cx, v: cv, w: larg[i] * 1.04, sep: sep[i] * .92, ry: giro[i] + .22, rx: .1 });
       }
@@ -203,7 +209,7 @@
     if ($('#sites-titulo')) {
       T = rTexto($('#sites-titulo')); a = aoLado(T, .24, 1); S = r('.v-sites__filas');
       q.junta(T.cy - .95 * H, { x: a.x, v: .05, w: a.w, ry: TAU * 4.4, leque: .5 });
-      q.junta(T.cy - .5 * H, { x: a.x, v: 0, w: a.w, ry: TAU * 5 - .45 });
+      q.junta(T.cy - .5 * H, { x: a.x, v: a.dv, w: a.w, ry: TAU * 5 - .45 });
       q.junta(S.cy - .5 * H, { x: -.1, v: 0, w: movel ? .6 : .3, ry: TAU * 5.5, leque: .4 });
     }
     /* Comparação: desarrumado do lado da empresa típica, montado do lado da MLDEV */
@@ -215,7 +221,7 @@
       q.junta(S.t + dv * .48, { x: 0, v: -.08, w: lw * 1.2, sep: .35, ry: TAU * 6.5 });
       q.junta(S.t + dv * .64, { x: -xe, v: -.02, w: lw, ry: TAU * 7 - .4 });
       q.junta(S.t + dv * .97, { x: -xe, v: .02, w: lw, ry: TAU * 7 + .3 });
-    } else if (S) q.junta(S.cy - .5 * H, { x: .4, v: 0, w: .5, ry: TAU * 7 });
+    } else if (S) { T = rTexto($('#versus-titulo')); a = aoLado(T, .2, 1); q.junta(T.cy - .5 * H, { x: a.x, v: a.dv, w: a.w, ry: TAU * 7 - .4 }); q.junta(S.b - .9 * H, { x: -.1, v: .1, w: .6, ry: TAU * 7.5 }); }
     /* Globo: o "m" anda à volta dele, umas vezes à frente e outras por trás */
     S = r('.v-equipa');
     if (S && S.h > H * 2) {
@@ -253,15 +259,15 @@
     var grande = $('[data-v-logo3d]'), palco = cab && $('.v-cab__palco', cab), t = cab && rTexto($('h1', cab)), a, c = cab && r(cab);
     if (grande) { var g = r(grande); q.junta(0, { x: fx(g.cx), v: (g.cy - H / 2) / H, w: Math.min(.44, g.w * .8 / W), rx: .18, ry: -.52, rz: .04 }); }
     else if (palco) { var p = r(palco); q.junta(0, { x: fx(p.cx), v: (p.cy - H / 2) / H - (movel ? 0 : .02), w: p.w / W * 1.12, rx: .1, ry: -.35 }); }
-    else if (t) { a = aoLado(t, .34, 1); q.junta(0, { x: a.x, v: movel ? -.2 : (t.cy - H / 2) / H + .02, w: a.w, rx: .16, ry: -.5, rz: .04 }); }
+    else if (t) { a = aoLado(t, .34, 1); q.junta(0, { x: movel ? .3 : a.x, v: movel ? -.36 : (t.cy - H / 2) / H + .02, w: a.w, rx: .16, ry: -.5, rz: .04 }); }
     if (c) q.junta(c.b - .45 * H, { x: .1, v: -.05, w: movel ? .7 : .3, ry: TAU * .5, leque: .6 });
     $$('main > .v-sec, main > nav.v-sec, main > .v-numeros').forEach(function (s) {
       var h2 = $('h2:not(.v-vh), h1', s), S = r(s); if (!S.h) return;
       volta += 1; var base = volta * TAU;
       if (h2 && !s.classList.contains('v-numeros')) {
         var T = rTexto(h2), centro = Math.abs(T.cx - W / 2) < W * .06; a = aoLado(T, .24, centro ? lado : 0); lado = -a.lado;
-        q.junta(T.cy - .52 * H, { x: a.x, v: 0, w: a.w, ry: base - .45 * a.lado, rx: .14 });
-        q.junta(T.cy - .3 * H, { x: a.x, v: .02, w: a.w, ry: base - .15 * a.lado, rx: .1 });
+        q.junta(T.cy - .52 * H, { x: a.x, v: a.dv, w: a.w, ry: base - .45 * a.lado, rx: .14 });
+        q.junta(T.cy - .3 * H, { x: a.x, v: a.dv + .02, w: a.w, ry: base - .15 * a.lado, rx: .1 });
       } else { q.junta(S.t - .3 * H, { x: .3 * lado, v: .1, w: movel ? .5 : .18, ry: base }); }
       if (S.h > H * .9) q.junta(S.t + S.h * .62 - .5 * H, { x: -.12 * lado, v: 0, w: movel ? .7 : .32, ry: base + Math.PI, leque: .6 });
     });
