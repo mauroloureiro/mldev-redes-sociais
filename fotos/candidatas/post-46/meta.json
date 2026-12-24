@@ -1,0 +1,77 @@
+{
+  "query": "wireframe sketch notebook",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/plans-design-web-design-designer-1867745/",
+      "licenca": "Pixabay Content License",
+      "desc": "wireframe, mockup, ui, ux, web-design, prototype, notebook, sketch, planning, layout, smartphone, pen, workspace, desk, interface, app, screen, template, paper, brainstorm",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g3cb8893c6f83c4b522badeaa1668b0169c2d32b4401f6e7328163e416c7fec8aa66afbe5afd07d079f68f20e7d815f17057438ec1fa9129934b0eb203987947d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/blur-cellphone-close-up-design-1867748/",
+      "licenca": "Pixabay Content License",
+      "desc": "wireframe, ux, ui, prototype, sketch, notebook, spiral-bound, smartphone, keyboard, pen, eraser, paper, workspace, desk, web-design, app-design, planning, layout, mockup, office",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g7e662d5d20c248837b8564619861833a9a8c0cac03301a878188fd7f52345fa110a018ca4314d7834d8a2fbd9d48749b2790a96f6cd0b1424fd75420e39e6810_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "J_Hennemann",
+      "link": "https://pixabay.com/photos/check-web-development-calculation-2082845/",
+      "licenca": "Pixabay Content License",
+      "desc": "calculator, smartphone, notebook, graph-paper, pen, laptop, desk, workspace, planning, wireframe, webdesign, sketch, calculation, office, technology, note, layout, project, wooden, screen",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g7dfd0624f2b20f081dd656eeda553d7d71d7dec47af56c611fad0f231915c7c55a3eac56d3d993bb53820ea136c37351b73228f14d380a54256e4aed3c5d02c9_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/laptop-keyboard-office-desk-2557627/",
+      "licenca": "Pixabay Content License",
+      "desc": "workspace, desk, notebook, sketch, wireframe, planning, design, ux, ui, prototype, keyboard, pen, laptop, wooden, office, creative, layout, draft, brainstorm, top-view",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g5c02513daef3192a672ef6e6578b8a34ef20bbfc6a969d8a1bd5e25c36e2fea5ef8233ba30cbb4e48fe906a0a1dbd3773fa9ac81d4bca3366d2a247154c996eb_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/office-work-business-workspace-2607615/",
+      "licenca": "Pixabay Content License",
+      "desc": "office, work, business, workspace, table, desk, gadgets, mac, computer, keyboard, notebooks, journals",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/gc3ffcc589861e60e3359efc6d23df2abea177076d4dc3377945ae1683b38970d1ea5faa0392c50c84ad1a10a9be3f104d6f7e75889e878b7f9a2e0d6a3f4a0d5_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/keyboard-office-desk-business-work-2557625/",
+      "licenca": "Pixabay Content License",
+      "desc": "notebook, sketch, wireframe, planning, design, workspace, desk, wooden, pen, keyboard, office, layout, draft, brainstorm, interface, ux, ui, mockup, creative, top-view",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/ga61497ab343e58304f9fe4c7fe078116b8e63a84d3d24e4523510bda60a3235f50fdce6c5eb45f99ea13ff8909805626581ab279f24b71630fca93463e10d8b8_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/office-desk-business-plan-work-2557626/",
+      "licenca": "Pixabay Content License",
+      "desc": "wireframe, sketch, notebook, webdesign, layout, prototype, planning, blueprint, interface, ux, ui, website, design, mockup, paper, desk, wooden, startup, strategy, workflow",
+      "ficheiro": "07.jpg",
+      "url_original": "https://pixabay.com/get/g7522fd95f2450b7ab2dee43ce58d6f2af5e29e1c8960e938322376face3d54a06e6d81e9f31fc81cb8dba22606829c81817c4a43dfe61fcd0b2b4f9cbcdfd6d5_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/notebook-mockups-sketch-design-2617741/",
+      "licenca": "Pixabay Content License",
+      "desc": "notebook, sketch, wireframe, ui, ux, prototype, design, planning, sticky-note, workspace, desk, wooden, paper, mockup, creative, brainstorm, layout, draft, office, closeup",
+      "ficheiro": "08.jpg",
+      "url_original": "https://pixabay.com/get/ga11cdb7f520c14d68c9b5e5241459b8b94ae8260fd1fd2370c512c94f04d55e0b0352e34619f05ffd4cca09f4762a97e9dca55b08c8b05967ae89a358c71312a_1280.jpg"
+    }
+  ]
+}

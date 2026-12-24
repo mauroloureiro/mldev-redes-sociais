@@ -1,0 +1,77 @@
+{
+  "query": "dual monitor data screen",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "FernandoZ",
+      "link": "https://pixabay.com/photos/work-environment-programming-10392555/",
+      "licenca": "Pixabay Content License",
+      "desc": "programmer, workstation, dual-monitor, computer, coding, software-development, data-visualization, network-diagram, data-analysis, office, desk, keyboard, coffee, notebook, technology, colleague, modern, workspace, screen, warm-light",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/gabd3a48983810b3c13fbadca7882b2ec100256eb9b3934a64a79ef0a59bf115955046f6eb2af2ae62eff5796a976872d4b250a167af21d0a660cd644a7588468_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/blur-chart-computer-data-finance-1853262/",
+      "licenca": "Pixabay Content License",
+      "desc": "stock-market, trading, chart, candlestick, finance, investment, data, analytics, screen, monitor, exchange, volatility, price, market, economic, technology, interface, dashboard, graph, business",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/gfa8bb440090482193609373acc55e6be0001a3c005299fa8e5fa5d2e4b82cc1a8b5df7a383b8c1cbbee7696df55d985581e2106dff839cb32c69f6b3d3f54982_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "3844328",
+      "link": "https://pixabay.com/photos/stock-trading-monitor-business-1863880/",
+      "licenca": "Pixabay Content License",
+      "desc": "stock-market, trading, finance, forex, chart, graph, monitor, screen, data, analysis, investment, exchange, market, currency, terminal, dashboard, technology, economic, volatility, black-and-white",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g4ec2f42abdcdfce8bb1694d0835aaf5529c5a39cd231d2ccb7c1876146b45f2b16b810b1edf1469c583fd859cca82b95fc1583a43da3affed908dcad3616edd2_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Lalmch",
+      "link": "https://pixabay.com/photos/computer-summary-chart-business-767776/",
+      "licenca": "Pixabay Content License",
+      "desc": "laptop, screen, analytics, dashboard, chart, graph, pie-chart, data, statistic, report, business, marketing, seo, traffic, performance, growth, monitor, computer, workspace, technology",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g87ecabc003bd5861510742e09ac43f91f658d35a7f5f4d65a0ff7a98d26171f0ad8a57d6b5dca8523738aba23deb599f2080f96514b3c6a27c346f84aa7244ae_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "fancycrave1",
+      "link": "https://pixabay.com/photos/code-programming-hacking-html-web-820275/",
+      "licenca": "Pixabay Content License",
+      "desc": "code, coding, programming, software, developer, script, source-code, syntax, web, javascript, html, computer, screen, monitor, technology, digital, interface, data, application, closeup",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g352d0e85621ee5edf1eb337b76a1656de9e07486f9cf87a780aa163baf9b9303e03492be4c4c3db52c176730601d95f379c142e34ab12ab7b9a77863548f277d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/apple-computer-desk-workspace-1868496/",
+      "licenca": "Pixabay Content License",
+      "desc": "desk, workspace, computer, desktop, monitor, screen, mockup, keyboard, mouse, lamp, office, home-office, minimal, modern, white, clean, interior, plant, speaker, technology",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g4ab92fc97af45d43f3b89c09cc3fa891f26de1b5af049a4543b401df988732b10c9b3075dc9009e3bfd5900a4590b7b516b08dd79dc11d724fa96971c7dd82ee_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StartupStockPhotos",
+      "link": "https://pixabay.com/photos/startup-business-people-students-849804/",
+      "licenca": "Pixabay Content License",
+      "desc": "office, workspace, computer, monitor, desktop, coding, programming, developer, web, design, software, screen, technology, worker, female, desk, indoor, business, startup, communication",
+      "ficheiro": "07.jpg",
+      "url_original": "https://pixabay.com/get/gf998f317ffd1bfde855415dcc24af5440eed2a2b4854adcb393f0dab613839c90059c2d7197dc74c60b482859fa448f3e08d313001680d98865ecefdcf5813e5_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Firmbee",
+      "link": "https://pixabay.com/photos/apple-imac-ipad-workplace-606761/",
+      "licenca": "Pixabay Content License",
+      "desc": "desktop, computer, monitor, keyboard, mouse, tablet, desk, workspace, office, technology, screen, display, calendar, planner, scheduling, organization, productivity, minimal, modern, device",
+      "ficheiro": "08.jpg",
+      "url_original": "https://pixabay.com/get/g35228b8bafbf82c22d90d37016d8c61f8299871df201255108e33fb57eea07a6a82d48ebd047d438272a80275b5deba7aca4988e567e3646a3013ac7a6713310_1280.jpg"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "query": "highlighter pens paper",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "Poison_Ivy",
+      "link": "https://pixabay.com/photos/painting-school-colour-watercolor-1673774/",
+      "licenca": "Pixabay Content License",
+      "desc": "school, stationery, art, watercolor, paint, palette, scissor, pencil, pen, marker, highlighter, eraser, sharpener, compass, notebook, paper, education, classroom, creative, flatlay",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g7a1a0ce6b0ff67424cab5133c5f35e436ba081e3ffdceb9ccc61eb027ed7467786f2204f7d5f7d24d1129f848d5775eaddebfdb0a936cc53ba1a09556c793e0d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "chris_muschard",
+      "link": "https://pixabay.com/photos/market-highlighter-application-job-4806590/",
+      "licenca": "Pixabay Content License",
+      "desc": "highlighter, highlighter-pen, marker, marker-pen, felt-tip, pen, stationery, office-supply, writing, school, study, education, colorful, yellow, pink, green, orange, black, paper, close-up",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g58eff53a5b5c29ca9dc69b4161a0c3929b7fb77ba3dd4b42c35899c20608b1acf058f240f2ff23db139c2c997c1a9fd2263a6aec3d5db242fc3c0a4e29c2a6e8_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Erbs55",
+      "link": "https://pixabay.com/photos/desk-writing-utensils-1574669/",
+      "licenca": "Pixabay Content License",
+      "desc": "stationery, office, school, desk, notebook, scissor, pencil, paper, marker, pen, highlighter, sticky-note, paperclip, graph-paper, wooden, workspace, education, supply, organizer, study",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/ga2ec759b4060722a2ddea05393271125be5a9b854861b663bb08d40dc8a819f2ecfb357717e1fb048db5261a8fa21051b1b8db065189eb08a3ca13a8f3e2d2dd_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "punttim",
+      "link": "https://pixabay.com/photos/bag-pen-business-creative-pencil-1245954/",
+      "licenca": "Pixabay Content License",
+      "desc": "briefcase, stationery, office-supply, pen, folder, document, notepad, marker, highlighter, binder, organizer, workspace, business, office, paper, storage, portable, colorful, equipment, supplies",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g1ed8e1c0683ddbaadf6b8a775059713f50a1bd83d8c9f1c292a1a0dcf81f688d339ab197d6aef0033a9c0d6d7a186d714f2780d64f81a18176c8a7cb82060b47_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "stux",
+      "link": "https://pixabay.com/photos/desk-scheduling-steering-newsletter-1456142/",
+      "licenca": "Pixabay Content License",
+      "desc": "newsletter, email, campaign, calendar, schedule, planning, marketing, desk, smartphone, mobile, app, office, highlighter, pencil, pen, paper, timetable, organization, digital, business",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g000cdddc3d07988f1e41858c9ee8b19de0ca81aca7dd51fd8b1ffda29f2beea0111b13cbc1d5f11cca894171c17c4178a8f4a011482bda77bf05fb06a2f06f23_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Poison_Ivy",
+      "link": "https://pixabay.com/photos/painting-school-colour-1673775/",
+      "licenca": "Pixabay Content License",
+      "desc": "school, stationery, education, art, supplies, notebook, scissor, pencil, pen, marker, highlighter, watercolor, paint, sharpener, eraser, paper, colorful, back-to-school, study, desk",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/gafdd902f99c03241df51ea12ac738b3b666cb2ff1a842a78088becbcde33c4e95e76e229e02ec343fbbd2a1ccaa35290c0268b018d71f6225e1d44b88fd84c00_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "jakob5200",
+      "link": "https://pixabay.com/photos/marker-pen-orange-office-3981633/",
+      "licenca": "Pixabay Content License",
+      "desc": "marker, pen, orange, office, highlighter, to mark, to learn, office work, point out",
+      "ficheiro": "07.jpg",
+      "url_original": "https://pixabay.com/get/g9506ae136fcaa89af30177b669cc841b3f471d19569b1008fa91bb3bc2c175b3f227b0d3fbf885cb15da78909d48c42d69b10334613d894c61113397c1aedbcc_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "sterna_is",
+      "link": "https://pixabay.com/photos/notes-pen-hand-cafe-document-5487593/",
+      "licenca": "Pixabay Content License",
+      "desc": "notes, pen, hand, cafe, document, diary, student, job, journal, table, plan, writing, notepad, desk, job interview, thinking, planning, project, idea, office, business, job interview, job interview, job interview, job interview, job interview",
+      "ficheiro": "08.jpg",
+      "url_original": "https://pixabay.com/get/g8beb58b76e09e111c3e3a5760aa2ac7147b97a3290b2455be25c7a51832f2757e41821bdaf446f6554531d432e53af8f2cb5e886df954d78c693b0cc3409c81a_1280.jpg"
+    }
+  ]
+}

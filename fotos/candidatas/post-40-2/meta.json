@@ -1,0 +1,77 @@
+{
+  "query": "invoice pen paper",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "cloudhoreca",
+      "link": "https://pixabay.com/photos/stapler-pen-paperwork-invoice-1016310/",
+      "licenca": "Pixabay Content License",
+      "desc": "stapler, pen, document, paperwork, invoice, receipt, form, barcode, office, desk, stationery, business, accounting, finance, administration, signature, organization, closeup, indoor, paper",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g2f9e9e6e169da6d49206dec0ae05c936edfe58bd3ec0cf09512f3f1dc30172fa3e4bb26df77572123c5eeaf061ab0ad72fbd0560f751e9056a4dcd553b5fde35_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "stevepb",
+      "link": "https://pixabay.com/photos/calculator-calculation-insurance-385506/",
+      "licenca": "Pixabay Content License",
+      "desc": "calculator, finance, accounting, tax, budget, investment, insurance, document, paperwork, report, analysis, office, workplace, pen, fountain-pen, number, business, audit, invoice, expense",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/gdc5963d82af5ab612f033f40de08e2be6f44e36dff844a881cb924456a2e363885332111526f087bf93bdd532ce1ca87a3ab89566c1cae18639a16c2420ea618_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/notebook-notes-pen-writing-diary-1840276/",
+      "licenca": "Pixabay Content License",
+      "desc": "notebook, journal, pen, fountain-pen, nib, handwriting, note, paper, page, writing, diary, stationery, closeup, blur, focus, desk, wooden, study, planning, document",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g20b11a7d17c42839128253ea0c0fb323afc53b278f163347f016740d2c89826d3e3693bc43ef16faa364cca343d722f79489a1a587504fbf2cfb65098b8ef310_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/fountain-pen-notebook-paper-writing-1854169/",
+      "licenca": "Pixabay Content License",
+      "desc": "fountain pen, notebook, paper, writing, write, pen, written, calligraphy, notes, vintage, old, nostalgic, nostalgia, writing, writing, writing, writing, writing, pen, pen, pen",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/gb7f8b4cd25adbc19c7a2c28d5b6375b3bb81535a84e38f88d82de451cfe1fb5c299fd180e3d160c51f234f627bc78dea7dc7b347a41040255fbe7d4c26b17740_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "congerdesign",
+      "link": "https://pixabay.com/photos/notes-paper-ball-of-paper-memo-514998/",
+      "licenca": "Pixabay Content License",
+      "desc": "notebook, grid-paper, spiral-bound, pen, crumpled-paper, note, writing, workspace, desk, office, idea, draft, planning, rejection, creative-block, stationery, closeup, paper, copy-space, wooden-table",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/gb3d0bf466bc642718152cf34b74d3aff6d1dfa9d58e9748da82efb49975d13ada54fed480e3a3b5e210f477c284bad949cf2cef6ac5b0728fcfd214ade483e00_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "A_Different_Perspective",
+      "link": "https://pixabay.com/photos/fountain-pen-filler-ink-write-1393979/",
+      "licenca": "Pixabay Content License",
+      "desc": "fountain-pen, pen-nib, nib, ink, inkwell, paper, stationery, writing, handwriting, calligraphy, letter, vintage, retro, antique, gold, macro, closeup, classic, scribe, writing-tool",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/gb26c0215a8b0cf33e45ecfa86cd55531dbd3757179f9fb7d59f751e4e95c0853e4281c516f83d8c8bf6d3e4611db896c9daf1e5584e4be907557cb5b576a5c36_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/analysis-analytics-business-charts-1841158/",
+      "licenca": "Pixabay Content License",
+      "desc": "business, analytics, report, dashboard, tablet, document, chart, graph, data, office, desk, finance, marketing, statistic, performance, screen, workspace, paper, pen, presentation",
+      "ficheiro": "07.jpg",
+      "url_original": "https://pixabay.com/get/g09d363bb9184758bd3ff380bf3252082c7c6f5fa70312bca10a1f970d28f76f31116d9aab34036333029b652ec9e5afd3532dd6d6ef879fad4ee070513c4a754_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "6689062",
+      "link": "https://pixabay.com/photos/journal-write-blank-pages-notes-2850091/",
+      "licenca": "Pixabay Content License",
+      "desc": "notebook, journal, diary, pen, paper, page, lined, blank, open, writing, note, workspace, desk, wooden, rustic, brown, copyspace, education, stationery, top-view",
+      "ficheiro": "08.jpg",
+      "url_original": "https://pixabay.com/get/g73fab3e28d7d6178745c2c643a90a3f878c41c9b212b27866d79e0e90628ce68096be599feeed54535fa716a0b09ac8d06c3ceef078df69edaf13e0cf4ae95af_1280.jpg"
+    }
+  ]
+}

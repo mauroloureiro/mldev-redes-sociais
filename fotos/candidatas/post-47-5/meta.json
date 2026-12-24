@@ -1,0 +1,77 @@
+{
+  "query": "people working office team",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "tokatlian",
+      "link": "https://pixabay.com/photos/fashion-business-entrepreneur-woman-3768706/",
+      "licenca": "Pixabay Content License",
+      "desc": "fashion, business, entrepreneur, woman, team, colleagues, work, entrepreneur, colleagues, colleagues, colleagues, colleagues, colleagues",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/gda87a80830ec41edf0747b13d31d8f0963524bde20a0d2ee1255221d81f3611631e6dbd5f77dafee6d7f6817f9a2f5b6643da85ec9c5ffb27526a921710de077_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StartupStockPhotos",
+      "link": "https://pixabay.com/photos/man-laptop-businessman-entrepreneur-593372/",
+      "licenca": "Pixabay Content License",
+      "desc": "man, laptop, computer, glasses, sofa, couch, sitting, working, remote-work, freelancer, office, indoors, casual, technology, workspace, home-office, concentration, startup, business, male",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g2eff81bd45c1a65e1556aac2e7525bc85a533215fc7ef5d68a0f96845be57967735ecfa75d39578f7b2ae059490d7dbb55afc507c754ee05d240cd500b26ba73_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StartupStockPhotos",
+      "link": "https://pixabay.com/photos/entrepreneur-start-up-man-planning-593371/",
+      "licenca": "Pixabay Content License",
+      "desc": "man, laptop, sofa, office, workspace, freelancer, entrepreneur, startup, business, working, remote-work, casual, glasses, notebook, planning, technology, indoors, sitting, professional, modern",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/gea3b3b96ba773d4e4e1e1041f48cfa3143b673fe5c67680e85d990860100e043406b56aead74b962169af67ccacdc62a8fb72b25676eb35f51dba72fc14b0324_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "SnapwireSnaps",
+      "link": "https://pixabay.com/photos/man-work-desk-business-person-597178/",
+      "licenca": "Pixabay Content License",
+      "desc": "man, male, beard, bearded, desk, office, workspace, computer, working, business, professional, freelancer, home-office, concentration, focused, indoors, startup, employee, side-view, portrait",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g389e421ee855448389eb0a13b3170f35236629c0f0aab7d5bdcdeebee1af59c24ac83bccea6273f2d020b0cc7d6c285a6351610a3f2438743165e23fcf21b0d2_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "089photoshootings",
+      "link": "https://pixabay.com/photos/people-business-meeting-1979261/",
+      "licenca": "Pixabay Content License",
+      "desc": "business, meeting, handshake, office, team, coworker, colleague, professional, negotiation, agreement, partnership, corporate, conference, workplace, suit, laptop, desk, collaboration, greeting, executive",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g3ef6934a7f83635a89fa2745e69439cc8b1194067ac3eea0c054b22424408753271e4f12c03b52b95dc5edf7bcfa4a5d5fa0603b4a79059707c180b1080bd222_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "RonaldCandonga",
+      "link": "https://pixabay.com/photos/job-office-team-business-internet-5382501/",
+      "licenca": "Pixabay Content License",
+      "desc": "business, meeting, office, team, coworker, workplace, presentation, discussion, collaboration, laptop, notebook, desk, startup, strategy, planning, report, chart, conference, workspace, professional",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g5f7c8b536488c5951f02a1de6415ab60a00686654475efe100beafe31b49b8e3be99cb3bd927672633409229dec0812bf3edb4e70fce4403ae7e1c7d586d35e8_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "violetta",
+      "link": "https://pixabay.com/photos/huskies-dogs-race-sled-dog-racing-273409/",
+      "licenca": "Pixabay Content License",
+      "desc": "husky, sled-dog, dog-team, mushing, snow, winter, canine, working-dog, race, sled, harness, trail, outdoor, forest, running, sport, alaskan-husky, siberian-husky, snowy, animal",
+      "ficheiro": "07.jpg",
+      "url_original": "https://pixabay.com/get/g0df00ab1a07374a3efa23ccb98d703bbb9f94cd84b85b93eb7f6a67b3d524bf1b6b84fdf7f71e31d64fea2e345172df282e0ff120dece234ed16d9ea984fc6a8_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/people-group-friends-concept-2569234/",
+      "licenca": "Pixabay Content License",
+      "desc": "teamwork, team, fist-bump, unity, cooperation, collaboration, support, friendship, agreement, partnership, togetherness, community, office, workspace, meeting, hand, arm, desk, bottle, indoors",
+      "ficheiro": "08.jpg",
+      "url_original": "https://pixabay.com/get/ge8b2da249f84d0f6317699b68972b68b2d13ab786c4f05f0f989088e0de9fe58050d31719ecc559f300fc1873e56a3b49cc9ff6292a871eee3c15d2c97f4e4b4_1280.jpg"
+    }
+  ]
+}

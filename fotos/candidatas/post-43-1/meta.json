@@ -1,0 +1,77 @@
+{
+  "query": "small business meeting people back",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "089photoshootings",
+      "link": "https://pixabay.com/photos/people-business-meeting-1979261/",
+      "licenca": "Pixabay Content License",
+      "desc": "business, meeting, handshake, office, team, coworker, colleague, professional, negotiation, agreement, partnership, corporate, conference, workplace, suit, laptop, desk, collaboration, greeting, executive",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/gc1e943bc8e480ea018f32bfb2a5e085a0b6c829fd1c93d6c2d54ad52b9d8d8164fdadf0b8612f497799fc7b48b61265899a76daf78143b450fe1bcb8f6e21fad_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "RonaldCandonga",
+      "link": "https://pixabay.com/photos/job-office-team-business-internet-5382501/",
+      "licenca": "Pixabay Content License",
+      "desc": "business, meeting, office, team, coworker, workplace, presentation, discussion, collaboration, laptop, notebook, desk, startup, strategy, planning, report, chart, conference, workspace, professional",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g68cc5cb47ee4a4a80141e54ae2545ef18bc43243cc4adb960493439ca546912f0652ee0e6d2933fb2038b824471d94e97cd541eb550fcda84d0cf1b411cb11e2_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StartupStockPhotos",
+      "link": "https://pixabay.com/photos/laptops-meeting-businessmen-593296/",
+      "licenca": "Pixabay Content License",
+      "desc": "business, meeting, office, workspace, coworker, team, laptop, computer, desk, conference, discussion, collaboration, startup, technology, notebook, smartphone, indoor, corporate, worker, table",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/gfe4cbfc49c4e0d79c76a05f75770c1d14ea118e561e90548e8b69f6051f5d039149faf5b02f8d798234859fcad04c5c9b7bf97b1f5a26bee0a396d268603b35d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StartupStockPhotos",
+      "link": "https://pixabay.com/photos/meeting-brainstorming-business-594091/",
+      "licenca": "Pixabay Content License",
+      "desc": "meeting, brainstorming, business, teamwork, office, conference, coworker, colleague, laptop, notebook, notepad, table, workspace, discussion, planning, startup, project, coffee, drink, collaboration",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g403e1c57d14a9aba6d3c17a20fa3081dc982f31022c1645ea3b2a590cc8e79e703d2203685315312b781009dde6df2446e9928293305813274d0389154c9a6f7_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "AymaneJed",
+      "link": "https://pixabay.com/photos/laptop-office-hand-writing-3196481/",
+      "licenca": "Pixabay Content License",
+      "desc": "contract, agreement, document, signature, signing, pen, hand, business, office, paperwork, meeting, legal, corporate, desk, negotiation, review, application, form, closeup, professional",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g629f4f3739eefd39d275ef82c2ec6f4a96504381cf1626742f6d0f49a952787d4d6d00d2aee0851ca123079566113bff70760a82e890a517232bff8e12ebce83_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/chairs-empty-office-room-table-2181916/",
+      "licenca": "Pixabay Content License",
+      "desc": "conference-room, meeting-room, office, boardroom, interior, workspace, table, chair, window, modern, minimalist, corporate, business, white, bright, clean, empty, furniture, plant, contemporary",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g7a6093ffdd94df3586b3d3f82e496c041c0c737a990b2dce25033607c93bc2c8656f306d38cd88a6ed865cb1c72b14b412abefbff28f073a2530b1ff9cafa4e8_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/chairs-conference-room-furniture-2181951/",
+      "licenca": "Pixabay Content License",
+      "desc": "chairs, conference room, furniture, indoors, interior design, office, room, table, boardroom, interior decoration, office, office, office, office, office, table",
+      "ficheiro": "07.jpg",
+      "url_original": "https://pixabay.com/get/gd5494ad36f94b8e740c2d060c80634b8a9154531a8a995e63fc9824691bc35cf22787ab292bae42d5ac1a176fd27d4b6c4528e92462b43ac66d3925716ec586e_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "geralt",
+      "link": "https://pixabay.com/photos/businessman-consulting-business-2606509/",
+      "licenca": "Pixabay Content License",
+      "desc": "businessman, tablet, suit, office, meeting-room, conference-room, presentation, technology, business, corporate, professional, digital, device, holding, workspace, executive, communication, consulting, indoor, modern",
+      "ficheiro": "08.jpg",
+      "url_original": "https://pixabay.com/get/gdd420acac675b7efec0037c6cb791ce4a1e6dc5299a4ef68fb32bba6f06e00b1fd110f3d328a3b7f56abd2c7431a2aaebf44a5c1a0b60cbe79e0a7ea58f163d0_1280.jpg"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "query": "figueira da foz",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "apmuga",
+      "link": "https://pixabay.com/photos/sign-arrow-street-beach-plate-5481034/",
+      "licenca": "Pixabay Content License",
+      "desc": "sign, arrow, nature, street, beach, plate, serra, road",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/ga207a565b5cca7603acbe24a59c9c740cb5c26d73307479135afdb29610d5997e0ea935f0d88860951ac3e4a2e62d75bd5481ef06762b8e837b4490cd518fd73_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "dangquangn",
+      "link": "https://pixabay.com/photos/tree-fisherman-fishing-lake-5389445/",
+      "licenca": "Pixabay Content License",
+      "desc": "fisherman, fishing, boat, lake, water, reflection, ripple, tree, bare-tree, mist, cloud, storm, dramatic-sky, landscape, nature, tranquil, silhouette, vietnam, tuyen-lam-lake, da-lat, Vietnam, Xuan Huong - Da Lat, Lam Dong",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/gb368c29ad3d4943eb7e0a4c720a3f12a991d8ba9e782757fec9c519f01156664f8f4a64967402b1edcd75b8fef05ccb0efed83a8e0c9147597e20e01a481674b_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "datn",
+      "link": "https://pixabay.com/photos/sunrise-boat-dawn-morning-sea-sky-10467567/",
+      "licenca": "Pixabay Content License",
+      "desc": "fishing boat, boat, fisherman, silhouette, sunrise, dawn, golden hour, sea, water, wave, coast, mountain, horizon, landscape, travel, Vietnam, Da Nang, orange, reflection, tranquility",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/gd287591235f2ebeaa57a474c34f424a49ba8e14a840b697b030e9ffdc0700e968be2de22ac6252d5e0ee6d0ac54f6b865b2ca4a155f744991bd5282b916d06bc_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "HoangDongPhoto",
+      "link": "https://pixabay.com/photos/lake-forest-couple-nature-love-10412228/",
+      "licenca": "Pixabay Content License",
+      "desc": "couple, embrace, lakeside, lake, pier, forest, pine, branch, tree, mountain, reflection, water, romantic, love, travel, nature, landscape, Vietnam, Da-Lat, serene",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/gae3d3486148b4841bc189ba9419119cdf8d32c0a5bbfafd10b75a61525ebe4e21a87e0ea83d8304245983d3764eb9ed25583669fbf8db5a61cb5d4324906c1a9_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "dangquangn",
+      "link": "https://pixabay.com/photos/fisherman-fishing-lake-tuyen-lam-5389426/",
+      "licenca": "Pixabay Content License",
+      "desc": "fisherman, fishing, lake, tuyen lam, da lat, vietnam, boat, water, sunset, landscape, sunrise, nature, clouds, fog, foggy, morning",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/gf786381ddb1bdd3e1f49aa48a195f89a727e8a8d063b3317d693e9c6e53fdd9af611a6dbb3320a56a6195c4afc4648e77cd0764671eeb2726d9fe9248e2161df_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "MarcelDominic",
+      "link": "https://pixabay.com/photos/texas-longhorn-meadow-flowers-4216645/",
+      "licenca": "Pixabay Content License",
+      "desc": "texas longhorn, meadow, flowers, animal, cow, grass, flower wallpaper, beautiful flowers, nature, portugal, wilderness, landscape, flower background, mountain landscape",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g863ed44915e9e66cb44af681ddc3c4977f47286f1f4aa9b94cf2bf078dc26228fed4a3300da1625c89e3d331bc3ce55c406e4a5623ec9138206c550bb4279ed7_1280.jpg"
+    }
+  ]
+}

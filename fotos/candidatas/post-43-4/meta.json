@@ -1,0 +1,77 @@
+{
+  "query": "office desk phone",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "Firmbee",
+      "link": "https://pixabay.com/photos/office-notes-notepad-entrepreneur-620817/",
+      "licenca": "Pixabay Content License",
+      "desc": "office, workspace, desk, laptop, smartphone, notebook, notepad, pen, writing, hand, business, work, planning, organization, productivity, home-office, technology, wooden-desk, plant, close-up",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/gcb1b03bcd4a9ae00d29e82a7d333b5506e14a3d82a4d8f0a3ea2423349f354a7ae303944698f10eb35afeac7049ab7ab1172d5754b1dd3f49bbd0851eaf6d6ea_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "rupixen",
+      "link": "https://pixabay.com/photos/pen-notebook-notepad-diary-4337521/",
+      "licenca": "Pixabay Content License",
+      "desc": "smartphone, phone, notebook, notepad, journal, pen, laptop, keyboard, workspace, desk, office, stationery, technology, minimal, black, silver, flat-lay, top-view, mockup, screen",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/gb80f3979b7c48064a3e0621289a53dca09aa86440e8ba6bc4842c7e4947ae87a91af0ae8ed38da460048f979cb82009da9ed0773c43152293985794eda56cf0a_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Rodrigo_SalomonHC",
+      "link": "https://pixabay.com/photos/receptionists-phone-call-hotel-5975962/",
+      "licenca": "Pixabay Content License",
+      "desc": "receptionists, phone call, hotel, reception, woman, man, work, attention, lobby, employees, professional, company, assistance, hotel, hotel, hotel, hotel, hotel, reception",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g59e046affb24e6c3d2050b77a441b4015de76e46a5e96bd3ef6bc23dbdfb4f266e54f80b3595998e0453c532bd44d0e3280513458530a058a7585e0f3cda45fe_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Foundry",
+      "link": "https://pixabay.com/photos/phone-technology-mobile-internet-869669/",
+      "licenca": "Pixabay Content License",
+      "desc": "smartphone, mobile-phone, hand, person, touchscreen, screen, passcode, unlock, security, technology, device, communication, wireless, digital, connection, office, desk, keyboard, closeup, modern",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g1f30f74ebfb8f43448c536a2fe7d5fbd219949ef02065e2fb4b36fa9baafe593fa2643c5f723122494aea8750be219cc4762a6766c671051398f5c6c96f6eb10_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/apple-iphone-notebook-pen-1841553/",
+      "licenca": "Pixabay Content License",
+      "desc": "smartphone, mobile-phone, notebook, pen, desk, workspace, office, flat-lay, mockup, screen, technology, stationery, wooden, dark, minimal, copy-space, top-view, planning, organization, business",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/gfa2739307b917fd3c381235a0920a2ddf699d1a9907ddf9c8961948cea308efddadc54ddfbd0c117d7bb8327fddbd144f7048ad15b4678297e2f4e89f9111b0d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "6689062",
+      "link": "https://pixabay.com/photos/business-computer-mobile-smartphone-2846221/",
+      "licenca": "Pixabay Content License",
+      "desc": "smartphone, mobile, laptop, notebook, pen, desk, workspace, technology, office, keyboard, screen, communication, wireless, modern, wooden, journal, device, digital, mockup, home-office",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/gbb839e758d703172563c85c4ab4470c467a147feec7c010205ca366fff415a33c92b928fbc58cf05180d3e8e04be9d951d2e510d54a111a460e63b1c49011042_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Firmbee",
+      "link": "https://pixabay.com/photos/laptop-iphone-workspace-hands-614213/",
+      "licenca": "Pixabay Content License",
+      "desc": "workspace, desk, laptop, smartphone, coffee, binder, notebook, office, business, technology, social-media, facebook, typing, hand, screen, wooden-desk, mobile, online, communication, planning",
+      "ficheiro": "07.jpg",
+      "url_original": "https://pixabay.com/get/g18a897c0b659e1f8e38f5121a09a04435852073cbae5a1b69c6714a43d67889285ad4dc3862812599ad05103ef55723b184a5037afb7e17a80c63ae53aca60fe_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StartupStockPhotos",
+      "link": "https://pixabay.com/photos/student-typing-keyboard-text-woman-849822/",
+      "licenca": "Pixabay Content License",
+      "desc": "laptop, typing, workspace, desk, coffee, mug, notebook, pen, smartphone, woman, office, work, computer, keyboard, screen, planning, startup, business, technology, indoor",
+      "ficheiro": "08.jpg",
+      "url_original": "https://pixabay.com/get/g7bac6aeea968c5009a1566a1acc34be982476fec09bde0e0291c26c3636acae796ad085dada3dd4c528b4e4e7ef4a9a396a490bb647dedc8b252096fc1c6a75f_1280.jpg"
+    }
+  ]
+}
