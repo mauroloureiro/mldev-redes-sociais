@@ -328,10 +328,11 @@
   }
 
   /* ── 6. Ciclo ── */
-  var atual = null, antes = 0, yAnt = 0, vel = 0, mx = 0, my = 0, mxA = 0, myA = 0, leg = 1, legAlvo = 1, tLeg = 0, entrou = 0, limpa = true, frase = null, pas = null;
+  var atual = null, antes = 0, yAnt = 0, vel = 0, mx = 0, my = 0, mxA = 0, myA = 0, leg = 1, legAlvo = 1, tLeg = 0, entrou = 0, limpa = true, frase = null, pas = null, acao = 0, par = false;
   function passo(t) {
     requestAnimationFrame(passo);
     if (doc.hidden || !quadros.length) { antes = t; return; }
+    if (window.scrollY !== yAnt) acao = t; else if (entrou === 1 && t - acao > 2500 && (par = !par)) return; /* em repouso, metade dos fotogramas */
     var dt = limita((t - antes) / 1000, .001, .05), y = window.scrollY; antes = t;
     var a = alvoEm(y), k = 1 - Math.exp(-dt * 8), i;
     if (!atual) { atual = {}; P.forEach(function (p) { atual[p] = a[p]; }); yAnt = y; }
@@ -364,7 +365,7 @@
   }
 
   /* ── 7. Arranque ── */
-  function desiste() { root.classList.remove('viagem'); if (window.ScrollTrigger) window.ScrollTrigger.refresh(); }
+  function desiste() { root.classList.remove('viagem', 'viagem-on'); if (window.ScrollTrigger) window.ScrollTrigger.refresh(); }
   if (!root.classList.contains('viagem')) return; /* a classe é posta no <head> só quando há WebGL e movimento */
   camadas();
   if (!window.mldevQuando3d) { desiste(); return; }
@@ -372,11 +373,16 @@
   var cor = new Image(); cor.crossOrigin = 'anonymous'; cor.src = C.cor;
   window.mldevQuando3d(function () {
     Promise.all([modelo, cor.decode()]).then(function (d) {
+      if (!root.classList.contains('viagem')) return; /* o v3.js já tinha desistido de esperar */
       monta(window.MLDEV_VENDOR3D.THREE, d[0], cor); W = 0; mede();
-      var tr; window.addEventListener('resize', function () { clearTimeout(tr); tr = setTimeout(mede, 220); });
+      M.renderer.compile(M.cena, M.cam); aplica(quadros[0], { mx: 0, my: 0, leque: 0, fundo: 1, boia: [0, 0, 0] }); M.renderer.render(M.cena, M.cam);
+      root.classList.add('viagem-on');
+      var tr; window.addEventListener('resize', function () { if (M.tela.clientWidth === W && Math.abs(M.tela.clientHeight - H) < 2) return; clearTimeout(tr); tr = setTimeout(mede, 220); });
       if (window.ScrollTrigger) window.ScrollTrigger.addEventListener('refresh', function () { clearTimeout(tr); tr = setTimeout(mede, 60); });
-      window.addEventListener('load', function () { setTimeout(mede, 600); });
-      if (window.matchMedia('(hover: hover)').matches) window.addEventListener('pointermove', function (e) { mx = e.clientX / W - .5; my = e.clientY / H - .5; }, { passive: true });
+      /* Conteúdo que muda de altura (perguntas que abrem, filtros dos projetos) */
+      var altM = $('main').offsetHeight;
+      if (window.ResizeObserver) new ResizeObserver(function () { var h = $('main').offsetHeight; if (Math.abs(h - altM) > 40) { altM = h; clearTimeout(tr); tr = setTimeout(mede, 350); } }).observe($('main'));
+      if (window.matchMedia('(hover: hover)').matches) window.addEventListener('pointermove', function (e) { mx = e.clientX / W - .5; my = e.clientY / H - .5; acao = performance.now(); }, { passive: true });
       requestAnimationFrame(passo);
     }).catch(desiste);
   });
