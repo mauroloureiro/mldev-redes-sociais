@@ -93,7 +93,7 @@
   }
   /* Para onde vai cada fita quando o "m" se desmonta */
   var LONGE = [{ x: -1.15, y: .55, z: .9, rx: .5, ry: -1.1, rz: .55 }, { x: .1, y: -.75, z: -1.1, rx: -.7, ry: .9, rz: -.35 }, { x: 1.2, y: .5, z: .5, rx: .35, ry: 1.3, rz: -.6 }];
-  var ARCO = { x: .315, y: -.08 }; /* centro do segundo arco, por onde se passa */
+  var ARCO = { x: .315, y: .16 }; /* centro do segundo arco, por onde se passa */
   function aplica(e, extra) {
     var upp = 10 / H, esc = e.w * W * upp / 2.684;
     M.raiz.position.set(e.x * W * upp, -e.v * H * upp, 0);
@@ -117,8 +117,8 @@
   }
 
   /* ── 4. Coreografia ── */
-  var P = ['x', 'v', 'w', 'rx', 'ry', 'rz', 'leque', 'sep', 'anc', 'o', 'frente'];
-  var PADRAO = { x: 0, v: 0, w: .3, rx: .12, ry: 0, rz: 0, leque: 0, sep: 0, anc: 0, o: 1, frente: 0 };
+  var P = ['x', 'v', 'w', 'rx', 'ry', 'rz', 'leque', 'sep', 'anc', 'prof', 'o', 'frente'];
+  var PADRAO = { x: 0, v: 0, w: .3, rx: .12, ry: 0, rz: 0, leque: 0, sep: 0, anc: 0, prof: 1, o: 1, frente: 0 };
   var quadros = [];
   function r(el) { /* posição no documento */
     if (typeof el === 'string') el = $(el);
@@ -129,16 +129,21 @@
   /* Largura do texto a sério (um título em bloco ocupa a linha toda) */
   function rTexto(el) {
     if (!el) return null;
-    var f = doc.createRange(); f.selectNodeContents(el);
-    var l = 1e9, d = -1e9, c = r(el);
-    Array.prototype.forEach.call(f.getClientRects(), function (b) { if (b.width > 2) { l = Math.min(l, b.left); d = Math.max(d, b.right); } });
+    var f = doc.createRange(), w = doc.createTreeWalker(el, NodeFilter.SHOW_TEXT), n, l = 1e9, d = -1e9, c = r(el);
+    while ((n = w.nextNode())) {
+      if (!n.nodeValue.trim()) continue;
+      f.selectNodeContents(n); Array.prototype.forEach.call(f.getClientRects(), function (b) { if (b.width > 2) { l = Math.min(l, b.left); d = Math.max(d, b.right); } });
+    }
     if (d > l) { c.l = l; c.r = d; c.w = d - l; c.cx = (l + d) / 2; }
     return c;
   }
   var fx = function (px) { return (px - W / 2) / W; }; /* px do ecrã → fração a partir do centro */
+  /* O "m" lê-se de frente: a rotação abranda de frente e passa depressa pelas costas. ry dos quadros = ângulo que se vê */
+  var COSTAS = .82, mostraRy = function (a) { return a - COSTAS * Math.sin(a); };
+  function dentroRy(v) { var a = v, i; for (i = 0; i < 40; i++) a = v + COSTAS * Math.sin(a); return a; }
   function lista() {
     var q = [];
-    q.junta = function (y, o) { var k = {}; P.forEach(function (p) { k[p] = o[p] === undefined ? PADRAO[p] : o[p]; }); k.y = y; q.push(k); return k; };
+    q.junta = function (y, o) { var k = {}; P.forEach(function (p) { k[p] = o[p] === undefined ? PADRAO[p] : o[p]; }); k.ry = dentroRy(k.ry); k.lin = !!o.lin; k.y = y; q.push(k); return k; };
     return q;
   }
   /* Ao lado de um título: no maior espaço livre; em ecrãs estreitos, meio fora do ecrã do lado oposto */
@@ -154,12 +159,12 @@
     var h = r('[data-v-logo3d]'), pas = r('.v-passagem');
     var topo = { x: fx(h.cx), v: (h.cy - H / 2) / H, w: h.w * .74 / W, rx: .18, ry: -.52, rz: .04 };
     q.junta(0, topo);
-    var arco = (movel ? .74 : .36) / .188, y0 = pas.t;
-    q.junta(y0 - .38 * H, { x: topo.x * .45, v: topo.v * .5, w: movel ? 1 : .62, rx: .14, ry: -.3, anc: .35 });
-    q.junta(y0 + .04 * H, { x: 0, v: 0, w: arco, rx: 0, ry: 0, anc: 1 });
-    q.junta(y0 + .5 * H, { x: 0, v: 0, w: arco * 1.16, rx: 0, ry: .02, anc: 1 });
-    q.junta(y0 + .94 * H, { x: 0, v: 0, w: arco * 6, rx: 0, ry: 0, anc: 1 });
-    q.junta(y0 + 1 * H, { x: 0, v: 0, w: arco * 7, rx: 0, ry: 0, anc: 1, o: 0 });
+    var arco = (movel ? .74 : .31) / .188, y0 = pas.t;
+    q.junta(y0 - .4 * H, { x: movel ? topo.x : topo.x * .86, v: movel ? topo.v * .7 : -.02, w: topo.w * 1.12, rx: .14, ry: -.36, prof: 1.4 });
+    q.junta(y0 + .06 * H, { x: 0, v: 0, w: arco, rx: 0, ry: 0, anc: 1, prof: 2.6 });
+    q.junta(y0 + .5 * H, { x: 0, v: 0, w: arco * 1.14, rx: 0, ry: 0, anc: 1, prof: 2.6 });
+    q.junta(y0 + .94 * H, { x: 0, v: 0, w: arco * 6.5, rx: 0, ry: 0, anc: 1, prof: 1 });
+    q.junta(y0 + 1 * H, { x: 0, v: 0, w: arco * 7.5, rx: 0, ry: 0, anc: 1, o: 0 });
     /* Serviços: volta em peças, monta-se entre o título e o texto e some-se por trás dos cartões */
     S = r('.v-cartoes'); T = rTexto($('#servicos-titulo')); var tx = r('.v-servicos-sec .v-cabeca__texto');
     var meio = !movel && tx.l - T.r > W * .16 ? { x: fx((T.r + tx.l) / 2), w: Math.min(.22, (tx.l - T.r) / W * .8) } : { x: .4, w: movel ? .5 : .2 };
@@ -182,16 +187,17 @@
     /* Do pedido ao sistema a funcionar: o "m" chega em peças e monta-se passo a passo, por trás dos ecrãs */
     var hist = $('[data-v-historia-fixo]');
     if (hist) {
-      var espaco = hist.parentNode.classList.contains('pin-spacer') ? hist.parentNode : hist, F = r(espaco), dur = H * (W > 1080 ? 3.4 : 3.8), fb = hist.getBoundingClientRect();
-      q.junta(F.t - .8 * H, { x: 0, v: .1, w: movel ? 1 : .5, ry: TAU * 2.5, sep: .5, leque: .4 });
-      var sep = [.95, .55, .3, 0], larg = movel ? [.66, .8, 1.05, 1.02] : [.27, .36, .5, .4], giro = [TAU * 2.9, TAU * 3 - .3, TAU * 3 + .25, TAU * 4 - .35];
+      var espaco = hist.parentNode.classList.contains('pin-spacer') ? hist.parentNode : hist, F = r(espaco), dur = H * (W > 1080 ? 3.4 : 3.8), fb = hist.getBoundingClientRect(), ini = F.t;
+      if (window.ScrollTrigger) window.ScrollTrigger.getAll().forEach(function (x) { if (x.pin === hist) { ini = x.start; dur = x.end - x.start; } });
+      q.junta(ini - 1.75 * H, { x: 0, v: -.2, w: movel ? .9 : .46, ry: TAU * 2 + .4, sep: .1 });
+      q.junta(ini - .8 * H, { x: 0, v: -.22, w: movel ? .8 : .4, ry: TAU * 3 - .5, sep: .6, leque: .3 });
+      var sep = [.95, .42, .26, 0], larg = movel ? [.66, .8, 1.05, 1.02] : [.27, .32, .47, .33], giro = [TAU * 3 - .2, TAU * 3 - .1, TAU * 3 + .15, TAU * 4 - .3];
       for (i = 0; i < 4; i++) {
         var e = $('.v-cena--' + i + ' .v-portatil, .v-cena--' + i + ' > .v-iphone', hist); if (!e) continue;
-        var eb = e.getBoundingClientRect(), cx = fx(eb.left + eb.width / 2), cv = (eb.top - fb.top + eb.height / 2 - H / 2) / H;
-        q.junta(F.t + dur * Math.max(0, i + .05) / 4, { x: cx, v: cv, w: larg[i], sep: sep[i], ry: giro[i], rx: .14 });
-        q.junta(F.t + dur * (i + .5) / 4, { x: cx, v: cv, w: larg[i] * 1.04, sep: sep[i] * .92, ry: giro[i] + .22, rx: .1 });
+        var eb = e.getBoundingClientRect(), cx = fx(eb.left + eb.width / 2), cv = (eb.top - fb.top + eb.height / 2 - H / 2) / H; if (i === 3 && !movel) cx -= .02;
+        q.junta(ini + dur * Math.max(0, i + .05) / 4, { x: cx, v: cv, w: larg[i], sep: sep[i], ry: giro[i], rx: .14 });
+        q.junta(ini + dur * (i + (i === 3 ? .97 : .5)) / 4, { x: cx, v: cv, w: larg[i] * 1.04, sep: sep[i] * .92, ry: giro[i] + .22, rx: .1 });
       }
-      q.junta(F.t + dur, { x: 0, v: 0, w: movel ? .9 : .4, ry: TAU * 4 + .4 });
     }
     /* Websites: sai por baixo da imagem grande, ao lado do título, e volta a sumir-se por trás das filas */
     if ($('#sites-titulo')) {
@@ -204,8 +210,8 @@
     S = r('.v-versus'); var col = r('.v-versus__colunas');
     if (S && S.h > H * 2) {
       var margem = col.l, dv = S.h - H, xe = margem > W * .12 ? fx(margem * .5) : fx(margem), lw = Math.min(.2, Math.max(.13, margem / W * .92));
-      q.junta(S.t - .1 * H, { x: xe, v: .06, w: lw * .72, sep: .95, ry: TAU * 5.8, rx: .3 });
-      q.junta(S.t + dv * .3, { x: xe, v: -.02, w: lw * .72, sep: .8, ry: TAU * 6.1, rx: .1 });
+      q.junta(S.t - .1 * H, { x: xe, v: .06, w: lw * .8, sep: .62, ry: TAU * 6 - .6, rx: .3 });
+      q.junta(S.t + dv * .3, { x: xe, v: -.02, w: lw * .8, sep: .5, ry: TAU * 6 + .3, rx: .1 });
       q.junta(S.t + dv * .48, { x: 0, v: -.08, w: lw * 1.2, sep: .35, ry: TAU * 6.5 });
       q.junta(S.t + dv * .64, { x: -xe, v: -.02, w: lw, ry: TAU * 7 - .4 });
       q.junta(S.t + dv * .97, { x: -xe, v: .02, w: lw, ry: TAU * 7 + .3 });
@@ -213,19 +219,18 @@
     /* Globo: o "m" anda à volta dele, umas vezes à frente e outras por trás */
     S = r('.v-equipa');
     if (S && S.h > H * 2) {
-      var de = S.h - H, raio = movel ? .4 : Math.min(.36, .6 * H / W), n = 12;
-      q.junta(S.t + de * .06, { x: -raio * 1.5, v: .1, w: .1, ry: TAU * 7.6, o: 0 });
+      var de = S.h - H, raio = movel ? .4 : Math.min(.37, .62 * H / W), n = 10, pb = movel ? .2 : .09;
+      q.junta(S.t + de * .3, { x: -.62, v: -.06, w: pb, ry: TAU * 8 - .5, o: 0 }); /* só depois de o globo mostrar Portugal de perto */
       for (i = 0; i <= n; i++) {
-        var ang = Math.PI + i / 8 * TAU, perto = (1 - Math.sin(ang)) / 2; /* 1 = à frente */
-        var pb = movel ? .2 : .085;
-        q.junta(S.t + de * (.09 + i * .036), { x: Math.cos(ang) * raio, v: (perto - .5) * .3, w: pb * (.75 + perto * .75), ry: TAU * 8 + i * .8, rx: .2, rz: -.12, frente: perto > .5 ? 1 : 0 });
+        var ang = Math.PI * (1 + i * .25), perto = (1 - Math.sin(ang)) / 2; /* 1 = à frente do globo */
+        q.junta(S.t + de * (.355 + i * .021), { x: Math.cos(ang) * raio, v: (perto - .5) * .2, w: pb * (.7 + perto * .8), ry: TAU * 8 + Math.cos(ang) * .75, rx: .16, rz: -.1, frente: perto > .5 ? 1 : 0, lin: true });
       }
-      q.junta(S.t + de * .58, { x: raio * 1.7, v: 0, w: .1, ry: TAU * 9.7, o: 0 });
-      q.junta(S.t + de * .97, { x: -.5, v: .3, w: .2, ry: TAU * 9.8, o: 0 });
+      q.junta(S.t + de * .6, { x: .64, v: -.1, w: pb, ry: TAU * 8 + .6, o: 0 });
+      q.junta(S.t + de * .97, { x: -.5, v: .3, w: .2, ry: TAU * 9, o: 0 });
     }
     /* Quem constrói e testemunhos: atravessa por trás das fotografias e dos cartões */
     S = r('.v-fundadores');
-    if (S) { q.junta(S.t - .3 * H, { x: -.36, v: .1, w: movel ? .5 : .2, ry: TAU * 10 + .5 }); q.junta(S.cy - .5 * H, { x: 0, v: 0, w: movel ? .9 : .36, ry: TAU * 10.6, leque: .5 }); q.junta(S.b - .7 * H, { x: .36, v: 0, w: movel ? .5 : .2, ry: TAU * 11 - .5 }); }
+    if (S) { q.junta(S.t - .3 * H, { x: -.36, v: .1, w: movel ? .5 : .2, ry: TAU * 9 + .5 }); q.junta(S.cy - .52 * H, { x: -.03, v: 0, w: movel ? 1 : .36, ry: TAU * 10 - .3 }); q.junta(S.b - .7 * H, { x: .36, v: 0, w: movel ? .5 : .2, ry: TAU * 11 - .5 }); }
     S = r('.v-opinioes');
     if (S) q.junta(S.cy - .45 * H, { x: -.1, v: .1, w: movel ? .8 : .34, ry: TAU * 11.6, leque: .6 });
     fecho(q, TAU * 12);
@@ -236,11 +241,11 @@
   function fecho(q, volta) {
     var z = r('.v-contacto .v-form') || r('.v-contactos__form'), s = r('.v-contacto');
     if (!z || !s) return;
-    var w = Math.min(movel ? 1.5 : .74, 1350 / W), y = z.cy - .5 * H, fim = doc.documentElement.scrollHeight - H;
-    q.junta(s.t - .75 * H, { x: 0, v: .55, w: w * .5, ry: volta - 2.4, sep: .5, leque: .5, o: 0 });
-    q.junta(s.t - .3 * H, { x: 0, v: .22, w: w * .8, ry: volta - .7, sep: .12, o: .75 });
-    q.junta(Math.min(y, fim - 40), { x: 0, v: Math.min(.2, (z.cy - Math.min(y, fim - 40) - H / 2) / H), w: w, ry: volta, rx: .04, o: .62 });
-    if (y < fim - 40) q.junta(fim, { x: 0, v: (z.cy - fim - H / 2) / H, w: w, ry: volta, rx: .04, o: .5 });
+    var w = Math.min(movel ? 1.5 : .72, 1350 / W), fim = doc.documentElement.scrollHeight - H, cm = z.t + (movel ? .5 * z.h : .33 * w * W + 24);
+    var em = function (y) { return (cm - y - H / 2) / H; }, y1 = Math.min(s.t - .1 * H, fim - 60);
+    q.junta(s.t - .8 * H, { x: 0, v: .75, w: w * .45, ry: volta - 1.9, sep: .6, leque: .5, o: 0 });
+    q.junta(y1, { x: 0, v: em(y1), w: w, ry: volta - .25, rx: .04, o: .8, lin: true });
+    q.junta(fim, { x: 0, v: em(fim), w: w, ry: volta + .1, rx: .04, o: .6 });
   }
 
   function quadrosGerais() {
@@ -270,7 +275,7 @@
     if (y <= quadros[0].y) return quadros[0];
     if (y >= quadros[n - 1].y) return quadros[n - 1];
     for (i = 1; i < n; i++) if (y < quadros[i].y) break;
-    a = quadros[i - 1]; b = quadros[i]; t = suave(limita((y - a.y) / Math.max(1, b.y - a.y), 0, 1));
+    a = quadros[i - 1]; b = quadros[i]; t = limita((y - a.y) / Math.max(1, b.y - a.y), 0, 1); if (!a.lin) t = suave(t);
     P.forEach(function (p) { o[p] = p === 'w' ? Math.exp(Math.log(a.w) + (Math.log(b.w) - Math.log(a.w)) * t) : p === 'frente' ? (t < .5 ? a.frente : b.frente) : a[p] + (b[p] - a[p]) * t; });
     return o;
   }
@@ -281,7 +286,8 @@
     if (vigia) vigia.disconnect(); perto.clear(); textos = [];
     var w = doc.createTreeWalker($('main'), NodeFilter.SHOW_TEXT), n, vistos = new Set();
     while ((n = w.nextNode())) {
-      var e = n.parentElement; if (!n.nodeValue.trim() || vistos.has(e)) continue; vistos.add(e);
+      if (!n.nodeValue.trim()) continue;
+      var e = n.parentElement; e = e.closest('[data-v-linhas], [data-v-acende]') || e; if (vistos.has(e)) continue; vistos.add(e);
       if (e.closest('script, style, dialog, .v-vh, .v-passagem, .v-form')) continue;
       var opaco = false, x = e;
       while (x && x.parentElement && x.parentElement.id !== 'conteudo') {
@@ -289,7 +295,7 @@
         if ((al >= .75 || (/gradient|url/.test(cs.backgroundImage) && cs.backgroundClip !== 'text' && x !== e))) { opaco = true; break; }
         x = x.parentElement;
       }
-      if (!opaco) textos.push(e);
+      if (!opaco) { var c = rTexto(e), l0 = e.getBoundingClientRect().left; e._ml = [c.l - l0, c.r - l0]; textos.push(e); }
     }
     $$('.v-clientes .v-desfile img').forEach(function (i) { textos.push(i); });
     vigia = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) perto.add(e.target); else perto.delete(e.target); }); });
@@ -299,7 +305,7 @@
     var lm = e.w * W * (.5 + e.sep * .35), am = e.w * W * .32 * (1 + e.sep * .4), cx = W / 2 + e.x * W, cy = H / 2 + e.v * H, soma = 0;
     var L = cx - lm * .94, R = cx + lm * .94, T = cy - am * .95, B = cy + am * .95;
     perto.forEach(function (el) {
-      var b = el.getBoundingClientRect(), x = Math.min(R, b.right) - Math.max(L, b.left), y = Math.min(B, b.bottom) - Math.max(T, b.top);
+      var b = el.getBoundingClientRect(), m = el._ml || [0, b.width], x = Math.min(R, b.left + m[1]) - Math.max(L, b.left + m[0]), y = Math.min(B, b.bottom) - Math.max(T, b.top);
       if (x > 4 && y > 4 && (!el.checkVisibility || el.checkVisibility({ opacityProperty: true, visibilityProperty: true }))) soma += x * y;
     });
     return limita(soma / (Math.min(W * H, 4 * lm * am) * .035), 0, 1);
@@ -326,9 +332,9 @@
     if (op < .012 || fora) { if (!limpa) { M.renderer.clear(); M.tela.style.opacity = 0; limpa = true; } return; }
     limpa = false;
     var e = {}; P.forEach(function (p) { e[p] = atual[p]; });
-    e.sep = atual.sep + (1 - ent) * 1.3; e.ry += Math.sin(s * .6) * .07 - (1 - ent) * 2.4;
+    e.sep = atual.sep + (1 - ent) * 1.3; e.ry = mostraRy(atual.ry); e.ry += Math.sin(s * .6) * .07 - (1 - ent) * 2.4;
     var calma = 1 - atual.anc; /* dentro do arco não abana */
-    aplica(e, { mx: mxA * .34 * calma, my: myA * .2 * calma + Math.sin(s * .5) * .03 * calma, leque: limita(vel * .11, -.7, .7) * calma, fundo: 1 + Math.min(2.6, Math.abs(vel) * .32) * calma, boia: [Math.sin(s * .9) * .06, Math.sin(s * .8 + 2) * .06, Math.sin(s + 4) * .06] });
+    aplica(e, { mx: mxA * .34 * calma, my: myA * .2 * calma + Math.sin(s * .5) * .03 * calma, leque: limita(vel * .11, -.7, .7) * calma, fundo: atual.prof + Math.min(2.6, Math.abs(vel) * .32) * calma, boia: [Math.sin(s * .9) * .06, Math.sin(s * .8 + 2) * .06, Math.sin(s + 4) * .06] });
     M.tela.style.opacity = op.toFixed(3); M.tela.style.zIndex = atual.frente > .5 ? 3 : 1;
     M.renderer.render(M.cena, M.cam);
   }
