@@ -259,7 +259,7 @@
     var grande = $('[data-v-logo3d]'), palco = cab && $('.v-cab__palco', cab), t = cab && rTexto($('h1', cab)), a, c = cab && r(cab);
     if (grande) { var g = r(grande); q.junta(0, { x: fx(g.cx), v: (g.cy - H / 2) / H, w: Math.min(.44, g.w * .8 / W), rx: .18, ry: -.52, rz: .04 }); }
     else if (palco) { var p = r(palco); q.junta(0, { x: fx(p.cx), v: (p.cy - H / 2) / H - (movel ? 0 : .02), w: p.w / W * 1.12, rx: .1, ry: -.35 }); }
-    else if (t) { a = aoLado(t, .34, 1); q.junta(0, { x: movel ? .3 : a.x, v: movel ? -.36 : (t.cy - H / 2) / H + .02, w: a.w, rx: .16, ry: -.5, rz: .04 }); }
+    else if (t) { a = aoLado(t, .34, 1); q.junta(0, { x: movel ? .3 : a.x, v: movel ? (t.t - 38 - H / 2) / H : (t.cy - H / 2) / H + .02, w: movel ? .3 : a.w, rx: .16, ry: -.5, rz: .04 }); }
     if (c) q.junta(c.b - .45 * H, { x: .1, v: -.05, w: movel ? .7 : .3, ry: TAU * .5, leque: .6 });
     $$('main > .v-sec, main > nav.v-sec, main > .v-numeros').forEach(function (s) {
       var h2 = $('h2:not(.v-vh), h1', s), S = r(s); if (!S.h) return;
