@@ -210,8 +210,8 @@
     S = r('.v-versus'); var col = r('.v-versus__colunas');
     if (S && S.h > H * 2) {
       var margem = col.l, dv = S.h - H, xe = margem > W * .12 ? fx(margem * .5) : fx(margem), lw = Math.min(.2, Math.max(.13, margem / W * .92));
-      q.junta(S.t - .1 * H, { x: xe, v: .06, w: lw * .8, sep: .62, ry: TAU * 6 - .6, rx: .3 });
-      q.junta(S.t + dv * .3, { x: xe, v: -.02, w: lw * .8, sep: .5, ry: TAU * 6 + .3, rx: .1 });
+      q.junta(S.t - .1 * H, { x: xe + .015, v: .06, w: lw * .8, sep: .5, ry: TAU * 6 - .6, rx: .3 });
+      q.junta(S.t + dv * .3, { x: xe + .015, v: -.02, w: lw * .8, sep: .42, ry: TAU * 6 + .3, rx: .1 });
       q.junta(S.t + dv * .48, { x: 0, v: -.08, w: lw * 1.2, sep: .35, ry: TAU * 6.5 });
       q.junta(S.t + dv * .64, { x: -xe, v: -.02, w: lw, ry: TAU * 7 - .4 });
       q.junta(S.t + dv * .97, { x: -xe, v: .02, w: lw, ry: TAU * 7 + .3 });
@@ -223,7 +223,7 @@
       q.junta(S.t + de * .3, { x: -.62, v: -.06, w: pb, ry: TAU * 8 - .5, o: 0 }); /* só depois de o globo mostrar Portugal de perto */
       for (i = 0; i <= n; i++) {
         var ang = Math.PI * (1 + i * .25), perto = (1 - Math.sin(ang)) / 2; /* 1 = à frente do globo */
-        q.junta(S.t + de * (.355 + i * .0165), { x: Math.cos(ang) * raio, v: (perto - .5) * .2, w: pb * (.7 + perto * .8), ry: TAU * 8 + Math.cos(ang) * .75, rx: .16, rz: -.1, frente: perto > .5 ? 1 : 0, lin: true });
+        q.junta(S.t + de * (.372 + i * .0155), { x: Math.cos(ang) * raio, v: (perto - .5) * .36, w: pb * (.7 + perto * .8), ry: TAU * 8 + Math.cos(ang) * .75, rx: .16, rz: -.1, frente: perto > .5 ? 1 : 0, lin: true });
       }
       q.junta(S.t + de * .6, { x: .64, v: -.1, w: pb, ry: TAU * 8 + .6, o: 0 });
       q.junta(S.t + de * .97, { x: -.5, v: .3, w: .2, ry: TAU * 9, o: 0 });
@@ -244,8 +244,8 @@
     var w = Math.min(movel ? 1.5 : .72, 1350 / W), fim = doc.documentElement.scrollHeight - H, cm = z.t + (movel ? .5 * z.h : .33 * w * W + 24);
     var em = function (y) { return (cm - y - H / 2) / H; }, y1 = Math.min(s.t - .1 * H, fim - 60);
     q.junta(s.t - .8 * H, { x: 0, v: .75, w: w * .45, ry: volta - 1.9, sep: .6, leque: .5, o: 0 });
-    q.junta(y1, { x: 0, v: em(y1), w: w, ry: volta - .25, rx: .04, o: .8, lin: true });
-    q.junta(fim, { x: 0, v: em(fim), w: w, ry: volta + .1, rx: .04, o: .6 });
+    q.junta(y1, { x: 0, v: em(y1), w: w, ry: volta - .25, rx: .04, o: .62, lin: true });
+    q.junta(fim, { x: 0, v: em(fim), w: w, ry: volta + .1, rx: .04, o: .55 });
   }
 
   function quadrosGerais() {
