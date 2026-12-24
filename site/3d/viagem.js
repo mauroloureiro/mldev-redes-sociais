@@ -147,8 +147,10 @@
     return q;
   }
   /* Ao lado de um título, no maior espaço livre; se não couber (telemóvel), por cima dele. dv = desvio na altura */
-  function aoLado(t, larg, prefere) {
-    var esq = t.l, dir = W - t.r, lado = prefere || (dir >= esq ? 1 : -1), livre = lado > 0 ? dir : esq;
+  function aoLado(t, larg, prefere, sec) {
+    var fimDir = W;
+    if (sec) $$('p, a, li, table', sec).forEach(function (o) { var b = r(o); if (b.w && b.l > t.r && b.t < t.b + 60 && b.b > t.t - 60) fimDir = Math.min(fimDir, b.l); });
+    var esq = t.l, dir = fimDir - t.r, lado = prefere || (dir >= esq ? 1 : -1), livre = lado > 0 ? dir : esq;
     if (livre > W * .24 && !movel) { var w = Math.min(larg, livre / W * .74); return { x: lado > 0 ? fx(t.r + livre / 2) : fx(livre / 2), w: w, dv: 0, lado: lado }; }
     var w2 = movel ? .4 : Math.min(larg, .2);
     return { x: lado * (movel ? .2 : .3), w: w2, dv: -(t.h / 2 + .33 * w2 * W + 16) / H, lado: lado };
@@ -259,13 +261,21 @@
     var grande = $('[data-v-logo3d]'), palco = cab && $('.v-cab__palco', cab), t = cab && rTexto($('h1', cab)), a, c = cab && r(cab);
     if (grande) { var g = r(grande); q.junta(0, { x: fx(g.cx), v: (g.cy - H / 2) / H, w: Math.min(.44, g.w * .8 / W), rx: .18, ry: -.52, rz: .04 }); }
     else if (palco) { var p = r(palco); q.junta(0, { x: fx(p.cx), v: (p.cy - H / 2) / H - (movel ? 0 : .02), w: p.w / W * 1.12, rx: .1, ry: -.35 }); }
-    else if (t) { a = aoLado(t, .34, 1); q.junta(0, { x: movel ? .3 : a.x, v: movel ? (t.t - 38 - H / 2) / H : (t.cy - H / 2) / H + .02, w: movel ? .3 : a.w, rx: .16, ry: -.5, rz: .04 }); }
+    else if (t) { a = aoLado(t, .34, 1); q.junta(0, { x: movel ? .3 : a.x, v: movel ? (t.t - 38 - H / 2) / H : (t.cy - H / 2) / H + .07, w: movel ? .3 : a.w * .94, rx: .16, ry: -.5, rz: .04 }); }
     if (c) q.junta(c.b - .45 * H, { x: .1, v: -.05, w: movel ? .7 : .3, ry: TAU * .5, leque: .6 });
     $$('main > .v-sec, main > nav.v-sec, main > .v-numeros').forEach(function (s) {
       var h2 = $('h2:not(.v-vh), h1', s), S = r(s); if (!S.h) return;
       volta += 1; var base = volta * TAU;
+      var coluna = W > 1080 && ($('.v-passos__cabeca, .v-faq__cabeca', s) || (s.classList.contains('v-intro') && h2));
+      if (coluna) { /* título à esquerda e conteúdo à direita: fica por baixo do título, a dar uma volta enquanto se lê */
+        var K = r(coluna), cw = Math.min(.21, K.w * .66 / W), preso = coluna !== h2, y0 = preso ? S.t + parseFloat(getComputedStyle(s).paddingTop) - 120 : K.cy - .45 * H;
+        var vc = ((preso ? 120 + K.h : .45 * H + K.h / 2) + 44 + cw * W * .33 - H / 2) / H, y9 = Math.max(y0 + 60, preso ? S.b - 1.02 * H : y0 + .35 * H), xc = fx(K.l + cw * W * .52);
+        q.junta(y0, { x: xc, v: vc, w: cw, ry: base - .4, rx: .14 });
+        q.junta(y9, { x: xc, v: preso ? vc : vc - .3, w: cw, ry: preso ? base + TAU - .4 : base + .2, rx: .14, lin: false });
+        if (preso) volta += 1; lado = 1; return;
+      }
       if (h2 && !s.classList.contains('v-numeros')) {
-        var T = rTexto(h2), centro = Math.abs(T.cx - W / 2) < W * .06; a = aoLado(T, .24, centro ? lado : 0); lado = -a.lado;
+        var T = rTexto(h2), centro = Math.abs(T.cx - W / 2) < W * .06; a = aoLado(T, .24, centro ? lado : 0, s); lado = -a.lado;
         q.junta(T.cy - .52 * H, { x: a.x, v: a.dv, w: a.w, ry: base - .45 * a.lado, rx: .14 });
         q.junta(T.cy - .3 * H, { x: a.x, v: a.dv + .02, w: a.w, ry: base - .15 * a.lado, rx: .1 });
       } else { q.junta(S.t - .3 * H, { x: .3 * lado, v: .1, w: movel ? .5 : .18, ry: base }); }
