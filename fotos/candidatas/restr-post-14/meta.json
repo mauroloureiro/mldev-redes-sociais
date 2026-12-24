@@ -1,0 +1,59 @@
+{
+  "query": "smartphone hand cafe table",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/hands-holding-smartphone-chatting-1853302/",
+      "licenca": "Pixabay Content License",
+      "desc": "smartphone, mobile-phone, hand, texting, messaging, touchscreen, manicure, nail-polish, red, female, communication, technology, close-up, cafe, coffee-cup, table, bracelet, ring, outdoor, lifestyle",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g530d5e57b39149721f3146a3bf25cc02c8ef2173ae047ee1491382f3105a36c8a1c7e41cf0a31d91e4b969f1683a3aff28ce2751bb807d168f7e8d79b6468a79_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/camera-phone-girl-hands-1869430/",
+      "licenca": "Pixabay Content License",
+      "desc": "smartphone, phone, screen, photography, portrait, woman, hand, cafe, restaurant, outdoor, table, drink, focus, blur, bokeh, lifestyle, social, friend, snapshot, mobile",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g8e28a7cc0dffa645f47e3645c83bf47b7dd6c69390875910154a6f645c2fae9044f40586a69b0750c70b6b4ae0588702f8ce9c6f88a80da93fbb826edfd814cd_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "minhthai0105",
+      "link": "https://pixabay.com/photos/coffee-cafe-to-drink-brown-hot-5082544/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, cafe, to drink, brown, hot, aroma, caffeine, coffee cup, cup, table, mocha, roasted, dark",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g14fc94bdd47813420435081709263567d1aec4af10ea4af9f5b3a9390985b73c02e628ee9dadd653f89ba1f779adc950f8e920c146acf00da46c0b7b546c1c06_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "IqbalStock",
+      "link": "https://pixabay.com/photos/woman-writing-table-coffee-meeting-7520626/",
+      "licenca": "Pixabay Content License",
+      "desc": "woman, writing, table, coffee, meeting, business, working, desk, notebook, meeting, meeting, meeting, meeting, meeting, business",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/ga466ea010ee799ebf29c36ff9423dcfb4f49e6f6d2b8a6660a98cf592d9fe3cd238cd88747d4ea736ee1aa4a4a789c1cb7c82453e265c9844a7e7d6fb29e7ea0_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/people-girl-woman-blonde-hair-2572792/",
+      "licenca": "Pixabay Content License",
+      "desc": "woman, female, smartphone, mobile, texting, messaging, communication, cafe, coffee, iced-coffee, drink, beverage, straw, table, hand, blonde, casual, lifestyle, indoors, closeup",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g153613ca18f87eb9d0c501919dedf014063836aca8a5ebdd18031369c874360a26a7694caa21b3c713b6b05a6e552feced20d5a2e83564bedc09e5bb33e43530_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "tranmautritam",
+      "link": "https://pixabay.com/photos/smart-phone-iphone-phone-mobile-655107/",
+      "licenca": "Pixabay Content License",
+      "desc": "smartphone, mobile, phone, hand, screen, touchscreen, device, technology, holding, app, coffee, cup, table, cafe, mockup, closeup, communication, digital, portable, lifestyle",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g2190499662dbaf3afb9c569fe5278ba5d1d1386731ba2a7240989c0b40baf2c712f5e02bb1ca3c34543503b686d9be289ed3c1f9145b0df5ba45275ad4fd52a6_1280.jpg"
+    }
+  ]
+}

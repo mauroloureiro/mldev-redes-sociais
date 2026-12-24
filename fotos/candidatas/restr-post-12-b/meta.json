@@ -1,0 +1,59 @@
+{
+  "query": "chef hands plating dish",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/chef-cook-plate-dish-meat-2585791/",
+      "licenca": "Pixabay Content License",
+      "desc": "chef, cook, plating, gourmet, fine-dining, restaurant, kitchen, cuisine, dish, plate, meat, beef, hand, uniform, preparation, service, culinary, professional, dinner, food",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g450c4c3899d2207db02ec1d1590d215c51518719e7359229c1264b682b5c82f090198484c8ca78ef239fc5310e18ecf209d9239ab76881dbb5360cda05e26e85_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "drawsandcooks",
+      "link": "https://pixabay.com/photos/gastronomy-food-entry-2853387/",
+      "licenca": "Pixabay Content License",
+      "desc": "gourmet, cuisine, dish, plating, chef, hand, tweezer, radish, puree, foam, fine-dining, restaurant, appetizer, culinary, elegant, white, minimal, food, preparation, closeup",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g87a2b031d64900b2129dcb722caefcc2b129a0cda73bdd593e421d9fc425702139025088b10716010f7c05147f4f0e3311304a48e168cee8d7463aa946a38191_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "guillermomuro00",
+      "link": "https://pixabay.com/photos/platting-chef-food-fine-dining-4282016/",
+      "licenca": "Pixabay Content License",
+      "desc": "chef, cooking, plating, gourmet, fine-dining, restaurant, kitchen, apron, glasses, dish, plate, eggplant, vegetable, herb, garnish, culinary, professional, food, preparation, closeup",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g328f4aa9ad5a1d0a37cafb0b362d2957e2a65a5238957c36fa2aa45bc08558a60b2f903eb9ca6a7049856a49221c5b9cca4b2b66600c00a4ebbf9920c5ebda27_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "RestaurantAnticaRoma",
+      "link": "https://pixabay.com/photos/chef-odor-cook-seasoning-meal-939437/",
+      "licenca": "Pixabay Content License",
+      "desc": "chef, cook, kitchen, restaurant, dish, gourmet, plating, presentation, salmon, shrimp, seafood, sauce, seasoning, food, gastronomy, culinary, foodie, plate, closeup, uniform",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g56b8b7222396bc5b66f1d0ef330df7d3abcc5f131ed4d0d83506f26241162ba4a46bd27539ebd3638710ae8e45486d2d8e15fe24798ad718770b70c3360ef836_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "salahgraphic",
+      "link": "https://pixabay.com/photos/chef-catering-food-4625935/",
+      "licenca": "Pixabay Content License",
+      "desc": "chef, catering, food, chef, chef, chef, chef, chef, catering",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g3e66fdc71005391622badc354362c6b4f328ed59da10d4d398d2e6cfab3e7bafce2a66187ae328bdf9676c6020d894b79b9c4b3204a3c9804aa55381fcc8ab39_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "guillermomuro00",
+      "link": "https://pixabay.com/photos/platting-fine-dining-vegan-4282018/",
+      "licenca": "Pixabay Content License",
+      "desc": "platting, fine dining, vegan, michelin star, brown stars, fine dining, fine dining, fine dining, fine dining, fine dining",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/gc53d6a71413822fb56e168ea05ca38c295f29108c0a5eae3855104ee1983901da6fc1b8d82570c260a0383187727ba85ad9ec196ac391ab94362ddaf2c597a80_1280.jpg"
+    }
+  ]
+}

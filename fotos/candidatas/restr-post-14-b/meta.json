@@ -1,0 +1,59 @@
+{
+  "query": "holding phone coffee top view",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "MarieXMartin",
+      "link": "https://pixabay.com/photos/girl-smartphone-social-media-5717067/",
+      "licenca": "Pixabay Content License",
+      "desc": "girl, smartphone, social media, communication, cellphone, coffee, coffee cup, mobile phone, internet, digital, online, technology, social media, social media, social media, social media, social media, online",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/ge2e080e4bc6ab2852db476a172359707994d1bb06c92edfc2d21b84a61a0711d14cdfa690f6a2ad3cb9480adb58082e61e3835410cbdc4166034aa3f4bb59d04_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "ClickerHappy",
+      "link": "https://pixabay.com/photos/computer-laptop-work-place-mouse-2982270/",
+      "licenca": "Pixabay Content License",
+      "desc": "laptop, workspace, desk, computer, mouse, keyboard, smartphone, headphone, camera, lens, coffee, plant, top-view, flat-lay, home-office, technology, minimal, white, mockup, freelance",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g2aa59dbfd07d8dddcc58687e2abe550939ae924c4853848034b198ff5c11d7ae6d4465d4b19e89ba77e9fb459db9a3dfde92c564b28689c301048425c9549d44_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Christoph",
+      "link": "https://pixabay.com/photos/coffee-coffee-beans-cup-coffee-cup-171653/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, coffee-bean, coffee-cup, mug, ceramic, espresso, caffeine, beverage, roasted, brown, orange, spill, scattered, aroma, breakfast, cafe, still-life, top-view, copy-space, dark",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g2febe47bdd8d08b0e66d998c3bd9c27b9a0366a969ef70b7fa04eb82d29d71bd613f4661c341909e66b37872ac30aedabb932506d745383210279b815ed51d1b_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "olkbp",
+      "link": "https://pixabay.com/photos/coffee-phone-paper-business-792113/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, smartphone, paper, business-card, mockup, template, branding, stationery, pen, desk, wooden, workspace, flat-lay, copy-space, blank, screen, cup, office, top-view, presentation",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g58de485cf4fed8a3d3578901507c6513db1b7f8fe13ef91f97cf743720edca6dcb7857ef765dd2cd26746b8d74c4b1e36b7d6ba50b099427206aeb49314419fd_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Negative-Space",
+      "link": "https://pixabay.com/photos/coffee-coffee-beans-cup-mug-beans-1324126/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, coffee-bean, roasted-coffee, caffeine, cup, mug, brown, aroma, beverage, espresso, background, texture, top-view, closeup, food, cafe, full-frame, seed, freshness, ingredient",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g8badd6fbcadeab04ac48f7075697766a5f339a0384a12ded4923a59c65fe846d9fa600c9872c2cc1e8c9a230b423badc6b918d04697ca581724107b51af5be70_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "freephotocc",
+      "link": "https://pixabay.com/photos/workspace-coffee-laptop-macbook-1280538/",
+      "licenca": "Pixabay Content License",
+      "desc": "workspace, coffee, laptop, eyeglasses, flat-lay, desk, wooden-table, computer, technology, office, coffee-cup, notebook, screen, plant, minimal, mockup, top-view, dark, brown, copy-space",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g8490c1882a30025bb5723cdfebd9e94bf11e94c0d1c90117e5271955b816fcb42a7bb15c384e1089ca6836bd771824a2726703fd63e270dd8f43d315a2e60495_1280.jpg"
+    }
+  ]
+}

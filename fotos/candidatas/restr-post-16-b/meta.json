@@ -1,0 +1,59 @@
+{
+  "query": "barista apron hands",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/people-woman-girl-bar-coffee-2594770/",
+      "licenca": "Pixabay Content License",
+      "desc": "barista, coffee, pour-over, drip-coffee, kettle, brewing, cafe, coffee-shop, counter, bean, filter, cup, hand, apron, beverage, specialty-coffee, manual-brew, hospitality, indoors, workspace",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/gad607041eb8b0959a3f93c006c9f0a4fe3ce7d364d286ba8b8a80617fa25b3c536724cf50a107d67f85b366a2d17022900325dd85c0ccec0423739c15c1a6c36_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/coffee-cafe-latte-art-steamed-2563838/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, latte, latte-art, barista, milk, milk-foam, froth, pouring, cup, pitcher, cafe, espresso, beverage, hot-drink, counter, apron, hand, tattoo, indoors, coffeehouse",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/gd0a95783ec39af3421e495a03f6b43faab30425789e6d8351044d99b24e0ffd59d2d9a7ff4b4c94a71ff6e693a1510ecafe699d156ea00fdc2c19610ac33f4af_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "thestreetbarista",
+      "link": "https://pixabay.com/photos/coffee-cappuccino-cafe-latte-art-2127088/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, latte, cappuccino, espresso, barista, latte-art, milk, froth, cup, ceramic, pouring, pitcher, cafe, beverage, hot-drink, foam, closeup, hand, apron, hospitality",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g65f984a8d63e7e1b479fbf782848999fde3b2dd859f1f9d3650b414b6b3b360545f67092ecb9b66ec671d738ef9055e9620a6891c55a005e9bead4f422408d2a_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "danymena88",
+      "link": "https://pixabay.com/photos/coffee-men-chemex-young-restaurant-5171497/",
+      "licenca": "Pixabay Content License",
+      "desc": "barista, man, coffee, filter coffee, preparation, coffee maker, filter, kettle, hot water, specialty coffee, café, beverage, hand pour, pour-over method, apron, service, interior, craft, extraction, barista craft",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g6f65e0066e80e8762df03aaf4e0f2baa04b4f9e96aad74f8b2978ba804c3541ceddf96839a9b2da89d66398100e39bad80f3e8eebcbef213b59c8e50a12ea929_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/coffee-caffeine-hot-mug-white-2586965/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, pour-over, carafe, cup, barista, hand, apron, beverage, cafe, brewing, black, dark, hot, serve, ceramic, closeup, specialty-coffee, refreshment, indoors, hospitality",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g5f2363212b01e31bce252f22300033f28398684958027080cd8b7a45284a4f6605ad94e615bd98b3294bfe29c0a68957ce3a266351f33f81b9b52e6ccd23765f_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "danymena88",
+      "link": "https://pixabay.com/photos/coffee-men-chemex-young-restaurant-5171494/",
+      "licenca": "Pixabay Content License",
+      "desc": "coffee, men, chemex, young, restaurant, cafe, coffee maker, caffeine, drinks, preparation, drink, tomorrow, breakfast, business, tea, hot, bar, chemex, chemex, chemex, chemex, restaurant, coffee maker, coffee maker, coffee maker, coffee maker, coffee maker, caffeine",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g80a4d43c7f3b5b04fcedd1b5c0077fff3d351ac31a583076bddd24df1573e1ccbf3e099208c7258e00ddc032b5efcb4e98f2b5396f614569e2d2c5d24c8bc776_1280.jpg"
+    }
+  ]
+}

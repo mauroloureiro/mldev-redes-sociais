@@ -1,0 +1,59 @@
+{
+  "query": "restaurant table for two",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/brick-wall-chairs-furniture-1834784/",
+      "licenca": "Pixabay Content License",
+      "desc": "brick-wall, restaurant, cafe, interior, dining, table, chair, barstool, lamp, pendant-light, wooden-table, rustic, industrial, vintage, loft, ski, apres-ski, furniture, cozy, hospitality",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g8d554ea1dc7fd693f589007e68b46d8891133cce9334088283249f64a725ae65572d15e0f0852902969c5ca63cb6ca556930b4d0190daf234f82e5bcc52032f5_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "karriezhu",
+      "link": "https://pixabay.com/photos/food-dishes-restaurant-meal-menu-1050813/",
+      "licenca": "Pixabay Content License",
+      "desc": "food, restaurant, meal, dinner, table, asian, chopstick, rice, fried-rice, stir-fry, soup, plate, bowl, flat-lay, overhead, dining, lunch, wooden-table, garnish, hand",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g3dd6da0be850c1d1992b28638c8c4ac9aa99dcde5a4ec4d7a46e7d41b3a741cb38b1a6fa2ef0b652136faa309bc4af694a23b02955b19edef9ec82315bba6566_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "felix_w",
+      "link": "https://pixabay.com/photos/cat-table-dining-table-feline-pet-4520516/",
+      "licenca": "Pixabay Content License",
+      "desc": "cat, table, dining table, feline, pet, mammal, animal, nature, domestic cat, hunger, food, kitten, cute, hungry, animal world, lick, tongue out",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g481d69657790c174d8ca6f75c70f5861bc2b038e89d93d76e04053079acce6fc7fdcbb69c48d31bdf33a8d7d215de53278258f6c229d3a51337421743a5a3cd3_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "JoelFazhari",
+      "link": "https://pixabay.com/photos/table-glassware-cutlery-silverware-5356682/",
+      "licenca": "Pixabay Content License",
+      "desc": "table, glassware, cutlery, silverware, stemware, dining table, dinner table, table setting, table set-up, dinner, nature, luxury, restaurant, sunset",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g829e89b7da568037c0c58e6324e5540a2f740615f311351d5cd13568ff8d7231990f85c4a99cbd1f11f5299deaf0ae993e9bb54b64731801789f6ff51e56a5e8_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "congerdesign",
+      "link": "https://pixabay.com/photos/apples-red-ripe-fresh-red-apples-661670/",
+      "licenca": "Pixabay Content License",
+      "desc": "apple, red, ripe, fresh, fruit, harvest, produce, organic, healthy, food, pair, two, still-life, rustic, wooden, table, closeup, juicy, natural, vegetarian",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/gaa0c98f0a0c94f7ad084643310da64c9bbd9fb9cf37cb6b6f9b8d716064b1a9af9ce6dce17671039625cb72049a1b3605da3ee53fd2f95866e0a2533a062bcb3_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "congerdesign",
+      "link": "https://pixabay.com/photos/apples-red-pair-red-apples-fruits-661694/",
+      "licenca": "Pixabay Content License",
+      "desc": "apple, red, fruit, fresh, ripe, organic, healthy, food, produce, harvest, natural, juicy, sweet, rustic, wooden, table, still-life, closeup, two, nutrition",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g7b00f039d5675d6aa03cf0bd091ef1c8826ea0578e691ac9bc9a2ebf0ebfd52d0484503c8173b27b50fa78804683d375b3c4187fb826922f6873d518c1486deb_1280.jpg"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "query": "champagne glasses dark party",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "Myriams-Fotos",
+      "link": "https://pixabay.com/photos/champagne-glasses-sparkling-wine-1940262/",
+      "licenca": "Pixabay Content License",
+      "desc": "champagne, sparkling-wine, coupe, glass, drink, alcohol, celebration, toast, party, festive, luxury, elegant, bubble, golden, new-year, wedding, anniversary, birthday, dark-background, closeup",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g54b43e9659c6853ee59c97a2078d3987a44f8c7ea200751d99eab449ad0279eca77082e4f92713a657eeda796f064c8582f664ceb5872a8851b4d151e062666e_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Bru-nO",
+      "link": "https://pixabay.com/photos/sparkling-wine-spirits-bottle-7679665/",
+      "licenca": "Pixabay Content License",
+      "desc": "sparkling wine, spirits, bottle, glasses, clock, sylvester, new year's day, time, alcohol, champagne glasses, sparkling wine, sparkling wine, sparkling wine, spirits, clock, clock, clock, clock, time, time, time, time, time, alcohol",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g9a3989d40e7f98e766f83686be464b5f108d6811b6b00e035f69e39222ae8798ec0f8c03510c751e6e90d11a7803f4ee9a51d60b92dd86e472f2ca45600d74b7_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Myriams-Fotos",
+      "link": "https://pixabay.com/photos/champagne-glasses-a-full-glass-1940275/",
+      "licenca": "Pixabay Content License",
+      "desc": "champagne, sparkling-wine, coupe, glass, drink, alcohol, celebration, toast, party, festive, golden, elegant, luxury, wedding, new-year, anniversary, filled, empty, reflection, dark",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/gb0976a329af63dfb8d766021f338b96fa8c0b2fbf893ad25cc6d46c7368620d790e4164ef58ad6d1358cd89c15450cb22b53a1301a9bc876eb26d35cadc5245d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Shutter_Speed",
+      "link": "https://pixabay.com/photos/drinks-toast-celebration-festive-5943927/",
+      "licenca": "Pixabay Content License",
+      "desc": "champagne, sparkling wine, champagne glass, toast, celebration, cheers, party, festive, clinking glass, drink, beverage, golden, bubble, hand, close-up, dark background, anniversary, wedding, new year, birthday",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/gd778ca5abdaea36a70b2b8ad36a50d9719c2a04071f8bffed74f36bcc5ccffa00861bab8131e88ee2d653a7850ae6a74370ec643d6c1f68ece47737235737595_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "pentrenz",
+      "link": "https://pixabay.com/photos/glasses-wine-party-champagne-6369464/",
+      "licenca": "Pixabay Content License",
+      "desc": "glasses, wine, party, champagne, celebration, alcohol, cheers, drink, glass, anniversary, celebrate, event, toast, happy birthday, beverage, bar, crystal",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g655166bc8b2db9bcadd64888bfc6f3d8b5cebdbea83240baefc9cd022f41643826d3c89492a04c4231522ac845176076a20fdfb336a509053e81948db45d236d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "StockSnap",
+      "link": "https://pixabay.com/photos/champagne-party-new-years-eve-2617650/",
+      "licenca": "Pixabay Content License",
+      "desc": "champagne, toast, cheers, celebration, party, sparkling-wine, glass, flute, hand, drink, alcohol, festive, new-year, anniversary, event, bubbly, elegant, blue, dark-background, closeup",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g609ed04494ac7e3764b7e826ec7bb8374b768d9802707c1459a76a47192707efd81422138879df354e477041e9dfbe42138a57bcb96408ae98dc837c0ac05315_1280.jpg"
+    }
+  ]
+}

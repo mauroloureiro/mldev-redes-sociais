@@ -1,0 +1,59 @@
+{
+  "query": "waiter apron hands plate",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "Life-Of-Pix",
+      "link": "https://pixabay.com/photos/bar-lounge-cocktail-alcohol-glass-498420/",
+      "licenca": "Pixabay Content License",
+      "desc": "bar, bartender, mixologist, cocktail, alcohol, liquor, bottle, shelf, interior, restaurant, lounge, nightlife, hospitality, service, waiter, apron, bowtie, black-and-white, vintage, retro",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/gb93b56769933b119377894d8cfe72b3aa44c695a5c31cfbe8e6eb5a01e9f9a5275043f2b6d5ba4b092ff03cb0898cb49a6492c863d5facfeb71ddbc3c71e4fb9_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "guillermomuro00",
+      "link": "https://pixabay.com/photos/platting-chef-food-fine-dining-4282016/",
+      "licenca": "Pixabay Content License",
+      "desc": "chef, cooking, plating, gourmet, fine-dining, restaurant, kitchen, apron, glasses, dish, plate, eggplant, vegetable, herb, garnish, culinary, professional, food, preparation, closeup",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g1cde45f9a5c01643cfee325357f6c1584a4f63811af0cb4fd286047e374b1ae399941e8e9dffbbe27d99de4685ec9252a1c914e4c8e442c53f23384ff2213146_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "marcelkessler",
+      "link": "https://pixabay.com/photos/potter-pottery-vase-pot-art-craft-4682257/",
+      "licenca": "Pixabay Content License",
+      "desc": "potter, pottery, vase, pot, art, craft, ceramic, hub, rotate, design, potters, to form, volume, potter, potter, pottery, pottery, pottery, pottery, pottery, pot",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g78e5b9899a61eae0abf6a258356b3ce39169b4c24ad10e01a559f84e6aa8d9c43cb37258bdced26d4b21e5e69b3dcb9a2c74b2fdf4b2e635652956b38c8a0068_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Wounds_and_Cracks",
+      "link": "https://pixabay.com/photos/bread-loaf-bakery-baked-flour-8364737/",
+      "licenca": "Pixabay Content License",
+      "desc": "bread, loaf, bakery, baked, flour, wheat, dough, nutrition, carbohydrates, fresh, crust, food, bread, bread, bread, bread, bread",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/ge93c34020716f3af029dc446ca01a1f5a3334c6df892286d96b1d31e3c101b0d433dcff7c66767a762da348194a14c0d47fd226ebde6e4a4784ba9f0e6638c7e_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Pexels",
+      "link": "https://pixabay.com/photos/outdoor-dining-restaurant-bar-1846137/",
+      "licenca": "Pixabay Content License",
+      "desc": "outdoor-dining, restaurant, cafe9, waiter, alfresco, sidewalk, patio, table, chair, customer, street, urban, dining, hospitality, meal, conversation, couple, cityscape, storefront, mishiguene",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g84ff35409e93c4a1cd73faa05ed5e2e7a3086274c025a43e192a50aeea7e67f2364ce74e3985c0d67598c9fa4fea2345f5c3757304e7598fa7cb48ab52cfd7f5_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Van3ssa_",
+      "link": "https://pixabay.com/photos/fine-dining-table-service-6912548/",
+      "licenca": "Pixabay Content License",
+      "desc": "fine dining, table service, fish fillet, restaurant scene, gourmet meal, tableside service, seafood dish, elegant dining, culinary art, food plating, professional service, gourmet cuisine, restaurant interior, chef at work, plated fish, dining cart, fresh seafood, upscale restaurant, fine cuisine, cooking demonstration, serving fish, restaurant atmosphere, luxury dining, waiter service, food preparation",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g02280e5ba531c9dedee2f590b306e67fe71b786c541851fca5a575e0e0b06dddf6aa39db602359b8c5bbaf89424f5475a90efc81c19fb91ffaee19f5535a333b_1280.jpg"
+    }
+  ]
+}

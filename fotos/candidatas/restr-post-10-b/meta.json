@@ -1,0 +1,59 @@
+{
+  "query": "outdoor restaurant chairs sunlight",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "mariya_m",
+      "link": "https://pixabay.com/photos/coffee-shop-cafe-restaurant-dining-7369404/",
+      "licenca": "Pixabay Content License",
+      "desc": "cafe, coffee-shop, restaurant, patio, outdoor, chair, table, red, plastic, furniture, seating, terrace, sunlight, shadow, urban, modern, empty, design, hospitality, dining",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g2a943303b9fc7214e225482f203297d6023f04768d9d6ede2fb0c108c359277b9dfefcd0b1e6c7bf09463bac57922efc89de140493bf294d0785c372ed469bb8_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "distelAPPArath",
+      "link": "https://pixabay.com/photos/beer-garden-chair-bistro-summer-4465320/",
+      "licenca": "Pixabay Content License",
+      "desc": "chair, wooden chair, garden chair, bistro, café, restaurant, outdoor dining, terrace, beer garden, summer, sunlight, garden, seating, wood, outdoor setting, shade, bokeh, close-up, relaxation, alfresco",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/ga2c96696b11544d9d35680d3a1e0cd68330b8ca3e00f1fd4f18a009db2b1c27f2ab66c3cbffc6217b787287470b73762fc383ab04f7c912b3d30eccdb18bda90_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "distelAPPArath",
+      "link": "https://pixabay.com/photos/beer-garden-chair-bistro-summer-4465321/",
+      "licenca": "Pixabay Content License",
+      "desc": "outdoor cafe, bistro, cafe terrace, chair, folding chair, wooden chair, table, seat cushion, cushion, patio, terrace, garden, restaurant, outdoor dining, hospitality, summer, sunlight, gravel, umbrella, empty",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g1de476b7da72951f05dfe3d558b0412a11ae655bc2d39116e5de16b056de4c6ce5db53a5a0923b5238c81b48b7f76fbf08bcddbb0df215de5fa0d8132cfa375a_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "uroburos",
+      "link": "https://pixabay.com/photos/view-city-view-terrace-734809/",
+      "licenca": "Pixabay Content License",
+      "desc": "rooftop, terrace, cityscape, panorama, cafe, table, chair, coffee, cup, saucer, outdoor, urban, skyline, architecture, glass, sunlight, viewpoint, restaurant, leisure, mountain",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g9a089b3276106f0be8d23e4635322631c31cb60f096e4081eb670f2dba65bc85d3dd155548d07b2d56641c3401c916c4664a0b6e2690878b02a904045d028e20_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Alexas_Fotos",
+      "link": "https://pixabay.com/photos/beer-garden-chairs-tables-summer-3595747/",
+      "licenca": "Pixabay Content License",
+      "desc": "beer garden, chairs, nature, tables, summer, comfortable, comfort, restaurant, gastronomy, beer, drink, outdoors, seating, outdoor catering, to sit, spring, garden",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g7ab5acca3794fd49b9628a421699444a5cf6757b28e244a85e7a31047819aaf542a7034b17b61dd6d284066101336284d36567ec4aa0bbd6deb4ec343e21274e_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "ClickerHappy",
+      "link": "https://pixabay.com/photos/set-table-dining-restaurant-table-2609201/",
+      "licenca": "Pixabay Content License",
+      "desc": "restaurant, terrace, patio, outdoor, table, tablesetting, glass, wineglass, cutlery, chair, sunlight, sunset, backlit, bokeh, flower, planter, hospitality, dining, elegance, empty",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g01e6fed7e7a647a7dc3105d16c487026fa5496e2e0eb13793b8364fc65b6ad61b1b221663ce450e0791d1def59c62df54b2ab73b51b2b13b30a50c03ebed16e2_1280.jpg"
+    }
+  ]
+}

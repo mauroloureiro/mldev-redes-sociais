@@ -1,0 +1,59 @@
+{
+  "query": "burger dark background",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "TheoCrazzolara",
+      "link": "https://pixabay.com/photos/burger-patty-food-snack-party-4614022/",
+      "licenca": "Pixabay Content License",
+      "desc": "burger, patty, food, snack, party, vegetarian, meal, cheese burger, veggie burger, nourishment, healthy, restaurant, fresh, fast food",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g846a4686c14cd8713e67c978ba1dcfbce0db2fe084f904ea65c240f084af21ad3a9bbca94f013c8de4558e933737220ddf05580a9b6f7be33eda96b5f2607c7d_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "TheoCrazzolara",
+      "link": "https://pixabay.com/photos/burger-meal-hamburger-food-4641173/",
+      "licenca": "Pixabay Content License",
+      "desc": "burger, veggie-burger, vegetarian, patty, sesame-bun, tomato, cucumber, lettuce, sauce, potato-wedge, side-dish, fastfood, lunch, meal, snack, restaurant, plate, dark-background, closeup, appetizing",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g5ef1df64181a88650881892e7e73bd48ac407109f233443cc3963a7e87a1e2e6e70231b967218da25e01b5a1430ab5eb0ad67264c8cf4d593e358d239c97cee1_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "museora",
+      "link": "https://pixabay.com/photos/burgers-black-sesame-buns-10571877/",
+      "licenca": "Pixabay Content License",
+      "desc": "hamburger, burger, black-bun, sesame-seed, beef-patty, cheddar-cheese, lettuce, tomato, red-onion, sauce, burger-stack, fast-food, sandwich, gourmet, grilled, meal, close-up, dark-background, food-photography, appetizing",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g484c8b6e3e761a97a0fb439f6ec43e486c74881ae8fa846cf3de5be55b65856305f873bbba5655f1c53d32fe96aa7d96e94dd8646ed90da1099d496eeafc5f3a_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Fotorech",
+      "link": "https://pixabay.com/photos/snack-hamburger-b-sandwich-2635035/",
+      "licenca": "Pixabay Content License",
+      "desc": "hamburger, burger, cheeseburger, sandwich, fast-food, french-fries, fries, beef, cheddar, bun, bacon, tomato, meal, snack, restaurant, wooden-board, dark-background, closeup, savory, junk-food",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/gf9738f748c8cfaf2ea5c367e27043bc6f64168daaed9b27d37a92f37c5d66bc90f6e04119032f4391e90aa27a3c847447e97e277d616bd0b1a4c07a88ce2f11b_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "museora",
+      "link": "https://pixabay.com/photos/burgers-cheeseburger-beef-burger-10571875/",
+      "licenca": "Pixabay Content License",
+      "desc": "burger, cheeseburger, hamburger, beef, patty, bun, sesame, cheese, lettuce, tomato, onion, mushroom, grilled, wooden-board, rustic, food, meal, close-up, dark-background, sauce",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g4ed33bb0776d78ec7328ce08b1381713fa0647ca3edb6e9833c56f671d96da53567189289fa17dc05bd2992d7d19d8d710ded71ffd59feca0d19cd0ef4515b3b_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Dantegráfico",
+      "link": "https://pixabay.com/photos/burger-patties-vegetables-buns-5712704/",
+      "licenca": "Pixabay Content License",
+      "desc": "burger, patties, vegetables, buns, fast food, floating, hands, food, poster, advertising, neon, entrepreneurship, burger, burger, burger, burger, burger, fast food",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/gf43296205b0d8ad53b00658e1b174fe304c84a00c3ef0431cacac95afecca08b66901d8862a7570a554cdee74c89c004e40e497f2650ee8fc4834d84f18b1321_1280.jpg"
+    }
+  ]
+}
