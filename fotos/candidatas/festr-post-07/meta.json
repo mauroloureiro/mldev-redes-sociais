@@ -1,0 +1,77 @@
+{
+  "query": "stacked chairs outdoor",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "jplenio",
+      "link": "https://pixabay.com/photos/fall-leaves-lights-garden-3157302/",
+      "licenca": "Pixabay Content License",
+      "desc": "autumn, foliage, leaf, park, tree, folding-chair, stacked-chair, outdoor, night, evening, light, string-light, bokeh, festival, beer-garden, orange, moody, cozy, fallen-leaf, seasonal",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/gaa8d99c441d90466832186dccfd3705e39fa429d79cfd374daedca100a374a5fb5a6dbbe5dea5bedfefc7dd131204b84b030474b11e591d0e4a1b14cd9c4c6fa_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "652234",
+      "link": "https://pixabay.com/photos/chairs-folding-chairs-seating-3592534/",
+      "licenca": "Pixabay Content License",
+      "desc": "chair, folding-chair, wooden-chair, stacked, empty, seat, outdoor, terrace, cafe, restaurant, furniture, wood, metal, row, arrangement, seating, sunlight, closeup, patio, beergarden",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/gab89f24f125bacbdd20bedb2190b30b4d76ccfd99d855e572b6c7f021740722b967b411a91eadd0eb5c67fbd446dc4d892dcac38a077201c62f4a015e07ac969_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "WOKANDAPIX",
+      "link": "https://pixabay.com/photos/chairs-cottage-beach-cabin-old-4060207/",
+      "licenca": "Pixabay Content License",
+      "desc": "chairs, cottage, nature, beach, cabin, old, vintage",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/gef4f735aae3b436061776ec7b7f01962c62880940e8d4447f3a8a759420eed8c18f1e87fde0c6c7f0325364eb740c847719a9c36d62a84aac533848d6b1c8ffe_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "Momentmal",
+      "link": "https://pixabay.com/photos/beer-garden-folding-chairs-2520113/",
+      "licenca": "Pixabay Content License",
+      "desc": "beer-garden, folding-chair, folding-table, outdoor-furniture, patio-furniture, wooden-chair, wooden-table, metal-frame, stacked, folded, wet, rain, raindrop, seating, hospitality, cafe, restaurant, isolated, wood, green",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/ge4c151a7bd7e8ccf838bfdc50c529d95d9d6103b9487dcc7955df6be040b89c63b7ef091d499b5f6478199d00c04931b8e65bbb3adb5ef3cf58f7b4696ee6a59_1280.png"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "ulleo",
+      "link": "https://pixabay.com/photos/garden-chairs-white-metal-stacked-3276820/",
+      "licenca": "Pixabay Content License",
+      "desc": "garden-chair, chair, stacked, white, metal, outdoor, patio, furniture, seat, empty, terrace, garden, mesh, arranged, group, minimal, clean, order, backyard, white-chair",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g843363fe93c16ed5f6341111c3b51d086750855583d2b1d8ab5da1efa159809d64e43d443707cafe8f987b836d33f024db5ac19a4f17ce5f963901366b6f2247_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "webentwicklerin",
+      "link": "https://pixabay.com/photos/balcony-fall-sunset-evening-light-4643587/",
+      "licenca": "Pixabay Content License",
+      "desc": "balcony, nature, fall, sunset, evening light, chairs, stacked",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g02350145d2a0f01f4ccef2c758c859d069872017743753b53c886c88ed240512e8bec95f2268d417d1f711268251e91c472529b158686e19eb914a4b6b45fbb7_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "YvonneundMarkus",
+      "link": "https://pixabay.com/photos/quiet-chairs-furniture-gray-2971597/",
+      "licenca": "Pixabay Content License",
+      "desc": "chair, seat, empty, row, stacked, outdoor, gray, plastic, furniture, audience, event, venue, pattern, repetition, arrangement, crowd, conference, stadium, assembly, monochrome",
+      "ficheiro": "07.jpg",
+      "url_original": "https://pixabay.com/get/g00b93c1a00088dbefd7ca6012f5fee94a6da30af2b1848cdc1bcf030398723ad856a7f0c0b67495778cf0cea2a3c30f00e81334c86e1b026510c6032e7ee3765_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "aitoff",
+      "link": "https://pixabay.com/photos/chair-stack-red-green-plastic-1951921/",
+      "licenca": "Pixabay Content License",
+      "desc": "chair, stool, stacked, plastic, furniture, seat, red, green, colorful, modern, design, closeup, pattern, texture, outdoor, abstract, minimal, contemporary, molded, detail",
+      "ficheiro": "08.jpg",
+      "url_original": "https://pixabay.com/get/g362309b6ccf9180df97c6dbb479ac39259c3f80118e25164698b2a7c5de308e09eb4f045bb30e6d4545121ccc2a10e72ac0bb089528c412c37eb42320e26ee9b_1280.jpg"
+    }
+  ]
+}

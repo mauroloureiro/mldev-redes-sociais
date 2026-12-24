@@ -1,0 +1,77 @@
+{
+  "query": "village square summer church",
+  "candidatas": [
+    {
+      "fonte": "pixabay",
+      "autor": "Hans",
+      "link": "https://pixabay.com/photos/st-gallus-church-church-ewattingen-4753878/",
+      "licenca": "Pixabay Content License",
+      "desc": "St. Gallus Church, church, Ewattingen, Wutach, Germany, village, religious building, church architecture, church tower, clock face, rectory, village square, historic architecture, building, tree, foliage, lawn, blue sky, sunshine, summer",
+      "ficheiro": "01.jpg",
+      "url_original": "https://pixabay.com/get/g7ade00cfe458a26813441ac93ec793dedeaf634ab339186affdb8fee72aca3da32e372fc4b004c5fa01b93b33bd7382998c0b6fa351656ecb8fc19daa04f65e3_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "user32212",
+      "link": "https://pixabay.com/photos/amalfi-coast-mountain-church-1971245/",
+      "licenca": "Pixabay Content License",
+      "desc": "amalfi, italy, campania, coast, town, piazza, square, cathedral, church, architecture, historic, mediterranean, village, mountain, hillside, landmark, travel, tourism, summer, cityscape",
+      "ficheiro": "02.jpg",
+      "url_original": "https://pixabay.com/get/g574e5dfae227d1c966c00afb29cbb00fda2973b583e68adf40f24304a83fded7989bf60f4b78acf6232837a0e80cbf97f380ec753bddcca23bc60b535dd995bc_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "dimitrisvetsikas1969",
+      "link": "https://pixabay.com/photos/greece-skopelos-chora-village-2792746/",
+      "licenca": "Pixabay Content License",
+      "desc": "greece, skopelos, chora, church, bell-tower, village, square, architecture, traditional, whitewashed, house, mediterranean, island, greek, stone, courtyard, historic, travel, summer, orthodox",
+      "ficheiro": "03.jpg",
+      "url_original": "https://pixabay.com/get/g43c15ef15cba4c74ce5f995ba2d10b587d387f0cd0b21395ce571850fba1ee3db8a995b9d4b4dc51b662f8f928350ae52e86c93591d5177bdb9b24dba33abda5_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "JohannBargeld",
+      "link": "https://pixabay.com/photos/fountain-city-city-square-116911/",
+      "licenca": "Pixabay Content License",
+      "desc": "fountain, town-square, church, water, spray, architecture, historic, village, square, tree, outdoor, daylight, summer, europe, building, landmark, public-space, travel, sky, peaceful",
+      "ficheiro": "04.jpg",
+      "url_original": "https://pixabay.com/get/g6f8ff95b9e68450cec35d7221d39e80f1dbaa826428797cb4063f7881f77338d4e96a6dd3a00585ab8e7128b66f666ec39f2efb43ed4ec8b027f33eddfc1c245_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "holzijue",
+      "link": "https://pixabay.com/photos/church-architecture-religion-old-3254160/",
+      "licenca": "Pixabay Content License",
+      "desc": "church, steeple, clocktower, architecture, stone, historic, religious, tower, building, village, tree, sky, outdoor, travel, tourism, landmark, cross, facade, square, summer",
+      "ficheiro": "05.jpg",
+      "url_original": "https://pixabay.com/get/g064e4b366a341810fcfe533a3e4b94ef4d1a12c4913d017a5816a566f2834e337f07482dd8270d20ed6c92958512592d114e8680a24c1706da2174b622ff5b92_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "pcdazero",
+      "link": "https://pixabay.com/photos/square-block-country-mountain-2569308/",
+      "licenca": "Pixabay Content License",
+      "desc": "selva, val-gardena, dolomite, south-tyrol, italy, square, village, mountain, hotel, inn, church, steeple, architecture, alpine, european, summer, blue-sky, tourism, landscape, center",
+      "ficheiro": "06.jpg",
+      "url_original": "https://pixabay.com/get/g89d8f51f8fd2f6f1dd6480491fdcd1dc1bfa01c67ee3308a78c2cc44a6b60bbf8489d2fe756f3f9e452722f913af453888bd3f02d7241de84ef8e957ce862331_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "websiteproud",
+      "link": "https://pixabay.com/photos/church-samoens-france-2643502/",
+      "licenca": "Pixabay Content License",
+      "desc": "church, clocktower, tower, statue, monument, flower, flowerbed, blossom, garden, tree, stone, architecture, historic, village, square, landmark, samoens, france, europe, summer",
+      "ficheiro": "07.jpg",
+      "url_original": "https://pixabay.com/get/g315f38870684d56eb02e3bd2c565342055db683a323a7e8fc7243c7a3536f1027bbcd565e38ddb47757efb8f4ea48dbddd17f4b49bbc5ed770b97e4b46b87394_1280.jpg"
+    },
+    {
+      "fonte": "pixabay",
+      "autor": "geoworld",
+      "link": "https://pixabay.com/photos/hohnstein-church-saxon-switzerland-8102040/",
+      "licenca": "Pixabay Content License",
+      "desc": "Hohnstein, Saxon Switzerland, Saxony, Germany, small town, townscape, church, church tower, half-timbered house, market square, architecture, historic, old town, hill, landscape, summer, blue sky, tourism, parking lot, village",
+      "ficheiro": "08.jpg",
+      "url_original": "https://pixabay.com/get/g540e3b55fcfa315cf66cd89395d365accd4c08f668e6030e782525069a4e7b1dd7019a9f40ec877089b87157be571f6fc2b230cb9a9a029fb42096a03aa9ba20_1280.jpg"
+    }
+  ]
+}
