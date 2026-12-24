@@ -219,11 +219,11 @@
     /* Globo: o "m" anda à volta dele, umas vezes à frente e outras por trás */
     S = r('.v-equipa');
     if (S && S.h > H * 2) {
-      var de = S.h - H, raio = movel ? .4 : Math.min(.37, .62 * H / W), n = 10, pb = movel ? .2 : .09;
+      var de = S.h - H, raio = movel ? .4 : Math.min(.37, .62 * H / W), n = 12, pb = movel ? .2 : .09;
       q.junta(S.t + de * .3, { x: -.62, v: -.06, w: pb, ry: TAU * 8 - .5, o: 0 }); /* só depois de o globo mostrar Portugal de perto */
       for (i = 0; i <= n; i++) {
         var ang = Math.PI * (1 + i * .25), perto = (1 - Math.sin(ang)) / 2; /* 1 = à frente do globo */
-        q.junta(S.t + de * (.355 + i * .021), { x: Math.cos(ang) * raio, v: (perto - .5) * .2, w: pb * (.7 + perto * .8), ry: TAU * 8 + Math.cos(ang) * .75, rx: .16, rz: -.1, frente: perto > .5 ? 1 : 0, lin: true });
+        q.junta(S.t + de * (.355 + i * .0165), { x: Math.cos(ang) * raio, v: (perto - .5) * .2, w: pb * (.7 + perto * .8), ry: TAU * 8 + Math.cos(ang) * .75, rx: .16, rz: -.1, frente: perto > .5 ? 1 : 0, lin: true });
       }
       q.junta(S.t + de * .6, { x: .64, v: -.1, w: pb, ry: TAU * 8 + .6, o: 0 });
       q.junta(S.t + de * .97, { x: -.5, v: .3, w: .2, ry: TAU * 9, o: 0 });
