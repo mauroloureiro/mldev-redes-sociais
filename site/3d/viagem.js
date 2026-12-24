@@ -201,7 +201,7 @@
         var eb = e.getBoundingClientRect(), cx = fx(eb.left + eb.width / 2), cv = (eb.top - fb.top + eb.height / 2 - H / 2) / H; if (!movel) cx += [0, .025, 0, -.02][i];
         if (i === 3 && !movel) { /* se não couber entre o texto e os prazos, fica completo por cima dos prazos */
           var tt = rTexto($('[data-v-passo="3"] .v-passo__titulo', hist)), kp = $('.v-kpis', hist), kb = kp && kp.getBoundingClientRect();
-          if (kb && kb.width && kb.left - tt.r < W * .4) { var cimo = kb.top - fb.top; larg[3] = Math.min(.22, (cimo - 70) * .86 / .66 / W); cx = fx(kb.left + larg[3] * W * .5); cv = ((70 + cimo) / 2 - H / 2) / H; }
+          if (kb && kb.width && (eb.width > W * .19 || kb.left - tt.r < W * .36)) { var cimo = kb.top - fb.top; larg[3] = Math.min(.22, (cimo - 70) * .86 / .66 / W); cx = fx(kb.left + larg[3] * W * .5); cv = ((70 + cimo) / 2 - H / 2) / H; }
         }
         if (i === 3 && movel) { /* completo, no espaço entre o texto e o ecrã */
           var tp = $('[data-v-passo="3"] > p', hist).getBoundingClientRect(), y1 = tp.bottom - fb.top, y2 = eb.top - fb.top;
