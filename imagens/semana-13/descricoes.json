@@ -1,0 +1,44 @@
+{
+ "post-34-app-52-semanas": {
+  "titulo": "“Este ano é que fazemos a app.”",
+  "tema": "Aplicações móveis: primeira versão em 6 a 8 semanas (a app que se adia todos os anos)",
+  "formato": "F11 Dados/gráfico (52 semanas de 2027), azul-claro, sem foto",
+  "date": "2026-12-28T10:00:00+00:00",
+  "images": [
+   "post-34-app-52-semanas.png"
+  ],
+  "alt": "Fundo azul-claro. Título: Este ano é que fazemos a app. Também disseste isto no ano passado? Por baixo, as 52 semanas de 2027 desenhadas em quadrados, 13 por trimestre, com as primeiras 6 cheias e as 2 seguintes às riscas. Em baixo: 6 a 8 semanas para a primeira versão da tua app. Logótipo MLDEV.",
+  "instagram": "Há ideias que passam de ano em ano sem sair do papel. A app da empresa costuma ser uma delas. 📱\n\nEntretanto, os clientes continuam a ligar para marcar, para encomendar e para saber em que ponto está o pedido. E alguém tem de parar o que está a fazer para atender.\n\nO próximo ano tem 52 semanas. A primeira versão da tua app leva 6 a 8. O painel de gestão e a publicação nas lojas estão incluídos.\n\nConta-nos o que gostavas que os teus clientes fizessem sozinhos no telemóvel. A proposta é gratuita: link na bio ou WhatsApp +351 925 940 539.\n\n#AplicaçõesMóveis #Apps #PME #Flutter #MLDEV",
+  "facebook": "Quantas chamadas por dia são só para marcar, encomendar ou perguntar \"já está pronto\"?\n\nCom uma app da tua empresa, o cliente trata disso sozinho no telemóvel e a tua equipa vê tudo num painel de gestão. A primeira versão fica pronta em 6 a 8 semanas, com a publicação nas lojas incluída.\n\nSe a ideia já vem do ano passado, começa por pedir uma proposta gratuita: https://mldev.pt/contactos\nWhatsApp +351 925 940 539\n\n#AplicaçõesMóveis #MLDEV",
+  "linkedin": "",
+  "linkedin_perfil": "Nesta altura do ano oiço muito uma frase: \"para o ano é que fazemos a app\".\n\nPercebo porque se adia. Uma app parece um projeto enorme, daqueles que precisam de um ano calmo para começar. E anos calmos, numa PME, não há.\n\nO que costumo responder é que não é preciso começar pela app completa. Basta escolher uma coisa que os clientes pedem todos os dias por telefone, seja marcar, encomendar ou saber o estado de um pedido, e fazer a primeira versão à volta disso.\n\nNa MLDEV, uma primeira versão leva 6 a 8 semanas, já com painel de gestão e publicação nas lojas. Depois cresce com o que os clientes mostram que precisam. O ano tem 52 semanas, cabe lá.\n\nSe a tua empresa só pudesse pôr uma coisa no telemóvel dos clientes, qual era?\n\nSe quiseres pensar nisso comigo: https://mldev.pt/contactos\n\n#PME #AplicacoesMoveis"
+ },
+ "post-35-dia-de-inventario": {
+  "titulo": "Dia de inventário. Quantas há, afinal?",
+  "tema": "Software de gestão, módulo de stocks: inventário de fim de ano (papel, prateleira e Excel com números diferentes)",
+  "formato": "F6 Sondagem A/B/C, foto armazém \"escuro\"",
+  "date": "2026-12-30T10:00:00+00:00",
+  "images": [
+   "post-35-dia-de-inventario.png"
+  ],
+  "alt": "Fotografia escurecida de um armazém com prateleiras altas. Título: Dia de inventário. Quantas há, afinal? Três opções com números grandes: A, 48, diz o papel. B, 41, diz a prateleira. C, 52, diz o Excel. Em baixo: Em qual confias na tua empresa? Responde A, B ou C nos comentários. Logótipo MLDEV.",
+  "instagram": "Fim de dezembro, prancheta na mão, e a contagem não bate com nada. Conheces? 📦\n\nO papel diz uma coisa, a prateleira diz outra e o Excel tem uma terceira opinião. Alguém volta a contar, alguém acerta o ficheiro e, em fevereiro, já está tudo diferente outra vez.\n\nO inventário só é um drama quando as entradas e as saídas não ficam registadas no momento. Fazemos um programa de gestão só para a tua empresa, com stocks, vendas e produção no mesmo sítio.\n\nEm qual confias aí na empresa: A, B ou C? Responde nos comentários 👇\n\nPara o próximo inventário ser mais curto: link na bio.\nWhatsApp +351 925 940 539\n\n#Inventário #Stocks #PME #SoftwareDeGestão #MLDEV",
+  "facebook": "A pergunta parece simples: quantas há em armazém? O papel, a prateleira e o Excel dão três respostas.\n\nSe esta semana andas a contar caixas, sabes do que falamos. Num programa de gestão feito de raiz para a tua empresa, cada entrada e cada saída fica registada no momento, e o stock é o mesmo para quem vende e para quem está no armazém.\n\nEm qual confias na tua empresa: A, B ou C? Diz nos comentários.\n\nProposta gratuita: https://mldev.pt/contactos\nWhatsApp +351 925 940 539\n\n#Stocks #MLDEV",
+  "linkedin": "",
+  "linkedin_perfil": "O inventário de fim de ano diz muito sobre uma empresa, e não é pelo resultado da contagem.\n\nDiz pelo que acontece quando os números não batem. Há empresas onde se descobre logo porquê. E há outras, muitas das que conheço, onde se conta outra vez, se acerta o Excel e se segue em frente até ao ano seguinte.\n\nNão é falta de cuidado. O material sai à pressa, alguém aponta num papel para passar depois, e o depois fica para outro dia. Ao fim de doze meses, a diferença já não tem explicação.\n\nPara mim, contar melhor não resolve. O que resolve é registar no momento em que acontece, no sítio onde acontece. Quando faço um programa de gestão de raiz para uma empresa com armazém, é por aí que gosto de começar.\n\nNa tua empresa, quando a contagem não bate, em que número se acredita: no do papel, no da prateleira ou no do Excel?\n\nFala comigo se este tema te diz alguma coisa: https://mldev.pt/contactos\n\n#PME #Stocks"
+ },
+ "post-36-ano-novo": {
+  "titulo": "“Sempre se fez assim.” Até ontem.",
+  "tema": "Ano novo: largar o trabalho repetido que se faz por hábito; Figueira da Foz, a trabalhar para todo o país",
+  "formato": "F3 Tipografia pura, centrada, foto do mar \"navy\"",
+  "date": "2027-01-01T10:00:00+00:00",
+  "images": [
+   "post-36-ano-novo.png"
+  ],
+  "alt": "Fotografia do mar, em tom azul-escuro. Texto centrado: Sempre se fez assim. Até ontem. Em baixo: Bom 2027. Da Figueira da Foz para as empresas de todo o país. Logótipo MLDEV.",
+  "instagram": "Há uma frase que segura muito trabalho repetido dentro das empresas: \"sempre se fez assim\".\n\nCopiar a mesma encomenda para três sítios. Imprimir para voltar a escrever. Esperar pela única pessoa que sabe mexer no ficheiro.\n\nHoje é um bom dia para escolher uma dessas coisas e deixá-la em 2026. Só uma. ✨\n\nQual vai ser a tua? Escreve nos comentários.\n\nBom ano da equipa MLDEV, na Figueira da Foz, a trabalhar com empresas de todo o país. Quando quiseres começar, o link está na bio.\n\n#BomAno #2027 #PME #FigueiraDaFoz #MLDEV",
+  "facebook": "Todas as empresas têm uma tarefa que ninguém sabe bem porque se faz daquela maneira. Faz-se, e pronto.\n\nPara 2027 deixamos-te um desafio pequeno: escolhe uma, só uma, e pergunta à equipa se ainda faz sentido. Às vezes a resposta é uma conversa de cinco minutos. Outras vezes é um programa feito para a tua empresa, e aí podemos ajudar.\n\nBom ano da equipa MLDEV. Estamos na Figueira da Foz e trabalhamos com empresas de todo o país: https://mldev.pt/contactos\n\n#BomAno #MLDEV",
+  "linkedin": "",
+  "linkedin_perfil": "As resoluções de ano novo costumam durar até meio de janeiro.\n\nPor isso, prefiro uma pergunta que serve para o ano inteiro: porque é que fazemos isto assim?\n\nQuando a faço numa empresa, a resposta mais honesta é quase sempre a mesma: \"sempre se fez assim\". E, muitas vezes, houve uma boa razão. Só que a razão desapareceu e a tarefa ficou.\n\nO exercício também serve para a MLDEV. Nenhuma empresa está livre de hábitos que já não servem.\n\nO que desejo para 2027 é simples: menos trabalho feito por hábito e mais tempo para o que faz mesmo diferença. A vocês e a mim.\n\nBom ano a todos os que me acompanham aqui. Que tarefa gostavas de deixar em 2026?\n\nEstou por aqui e em https://mldev.pt/contactos\n\n#PME #2027"
+ }
+}

@@ -79,19 +79,19 @@ def footer(fg, btn_bg, btn_fg):
     return f"""<div class="foot" style="color:{fg}">
   <div class="cta"><div class="btn" style="background:{btn_bg}">{arrow(btn_fg)}</div>
   <div><b>Pede a tua proposta gratuita</b><span>mldev.pt/contactos</span></div></div>
-  <div class="tel">+351 231 109 068<small>chamada para a rede fixa nacional</small></div></div>"""
+  <div class="tel"><small style="font-size:18px;opacity:1;margin:0 0 4px">WhatsApp</small>+351 925 940 539</div></div>"""
 
 
-def render(posts, out_dir):
-    """posts: {"nome-ficheiro": "<div class='post'>...</div>"}; grava PNG 1080x1080 em out_dir."""
+def render(posts, out_dir, h=1080):
+    """posts: {"nome-ficheiro": "<div class='post'>...</div>"}; grava PNG 1080 x h em out_dir (h=1350 para 4:5)."""
     out = pathlib.Path(out_dir); out.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
         b = p.chromium.launch()
-        pg = b.new_page(viewport={"width": 1080, "height": 1080})
+        pg = b.new_page(viewport={"width": 1080, "height": h})
         for name, body in posts.items():
-            pg.set_content(f"<html><head><style>{FONT_CSS}{BASE_CSS}</style></head><body>{body}</body></html>")
+            pg.set_content(f"<html><head><style>{FONT_CSS}{BASE_CSS}html,body,.post{{height:{h}px}}</style></head><body>{body}</body></html>")
             pg.wait_for_timeout(400)
-            pg.screenshot(path=str(out / f"{name}.png"), clip={"x": 0, "y": 0, "width": 1080, "height": 1080})
+            pg.screenshot(path=str(out / f"{name}.png"), clip={"x": 0, "y": 0, "width": 1080, "height": h})
             print("ok", name)
         b.close()
 
@@ -112,20 +112,24 @@ OVERLAYS = {
                "linear-gradient(180deg,rgba(10,10,10,.15) 0%,rgba(10,10,10,.55) 45%,rgba(10,10,10,.97) 100%)"),
 }
 
-def foto_uri(path, size=1080, quality=82):
-    """Redimensiona/corta a fotografia a quadrado e devolve data URI JPEG."""
+def foto_uri(path, size=1080, quality=82, h=None, recorte=None, centro=(.5, .5)):
+    """Redimensiona/corta a fotografia (quadrado, ou size x h) e devolve data URI JPEG.
+    recorte=(x0, y0, x1, y1) em frações da foto, para tirar caras ou marcas do enquadramento."""
     import io
     from PIL import Image, ImageOps
     im = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
-    im = ImageOps.fit(im, (size, size), Image.LANCZOS)
+    if recorte:
+        w0, h0 = im.size
+        im = im.crop((int(recorte[0]*w0), int(recorte[1]*h0), int(recorte[2]*w0), int(recorte[3]*h0)))
+    im = ImageOps.fit(im, (size, h or size), Image.LANCZOS, centering=centro)
     buf = io.BytesIO(); im.save(buf, "JPEG", quality=quality)
     return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
 
-def foto_bg(path, estilo="escuro", pos="center", blur=0):
+def foto_bg(path, estilo="escuro", pos="center", blur=0, h=None, recorte=None, centro=(.5, .5)):
     """HTML das camadas de fundo (pôr logo a seguir a <div class='post'>). Conteúdo por cima precisa de z-index:3."""
     filtro, camada = OVERLAYS[estilo]
     if blur:
         filtro += f" blur({blur}px)"
-    return (f'<div style="position:absolute;inset:-{blur*2}px;z-index:0;background:url({foto_uri(path)}) {pos}/cover;filter:{filtro}"></div>'
+    return (f'<div style="position:absolute;inset:-{blur*2}px;z-index:0;background:url({foto_uri(path, h=h, recorte=recorte, centro=centro)}) {pos}/cover;filter:{filtro}"></div>'
             f'<div style="position:absolute;inset:0;z-index:1;background:{camada}"></div>'
             f'<div class="grain" style="background-image:url(&quot;{GRAIN}&quot;);opacity:.5;z-index:2"></div>')
