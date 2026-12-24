@@ -36,6 +36,8 @@ Na app (código e capturas), todos autorizados pelo Mauro para divulgação:
 - Dashboard Ao Vivo (saldo do dia, receitas por sector, bilhetes vendidos, vendas do bar, despesas, distribuição das receitas; precisa de dia aberto).
 - Relatório do evento com saldo final e resumo por dia; relatórios da restauração (faturado, ticket médio, contas, canceladas, pedidos por estado, top produtos, vendas por zona, por mesa e por método de pagamento; filtro por evento e datas).
 - Documentos operacionais: resumo do dia, de caixa e do evento, com pré-visualização e impressão. Fecho do dia com relatório impresso. Exportação em CSV.
+- Dinheiro angariado antes da festa (ex.: Janeiras) regista-se como receita na tesouraria e aparece em "Receitas Outras" no relatório do evento (confirmado pelo Mauro em dezembro de 2026).
+- A comissão define o stock mínimo de cada produto; abaixo desse valor aparece o alerta (confirmado pelo Mauro em dezembro de 2026).
 - Impressoras térmicas Bluetooth, papel de 58 mm (portátil) e 80 mm (standard). Reimpressões e registo de impressões. Sincronização manual.
 - 8 perfis com acesso por PIN: Presidente, Staff Bar, Staff Bilheteira, Staff Tesouraria, Staff Geral, Staff Cozinha, Staff Pedidos, Staff Restaurante. Abrir o dia é permissão do Presidente.
 
