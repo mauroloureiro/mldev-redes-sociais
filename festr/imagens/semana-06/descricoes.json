@@ -1,0 +1,39 @@
+{
+ "post-11-fechar-caixa": {
+  "titulo": "02:40. A música parou. Falta a caixa.",
+  "tema": "Fecho da noite: contar a gaveta, diferença face ao esperado com PIN do Presidente, resumo de caixa, resumo do dia e relatório do evento na manhã seguinte",
+  "formato": "FS7 Carrossel uma noite de festa (6 slides)",
+  "date": "2027-01-13T10:30:00+00:00",
+  "images": [
+   "post-11-fechar-caixa-1.png",
+   "post-11-fechar-caixa-2.png",
+   "post-11-fechar-caixa-3.png",
+   "post-11-fechar-caixa-4.png",
+   "post-11-fechar-caixa-5.png",
+   "post-11-fechar-caixa-6.png"
+  ],
+  "alt": "Carrossel de 6 imagens, da noite para a manhã, sobre o fecho da caixa de uma festa com o Festr.",
+  "alts": [
+   "Fotografia de um recinto à noite, com luzes acesas ao fundo e cadeiras de madeira arrumadas. Texto: \"02:40. A música parou. Falta a caixa. Do último copo às contas feitas.\"",
+   "Céu escuro com um fio de luzes. \"02:45. Conta-se a gaveta. O valor contado compara-se com o esperado. A diferença vê-se logo, e o fecho pede o PIN do Presidente.\" Duas pilhas de moedas, Esperado e Contado, a segunda mais baixa.",
+   "\"02:50. Imprime-se o resumo de caixa. Fundo inicial, entradas, saídas e total esperado, tudo na mesma folha.\" Recorte do ecrã real com o Resumo de Caixa.",
+   "\"02:55. E fecha-se o dia. O resumo do dia junta bilheteira, bar, receitas, despesas e saldo.\" Recorte do ecrã real com o Resumo do Dia.",
+   "Céu da manhã, com as luzes já apagadas. \"Na manhã seguinte. A comissão já sabe como correu. O relatório do evento mostra o resultado de cada dia, por setor.\" Recorte do ecrã real com o resumo de dois dias.",
+   "Fundo claro com bandeirinhas coloridas. \"Fechar a festa sem somar talões. Vejam o fecho de um dia inteiro numa demonstração gratuita.\" Botão \"Peça a demonstração\"."
+  ],
+  "instagram": "02:40. A banda já arrumou, o chão está por varrer e ainda há uma gaveta cheia de moedas para contar.\n\nEsta é a parte da festa que ninguém vê. Deslizem para acompanhar o fecho, passo a passo:\n\n1. Conta-se a gaveta e compara-se com o esperado\n2. Imprime-se o resumo de caixa\n3. Fecha-se o dia, com bilheteira, bar, receitas e despesas\n4. De manhã, a comissão abre o relatório e já sabe como correu\n\nNa vossa festa, a que horas costuma ficar a caixa fechada?\n\nPeça uma demonstração gratuita e acompanhe o fecho de um dia inteiro. Link na bio.\n\n#festr #tesouraria #festaspopulares",
+  "facebook": "02:40. A banda já arrumou, o chão está por varrer e ainda há uma gaveta cheia de moedas para contar.\n\nEsta é a parte da festa que ninguém vê. Deslizem para acompanhar o fecho, passo a passo:\n\n1. Conta-se a gaveta e compara-se com o esperado\n2. Imprime-se o resumo de caixa\n3. Fecha-se o dia, com bilheteira, bar, receitas e despesas\n4. De manhã, a comissão abre o relatório e já sabe como correu\n\nNa vossa festa, a que horas costuma ficar a caixa fechada?\n\nPeça uma demonstração gratuita e acompanhe o fecho de um dia inteiro: https://festr.mldev.pt/#form-section\n\n#festr #tesouraria #festaspopulares"
+ },
+ "post-12-bolo-de-quem": {
+  "titulo": "Este bolo é de quem?",
+  "tema": "Encomendas de doces: bolos por levantar sem nome; encomenda por nome do cliente com estado pago, por pagar e por levantar",
+  "formato": "FS12 Objeto da festa",
+  "date": "2027-01-16T10:30:00+00:00",
+  "images": [
+   "post-12-bolo-de-quem.png"
+  ],
+  "alt": "Fundo claro com a fotografia recortada de um bolo polvilhado com açúcar e uma bandeirinha amarela com um ponto de interrogação espetada. Título \"Este bolo é de quem?\" e um cartão: \"Cada encomenda tem o nome do cliente e o que falta: pagar ou levantar.\"",
+  "instagram": "Domingo, fim da tarde. Sobra um bolo na mesa dos doces e três pessoas dizem que já o pagaram.\n\nA venda de doces ajuda a pagar a festa, mas vive de encomendas feitas à saída da missa, por telefone ou por recado da vizinha.\n\nNo Festr, cada encomenda fica com o nome do cliente, o tamanho e o estado: pago, por pagar ou por levantar. Quem estiver na banca responde sem ir procurar o caderno.\n\nQue doce esgota sempre primeiro na vossa terra?\n\nPeça uma demonstração gratuita e veja as encomendas a funcionar. Link na bio.\n\n#festr #comissaodefestas #festaspopulares",
+  "facebook": "Domingo, fim da tarde. Sobra um bolo na mesa dos doces e três pessoas dizem que já o pagaram.\n\nA venda de doces ajuda a pagar a festa, mas vive de encomendas feitas à saída da missa, por telefone ou por recado da vizinha.\n\nNo Festr, cada encomenda fica com o nome do cliente, o tamanho e o estado: pago, por pagar ou por levantar. Quem estiver na banca responde sem ir procurar o caderno.\n\nQue doce esgota sempre primeiro na vossa terra?\n\nPeça uma demonstração gratuita e veja as encomendas a funcionar: https://festr.mldev.pt/#form-section\n\n#festr #comissaodefestas #festaspopulares"
+ }
+}

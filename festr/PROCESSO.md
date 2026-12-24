@@ -39,7 +39,8 @@ O ERP (app.mldev.pt, página Marketing, marca Festr) lê `festr/erp/fila.json` d
 4. **Gerar imagens**
    - Cria `festr/scripts/semanaNN.py` com `from kit_festr import *` (o kit acrescenta `scripts/` ao caminho para o técnico). Desenha cada publicação de raiz segundo o formato escolhido.
    - Ecrãs da app: só `ecra('<captura>')` com as capturas de `festr/marca/app/` (lista e cuidados em `base.md`). Sem moldura de tablet e sem barras do Android. Não inventar ecrãs.
-   - Logótipo: `logo()`/`topo()`. Se `festr/marca/logos/simbolo.png` não existir, o kit mostra só a palavra "Festr": avisa o Mauro de que falta o logótipo.
+   - **Nível visual e legendas**: segue as secções "Nível visual" e "Legendas" de `formatos.md`. Antes de desenhar, abre os PNG das semanas 04 a 08 e trabalha a esse nível, com ideias novas (não copiar composições).
+   - Logótipo: `logo()`/`topo()` (símbolo em `festr/marca/logos/`).
    - `python3 festr/scripts/semanaNN.py` → `festr/imagens/semana-NN/` (PNG 1080×1080; carrosséis com um PNG por slide).
    - **Abre cada PNG e verifica**: sem sobreposições nem cortes, logótipo visível, texto legível no telemóvel e mais forte do que a foto, sem "TESTE GERAL" à vista, sem endereços Bluetooth. As publicações de cada semana claramente diferentes entre si, das da semana anterior e das últimas 6. Corrige e volta a gerar até estar limpo.
 

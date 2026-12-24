@@ -586,5 +586,68 @@
   "link": "https://pixabay.com/photos/chef-cook-plate-dish-meat-2585791/",
   "licenca": "Pixabay Content License",
   "marca": "restr"
+ },
+ {
+  "slug": "festr-post-07",
+  "semana": "festr/semana-04",
+  "fonte": "pixabay",
+  "autor": "ulleo",
+  "link": "https://pixabay.com/photos/garden-chairs-white-metal-stacked-3276820/",
+  "licenca": "Pixabay Content License",
+  "marca": "festr"
+ },
+ {
+  "slug": "festr-post-08",
+  "semana": "festr/semana-04",
+  "fonte": "pixabay",
+  "autor": "Ben_Kerckx",
+  "link": "https://pixabay.com/photos/harmonica-music-instrument-play-748191/",
+  "licenca": "Pixabay Content License",
+  "marca": "festr"
+ },
+ {
+  "slug": "festr-post-10",
+  "semana": "festr/semana-05",
+  "fonte": "pixabay",
+  "autor": "focusonpc",
+  "link": "https://pixabay.com/photos/barbecue-snack-food-3406356/",
+  "licenca": "Pixabay Content License",
+  "marca": "festr"
+ },
+ {
+  "slug": "festr-post-11",
+  "semana": "festr/semana-06",
+  "fonte": "pixabay",
+  "autor": "jplenio",
+  "link": "https://pixabay.com/photos/fall-leaves-lights-garden-3157302/",
+  "licenca": "Pixabay Content License",
+  "marca": "festr"
+ },
+ {
+  "slug": "festr-post-12",
+  "semana": "festr/semana-06",
+  "fonte": "pixabay",
+  "autor": "manfredrichter",
+  "link": "https://pixabay.com/photos/gugelhupf-cake-dessert-food-3643259/",
+  "licenca": "Pixabay Content License",
+  "marca": "festr"
+ },
+ {
+  "slug": "festr-post-14",
+  "semana": "festr/semana-07",
+  "fonte": "pixabay",
+  "autor": "SplitShire",
+  "link": "https://pixabay.com/photos/smartphone-hands-screen-407108/",
+  "licenca": "Pixabay Content License",
+  "marca": "festr"
+ },
+ {
+  "slug": "festr-post-16",
+  "semana": "festr/semana-08",
+  "fonte": "pixabay",
+  "autor": "5598375",
+  "link": "https://pixabay.com/photos/streamer-carnival-multicoloured-3088458/",
+  "licenca": "Pixabay Content License",
+  "marca": "festr"
  }
 ]

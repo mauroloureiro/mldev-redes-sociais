@@ -19,6 +19,22 @@ Kit técnico: `festr/scripts/kit_festr.py` (`C`, `TEMAS`, `fundo()`, `logo()`, `
 - Fotografias: com `foto_bg()` escurecida (o texto manda). Festas, arraiais, recintos, bancas, comida de festa. Sem caras em grande plano, marcas, texto legível, Natal ou neve.
 - Sem travessões (`—` ou `–`) e sem emojis nas imagens.
 
+## Nível visual (desde 24/12/2026, pedido do Mauro: referência = semanas 04 a 08)
+- **Uma ideia por imagem**, que se percebe em 2 segundos sem ler o subtítulo: a cadeira "Reservado para agosto", o 1 que parece 7, a cartolina com as bifanas riscadas.
+- Títulos curtos (até 8 palavras de preferência) e grandes (86 a 124 px). O subtítulo tem no máximo 2 frases.
+- **Um herói grande**: fotografia a cores, objeto recortado com `recorte_foto()` ou objeto da festa do kit. Não encher de caixas de texto nem de fragmentos pequenos de ecrã.
+- Objetos do kit: `papel()` + `fita()`, `senha()` (opções de sondagem), `cracha()`, `moedas()`, `carimbo()`, `bandeirinhas()`, `luzes()` (fio contínuo nos carrosséis). Ilustram a situação e **nunca imitam um ecrã da app**. Letra manuscrita só dentro de objetos de papel.
+- Rosa, amarelo e azul do símbolo (`FESTA`) só em objetos da festa; textos, botões e fundos continuam em roxo, azul-escuro e claro.
+- Fotografia a cores e nítida na zona do objeto; escurecer só onde há texto. Recortes: `festr/scripts/recortar.mjs`, guardados em `festr/fotos/recortes/`.
+- Capturas: recorte pequeno da imagem original mostrado grande (até cerca de 1,6 vezes) e a sair pela margem, para se ler no telemóvel. Sem linhas nem palavras cortadas a meio do lado visível.
+- Não repetir o mesmo objeto do kit em 2 semanas seguidas nem o mesmo recorte de fotografia.
+
+## Legendas (desde 24/12/2026)
+- **Primeira linha** = cena concreta ou frase ouvida na festa, com menos de 125 caracteres (é o que se vê antes de "ver mais"). Nunca começar por "Com o Festr" nem pelo nome da funcionalidade.
+- 450 a 600 caracteres: cena, porque é que acontece, o que o Festr faz (uma funcionalidade, não a lista toda), **uma pergunta fácil de responder** nos comentários, CTA ligado ao tema.
+- Linguagem de quem já esteve numa comissão (a chapa, a arca, a banca dos doces, o envelope das Janeiras). Humor leve pode; anúncio com adjetivos não.
+- Aproveitar o calendário das comissões: Janeiras, baile de Carnaval, Páscoa, santos populares, festas de agosto, contas no fim do ano.
+
 ## Formatos
 | Código | Formato | Ideia |
 |---|---|---|
@@ -32,6 +48,7 @@ Kit técnico: `festr/scripts/kit_festr.py` (`C`, `TEMAS`, `fundo()`, `logo()`, `
 | FS8 | Perguntas frequentes | 3 ou 4 perguntas curtas com resposta de uma linha (só com factos do `base.md`). |
 | FS9 | Tipografia pura | Uma frase forte ou pergunta, gigante, sem aparelho nem foto. |
 | FS10 | Lista em cartões | 4 a 6 cartões com ícone e uma linha cada (módulos, alertas, perfis…). |
+| FS12 | Objeto da festa | Um objeto real recortado (cadeiras, bolo, acordeão) ou desenhado (cartolina, senha, crachá) conta a situação sozinho; título curto e gigante. |
 | FS11 | Estados coloridos | Os estados reais da app (BILHETE VÁLIDO / JÁ UTILIZADO / INVÁLIDO; paga / parcial / pendente) com as cores de estado. |
 
 ## Regras de variedade (obrigatórias)
