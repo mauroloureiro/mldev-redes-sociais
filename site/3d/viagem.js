@@ -160,11 +160,11 @@
     var topo = { x: fx(h.cx), v: (h.cy - H / 2) / H, w: h.w * .74 / W, rx: .18, ry: -.52, rz: .04 };
     q.junta(0, topo);
     var arco = (movel ? .74 : .31) / .188, y0 = pas.t;
-    q.junta(y0 - .4 * H, { x: movel ? topo.x : topo.x * .86, v: movel ? topo.v * .7 : -.02, w: topo.w * 1.12, rx: .14, ry: -.36, prof: 1.4 });
-    q.junta(y0 + .06 * H, { x: 0, v: 0, w: arco, rx: 0, ry: 0, anc: 1, prof: 2.6 });
-    q.junta(y0 + .5 * H, { x: 0, v: 0, w: arco * 1.14, rx: 0, ry: 0, anc: 1, prof: 2.6 });
-    q.junta(y0 + .94 * H, { x: 0, v: 0, w: arco * 6.5, rx: 0, ry: 0, anc: 1, prof: 1 });
-    q.junta(y0 + 1 * H, { x: 0, v: 0, w: arco * 7.5, rx: 0, ry: 0, anc: 1, o: 0 });
+    q.junta(y0 - .1 * H, { x: movel ? topo.x : topo.x * .8, v: movel ? topo.v * .55 : -.01, w: topo.w * 1.14, rx: .12, ry: -.22, prof: 1.5 }); /* espera que o texto do topo saia */
+    q.junta(y0 + .32 * H, { x: 0, v: 0, w: arco, rx: 0, ry: 0, anc: 1, prof: 2.6 });
+    q.junta(y0 + .74 * H, { x: 0, v: 0, w: arco * 1.14, rx: 0, ry: 0, anc: 1, prof: 2.6 });
+    q.junta(y0 + 1.18 * H, { x: 0, v: 0, w: arco * 6.5, rx: 0, ry: 0, anc: 1, prof: 1 });
+    q.junta(y0 + 1.25 * H, { x: 0, v: 0, w: arco * 7.5, rx: 0, ry: 0, anc: 1, o: 0 });
     /* Serviços: volta em peças, monta-se entre o título e o texto e some-se por trás dos cartões */
     S = r('.v-cartoes'); T = rTexto($('#servicos-titulo')); var tx = r('.v-servicos-sec .v-cabeca__texto');
     var meio = !movel && tx.l - T.r > W * .16 ? { x: fx((T.r + tx.l) / 2), w: Math.min(.22, (tx.l - T.r) / W * .8) } : { x: .4, w: movel ? .5 : .2 };
@@ -194,7 +194,7 @@
       var sep = [.95, .42, .26, 0], larg = movel ? [.66, .8, 1.05, 1.02] : [.27, .32, .47, .33], giro = [TAU * 3 - .2, TAU * 3 - .1, TAU * 3 + .15, TAU * 4 - .3];
       for (i = 0; i < 4; i++) {
         var e = $('.v-cena--' + i + ' .v-portatil, .v-cena--' + i + ' > .v-iphone', hist); if (!e) continue;
-        var eb = e.getBoundingClientRect(), cx = fx(eb.left + eb.width / 2), cv = (eb.top - fb.top + eb.height / 2 - H / 2) / H; if (i === 3 && !movel) cx -= .02;
+        var eb = e.getBoundingClientRect(), cx = fx(eb.left + eb.width / 2), cv = (eb.top - fb.top + eb.height / 2 - H / 2) / H; if (!movel) cx += [0, .025, 0, -.02][i];
         q.junta(ini + dur * Math.max(0, i + .05) / 4, { x: cx, v: cv, w: larg[i], sep: sep[i], ry: giro[i], rx: .14 });
         q.junta(ini + dur * (i + (i === 3 ? .97 : .5)) / 4, { x: cx, v: cv, w: larg[i] * 1.04, sep: sep[i] * .92, ry: giro[i] + .22, rx: .1 });
       }
@@ -303,12 +303,12 @@
   }
   function cruzaTexto(e) {
     var lm = e.w * W * (.5 + e.sep * .35), am = e.w * W * .32 * (1 + e.sep * .4), cx = W / 2 + e.x * W, cy = H / 2 + e.v * H, soma = 0;
-    var L = cx - lm * .94, R = cx + lm * .94, T = cy - am * .95, B = cy + am * .95;
+    var L = cx - lm * .94, R = cx + lm * .94, T = cy - am * .95, B = cy + am * .95, area = Math.min(W * H, 4 * lm * am) * .035;
     perto.forEach(function (el) {
       var b = el.getBoundingClientRect(), m = el._ml || [0, b.width], x = Math.min(R, b.left + m[1]) - Math.max(L, b.left + m[0]), y = Math.min(B, b.bottom) - Math.max(T, b.top);
-      if (x > 4 && y > 4 && (!el.checkVisibility || el.checkVisibility({ opacityProperty: true, visibilityProperty: true }))) soma += x * y;
+      if (x > 4 && y > 4 && (!el.checkVisibility || el.checkVisibility({ opacityProperty: true, visibilityProperty: true }))) soma += x * y / Math.min(area, (m[1] - m[0]) * b.height * .25);
     });
-    return limita(soma / (Math.min(W * H, 4 * lm * am) * .035), 0, 1);
+    return limita(soma, 0, 1);
   }
 
   /* ── 6. Ciclo ── */
@@ -327,7 +327,7 @@
     var ent = 1 - Math.pow(1 - entrou, 4), s = t / 1000;
     if (t - tLeg > 110) { tLeg = t; legAlvo = 1 + (LEGIVEL - 1) * cruzaTexto(atual); }
     leg += (legAlvo - leg) * (1 - Math.exp(-dt * 9));
-    if (frase) { var f = (y - pas.t) / H, fo = f < .3 ? limita((f + .02) / .2, 0, 1) : limita((.72 - f) / .16, 0, 1); frase.style.opacity = fo.toFixed(3); frase.style.transform = 'scale(' + (.94 + limita(f, 0, 1) * .2).toFixed(4) + ')'; }
+    if (frase) { var f = (y - pas.t) / H, fo = f < .6 ? limita((f - .2) / .16, 0, 1) : limita((.98 - f) / .16, 0, 1); frase.style.opacity = fo.toFixed(3); frase.style.transform = 'scale(' + (.9 + limita(f, 0, 1.2) * .2).toFixed(4) + ')'; }
     var op = atual.o * leg * ent, meia = atual.w * W * (.6 + atual.sep * .5), fora = Math.abs(atual.x) * W - W / 2 > meia || Math.abs(atual.v) * H - H / 2 > meia;
     if (op < .012 || fora) { if (!limpa) { M.renderer.clear(); M.tela.style.opacity = 0; limpa = true; } return; }
     limpa = false;
