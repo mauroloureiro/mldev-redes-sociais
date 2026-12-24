@@ -170,7 +170,7 @@
     q.junta(y0 + 1.25 * H, { x: 0, v: 0, w: arco * 7.5, rx: 0, ry: 0, anc: 1, o: 0 });
     /* Serviços: volta em peças, monta-se entre o título e o texto e some-se por trás dos cartões */
     S = r('.v-cartoes'); T = rTexto($('#servicos-titulo')); var tx = r('.v-servicos-sec .v-cabeca__texto');
-    var meio = !movel && tx.l - T.r > W * .16 ? { x: fx((T.r + tx.l) / 2), w: Math.min(.22, (tx.l - T.r) / W * .8) } : aoLado(T, .2, 1);
+    var meio = !movel && tx.l - T.r > W * .16 ? { x: fx((T.r + tx.l) / 2), w: Math.min(.22, (tx.l - T.r) / W * .8) } : aoLado(T, .2, 1, $('.v-servicos-sec'));
     meio.dv = meio.dv || 0;
     q.junta(T.cy - 1.12 * H, { x: meio.x + .12, v: .75, w: meio.w * .8, ry: -TAU * .8, rx: .5, sep: 1, o: 0 });
     q.junta(T.cy - .98 * H, { x: meio.x + .1, v: .62, w: meio.w * .85, ry: -TAU * .7, rx: .45, sep: .9 });
@@ -199,6 +199,10 @@
       for (i = 0; i < 4; i++) {
         var e = $('.v-cena--' + i + ' .v-portatil, .v-cena--' + i + ' > .v-iphone', hist); if (!e) continue;
         var eb = e.getBoundingClientRect(), cx = fx(eb.left + eb.width / 2), cv = (eb.top - fb.top + eb.height / 2 - H / 2) / H; if (!movel) cx += [0, .025, 0, -.02][i];
+        if (i === 3 && !movel) { /* se não couber entre o texto e os prazos, fica completo por cima dos prazos */
+          var tt = rTexto($('[data-v-passo="3"] .v-passo__titulo', hist)), kp = $('.v-kpis', hist), kb = kp && kp.getBoundingClientRect();
+          if (kb && kb.width && kb.left - tt.r < W * .4) { var cimo = kb.top - fb.top; larg[3] = Math.min(.22, (cimo - 70) * .86 / .66 / W); cx = fx(kb.left + larg[3] * W * .5); cv = ((70 + cimo) / 2 - H / 2) / H; }
+        }
         if (i === 3 && movel) { /* completo, no espaço entre o texto e o ecrã */
           var tp = $('[data-v-passo="3"] > p', hist).getBoundingClientRect(), y1 = tp.bottom - fb.top, y2 = eb.top - fb.top;
           if (y2 - y1 > 70) { cx = 0; cv = ((y1 + y2) / 2 - H / 2) / H; larg[3] = Math.min(.62, (y2 - y1) * .82 / .66 / W); }
@@ -218,11 +222,13 @@
     S = r('.v-versus'); var col = r('.v-versus__colunas');
     if (S && S.h > H * 2) {
       var margem = col.l, dv = S.h - H, xe = margem > W * .12 ? fx(margem * .5) : fx(margem), lw = Math.min(.2, Math.max(.13, margem / W * .92));
-      q.junta(S.t - .1 * H, { x: xe + .015, v: .06, w: lw * .8, sep: .5, ry: TAU * 6 - .6, rx: .3 });
-      q.junta(S.t + dv * .3, { x: xe + .015, v: -.02, w: lw * .8, sep: .42, ry: TAU * 6 + .3, rx: .1 });
+      var vv = 0;
+      if (margem <= W * .12) { var tv = r('#versus-titulo'), fv = r('.v-versus__fixo'); xe = -.34; lw = .13; vv = (tv.cy - fv.t - H / 2) / H; }
+      q.junta(S.t - .1 * H, { x: xe + .015, v: vv + .02, w: lw * .8, sep: .5, ry: TAU * 6 - .6, rx: .3 });
+      q.junta(S.t + dv * .3, { x: xe + .015, v: vv, w: lw * .8, sep: .42, ry: TAU * 6 + .3, rx: .1 });
       q.junta(S.t + dv * .48, { x: 0, v: -.08, w: lw * 1.2, sep: .35, ry: TAU * 6.5 });
-      q.junta(S.t + dv * .64, { x: -xe, v: -.02, w: lw, ry: TAU * 7 - .4 });
-      q.junta(S.t + dv * .97, { x: -xe, v: .02, w: lw, ry: TAU * 7 + .3 });
+      q.junta(S.t + dv * .64, { x: -xe, v: vv, w: lw, ry: TAU * 7 - .4 });
+      q.junta(S.t + dv * .97, { x: -xe, v: vv, w: lw, ry: TAU * 7 + .3 });
     } else if (S) { T = rTexto($('#versus-titulo')); a = aoLado(T, .2, 1); q.junta(T.cy - .5 * H, { x: a.x, v: a.dv, w: a.w, ry: TAU * 7 - .4 }); q.junta(S.b - .9 * H, { x: -.1, v: .1, w: .6, ry: TAU * 7.5 }); }
     /* Globo: o "m" anda à volta dele, umas vezes à frente e outras por trás */
     S = r('.v-equipa');
@@ -298,25 +304,30 @@
 
   /* ── 5. Legibilidade: textos que não têm fundo próprio ── */
   var textos = [], perto = new Set(), vigia = null;
+  var nTextos = -1;
   function juntaTextos() {
+    var nos = $('main').getElementsByTagName('*').length;
+    if (Math.abs(nos - nTextos) < 30 && textos.every(function (e) { return e.isConnected; })) { perto.forEach(larguraTexto); return; }
+    nTextos = nos;
     if (vigia) vigia.disconnect(); perto.clear(); textos = [];
     var w = doc.createTreeWalker($('main'), NodeFilter.SHOW_TEXT), n, vistos = new Set();
     while ((n = w.nextNode())) {
       if (!n.nodeValue.trim()) continue;
       var e = n.parentElement; e = e.closest('[data-v-linhas], [data-v-acende]') || e; if (vistos.has(e)) continue; vistos.add(e);
-      if (e.closest('script, style, dialog, .v-vh, .v-passagem, .v-form')) continue;
+      if (e.closest('script, style, dialog, .v-vh, .v-passagem, .v-form, .v-sites__legenda')) continue;
       var opaco = false, x = e;
       while (x && x.parentElement && x.parentElement.id !== 'conteudo') {
         var cs = getComputedStyle(x), m = cs.backgroundColor.match(/[\d.]+/g) || [], al = m.length > 3 ? +m[3] : (m.length === 3 ? 1 : 0);
         if ((al >= .75 || (/gradient|url/.test(cs.backgroundImage) && cs.backgroundClip !== 'text' && x !== e))) { opaco = true; break; }
         x = x.parentElement;
       }
-      if (!opaco) { var c = rTexto(e), l0 = e.getBoundingClientRect().left; e._ml = [c.l - l0, c.r - l0]; textos.push(e); }
+      if (!opaco) textos.push(e);
     }
     $$('.v-clientes .v-desfile img').forEach(function (i) { textos.push(i); });
-    vigia = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) perto.add(e.target); else perto.delete(e.target); }); });
+    vigia = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { perto.add(e.target); larguraTexto(e.target); } else perto.delete(e.target); }); });
     textos.forEach(function (e) { vigia.observe(e); });
   }
+  function larguraTexto(e) { if (e.tagName === 'IMG') return; var c = rTexto(e), l = e.getBoundingClientRect().left; e._ml = [c.l - l, c.r - l]; }
   function cruzaTexto(e) {
     var lm = e.w * W * (.5 + e.sep * .35), am = e.w * W * .32 * (1 + e.sep * .4), cx = W / 2 + e.x * W, cy = H / 2 + e.v * H, soma = 0;
     var L = cx - lm * .94, R = cx + lm * .94, T = cy - am * .95, B = cy + am * .95, area = Math.min(W * H, 4 * lm * am) * .035;
