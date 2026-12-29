@@ -53,5 +53,5 @@ if __name__ == "__main__":
         "post-47-como-trabalhamos-4": passo(3, 'Passo 3 · 4/7', F/'post-47-4'/'02.jpg', 'Fazemos o programa de raiz, por fases,', 'para a equipa começar a usar cedo.', tam=82),
         "post-47-como-trabalhamos-5": passo(4, 'Passo 4 · 5/7', F/'post-47-1'/'02.jpg', 'Depois da entrega,', 'há suporte e manutenção.', rec=(0, .34, 1, .8), tam=100),
         "post-47-como-trabalhamos-6": passo(4, '6/7', F/'post-47-6'/'04.jpg', 'Os dados são teus.', 'O código também, após pagamento integral.', 'Exceto componentes open-source ou de terceiros.<br>Sem licença por utilizador.', tam=88),
-        "post-47-como-trabalhamos-7": inteiro(F/'post-38-6'/'02.jpg', '7/7', 'Mais de<br>50 projetos.', 'Respondemos<br>em 24 horas.', 'Link na bio · WhatsApp +351 925 940 539', tam=118),
+        "post-47-como-trabalhamos-7": inteiro(F/'post-38-6'/'02.jpg', '7/7', 'Mais de<br>30 projetos.', 'Respondemos<br>em 24 horas.', 'Link na bio · WhatsApp +351 925 940 539', tam=118),
     }, OUT, h=1350)

@@ -44,7 +44,7 @@ A mesma imagem da publicação sai sozinha no perfil pessoal do Mauro Loureiro (
 - Rodapé completo com CTA (botão com seta, mldev.pt/contactos, telefone) em no máximo 1 publicação por semana; nas restantes só logótipo/mldev.pt.
 
 ## Factos confirmados (usar só estes)
-- 50+ projetos concluídos · 5+ anos de experiência · 30+ clientes ativos · 98% de satisfação
+- 30+ projetos concluídos · 5+ anos de experiência · 30+ clientes ativos · 98% de satisfação
 - Sede na Figueira da Foz, a trabalhar a nível nacional. Proposta gratuita.
 - Serviços: Software de Gestão (ERP/CRM), Websites, Aplicações Móveis, Consultoria IT, Suporte & Manutenção
 - Apps: Flutter. Publicação nas lojas incluída. Backend e painel de gestão incluídos. Integração com pagamentos. Primeira versão em 6 a 8 semanas. Precisa de manutenção (iOS/Android mudam todos os anos). Modo offline, notificações push.
